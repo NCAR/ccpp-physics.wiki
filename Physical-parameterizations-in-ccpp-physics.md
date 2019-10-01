@@ -1,7 +1,7 @@
 # Parameterizations in the master branch
-## Microphysics
+Microphysics
 * Zhao-Carr
-## Planetary Boundary Layer (PBL)
+Planetary Boundary Layer (PBL)
 * K-EDMF, TKE-EDMF,  MYNN, YSU, saYSU
 ## Surface Layer
 ### GFS, MYNN
