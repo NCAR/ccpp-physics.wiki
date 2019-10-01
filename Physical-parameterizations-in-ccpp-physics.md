@@ -1,8 +1,8 @@
-# Parameterizations in the master branch of ccpp-physics
+# Parameterizations in the master branch
 ## Microphysics
-### Zhao-Carr
+* Zhao-Carr
 ## Planetary Boundary Layer (PBL)
-### K-EDMF, TKE-EDMF,  MYNN, YSU, saYSU
+* K-EDMF, TKE-EDMF,  MYNN, YSU, saYSU
 ## Surface Layer
 ### GFS, MYNN
 ## Deep Convection
