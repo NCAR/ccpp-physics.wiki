@@ -34,10 +34,14 @@ Radiation
 * RRTMG
 
 Gravity Wave Drag
-* GFS v15, uGWD
+* GFS v15
+* uGWD
+* GSD drag suite
 
 Land Surface
-* Noah, RUC
+* Noah
+* Noah-MP
+* RUC
 
 Ocean
 * Simple GFS ocean
@@ -50,5 +54,3 @@ Ozone
 
 Photolysis
 * NRL 2015
-
-Stochastic Physics
