@@ -3,58 +3,60 @@ Physical parameterizations in the CCPP are used as suites. The suites and parame
 There are currently six suites supported for use with the CCPP Single-Column Model: GFS_v15p2, GFS_v15p2_no_nsst, GFS_v16beta, GFS_v16beta_no_nsst, csawmg, and GSD_v1. The first four are also supported for use with NOAA's Unified Forecast System (UFS).
 
 # Parameterizations in the master branch
-Microphysics
+## Microphysics
 * Zhao-Carr
-* GFDL (incl. sat adj in dycore)
+* GFDL (incl. saturation adjustment in dynamical core)
 * MG2-3
 * Thompson
 
-Planetary Boundary Layer (PBL)
+## Planetary Boundary Layer (PBL)
 * K-EDMF
-* TKE-EDMF
-* MYNN, YSU
+* TKE-EDMF (original and revised versions)
+* MYNN
+* YSU
 * saYSU
 
-Surface Layer
+## Surface Layer
 * GFS
 * MYNN
 
-Deep Convection
+## Deep Convection
 * saSAS
 * Chikira-Sugiyama
 * GF
 * Tiedtke
 
-Shallow convection
+## Shallow convection
 * EDMF
 * GF
 * Tiedtke
 
-PBL and shallow convection
-* SHOC
-* MYNN
+## PBL and shallow convection
+* Simplified Higher-Order Closure (SHOC)
+* Mellor-Yamada-Nakanishi-Niino (MYNN)
 
-Radiation
-* RRTMG
+## Radiation
+* Rapid Radiation Transfer Model for General Circulation Models (RRTMG)
 
-Gravity Wave Drag
+## Gravity Wave Drag
 * GFS v15
-* uGWD
-* GSD drag suite
+* Unified Gravity Wave Physics (uGWP)
+* Rapid Refresh (RAP)/High-Resolution Rapid Refresh (HRRR) drag suite
 
-Land Surface
+## Land Surface
 * Noah
 * Noah-MP
-* RUC
+* Rapid Update Cycle (RUC)
 
-Ocean
+## Ocean
 * Simple GFS ocean
+* Near Sea Surface Temperature (NSST)
 
-Sea Ice
+## Sea Ice
 * Simple GFS sea ice
 
-Ozone
+## Ozone
 * NRL 2006, NRL 2015
 
-Photolysis
+## Photolysis
 * NRL 2015
