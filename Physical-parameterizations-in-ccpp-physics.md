@@ -1,4 +1,6 @@
-Physical parameterizations in the CCPP are used as suites. the suites and parameterizations supported in the latest CCPP release are described in detail in the [CCPP v4 Scientific Documentation](https://dtcenter.org/GMTB/v4.0/sci_doc/). 
+Physical parameterizations in the CCPP are used as suites. The suites and parameterizations supported in the latest CCPP release are described in detail in the [CCPP v4 Technical Documentation](https://dtcenter.org/GMTB/v4.0/sci_doc/), more specifically in the [Overview](https://ccpp-techdoc.readthedocs.io/en/v4.0/Overview.html).
+
+There are currently six suites supported for use with the CCPP Single-Column Model: GFS_v15p2, GFS_v15p2_no_nsst, GFS_v16beta, GFS_v16beta_no_nsst, csawmg, and GSD_v1. The first four are also supported for use with NOAA's Unified Forecast System (UFS).
 
 # Parameterizations in the master branch
 Microphysics
