@@ -1,3 +1,5 @@
+Physical parameterizations in the CCPP are used as suites. the suites and parameterizations supported in the latest CCPP release are described in detail in the [CCPP v4 Scientific Documentation](https://dtcenter.org/GMTB/v4.0/sci_doc/). 
+
 # Parameterizations in the master branch
 Microphysics
 * Zhao-Carr
