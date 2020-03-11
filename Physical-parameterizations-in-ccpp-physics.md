@@ -30,10 +30,10 @@ There are currently six suites supported for use with the CCPP Single-Column Mod
 * saSAS
 * GF
 * Tiedtke
+* MYNN
 
 ## PBL and shallow convection
 * Simplified Higher-Order Closure (SHOC)
-* MYNN
 
 ## Radiation
 * Rapid Radiation Transfer Model for General Circulation Models (RRTMG)
@@ -56,7 +56,8 @@ There are currently six suites supported for use with the CCPP Single-Column Mod
 * Simple GFS sea ice
 
 ## Ozone
-* NRL 2006, NRL 2015
+* NRL 2006
+* NRL 2015
 
 ## Photolysis
 * NRL 2015
