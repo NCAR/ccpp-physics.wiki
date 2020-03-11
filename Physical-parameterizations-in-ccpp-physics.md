@@ -5,8 +5,8 @@ There are currently six suites supported for use with the CCPP Single-Column Mod
 # Parameterizations in the master branch
 ## Microphysics
 * Zhao-Carr
-* GFDL (incl. saturation adjustment in dynamical core)
-* MG2-3
+* NOAA Geophysics Fluid Dynamics Laboratory (incl. saturation adjustment in dynamical core)
+* Morisson-Gettelman 2 and 3
 * Thompson
 
 ## Planetary Boundary Layer (PBL)
