@@ -10,30 +10,30 @@ There are currently six suites supported for use with the CCPP Single-Column Mod
 * Thompson
 
 ## Planetary Boundary Layer (PBL)
-* K-EDMF
-* TKE-EDMF (original and revised versions)
-* MYNN
-* YSU
-* saYSU
+* K-based Eddy Diffusivity Mass Flux (EDMF)
+* TKE-based EDMF (original and revised versions)
+* Mellor-Yamada-Nakanishi-Niino (MYNN)
+* Yonsei University (YSU)
+* Scale-aware YSU (saYSU)
 
 ## Surface Layer
-* GFS
+* Global Forecast System (GFS)
 * MYNN
 
 ## Deep Convection
-* saSAS
+* Scale-aware Simplified Arakawa Schubert (saSAS)
 * Chikira-Sugiyama
-* GF
+* Grell-Greitas (GF)
 * Tiedtke
 
 ## Shallow convection
-* EDMF
+* saSAS
 * GF
 * Tiedtke
 
 ## PBL and shallow convection
 * Simplified Higher-Order Closure (SHOC)
-* Mellor-Yamada-Nakanishi-Niino (MYNN)
+* MYNN
 
 ## Radiation
 * Rapid Radiation Transfer Model for General Circulation Models (RRTMG)
