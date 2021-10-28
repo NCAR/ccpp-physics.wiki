@@ -3,7 +3,7 @@ The day-to-day management of this (ccpp-physics) code repository is under the pu
 - Navy Research Laboratory (NRL)
 - National Center for Atmospheric Research (NCAR) 
   - Atmospheric Chemistry Observations and Modeling (ACOM) Laboratory
-  - Climate and Global Dynamics Laboratory
+  - Climate and Global Dynamics (CGD) Laboratory
   - Mesoscale and Microscale Meteorology (MMM) Laboratory
   - Research Applications Laboratory (RAL)
 - National Oceanic and Atmospheric Administration (NOAA)
