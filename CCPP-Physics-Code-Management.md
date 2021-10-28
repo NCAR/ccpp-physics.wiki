@@ -1,1 +1,15 @@
-CCPP Physics Code Management
+The day-to-day management of this (ccpp-physics) code repository is under the purview of the Developmental Testbed Center (DTC). The management practices and policies are determined by the CCPP Physics Code Management Committee, which has representatives from the major contributing organizations: 
+- Developmental Testbed Center (DTC)
+- Navy Research Laboratory (NRL)
+- National Center for Atmospheric Research (NCAR) 
+  - Atmospheric Chemistry Observations and Modeling (ACOM) Laboratory
+  - Climate and Global Dynamics Laboratory
+  - Mesoscale and Microscale Meteorology (MMM) Laboratory
+  - Research Applications Laboratory (RAL)
+- National Oceanic and Atmospheric Administration (NOAA)
+  - Environmental Modeling Center (EMC)
+  - Global System Laboratory (GSL)
+  - Physical Sciences Laboratory (PSL)
+  - National Severe Storms Laboratory (NSSL)
+
+There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here.
