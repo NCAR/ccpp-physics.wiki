@@ -12,4 +12,4 @@ The day-to-day management of this (ccpp-physics) code repository is under the pu
   - Physical Sciences Laboratory (PSL)
   - National Severe Storms Laboratory (NSSL)
 
-There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here.
+There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here. Questions or comments about this effort can be directed to the [CCPP Forum](https://dtcenter.org/forum/ccpp-user-support).
