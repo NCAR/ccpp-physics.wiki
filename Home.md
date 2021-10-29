@@ -4,6 +4,6 @@
 The Developmental Testbed Center (DTC) hosts a comprehensive site with information about the CCPP and its physics library. 
 * [CCPP Physics Code Management](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management)
 * [CCPP Overview and public release information, including known issues and fixes](https://dtcenter.org/community-code/common-community-physics-package-ccpp)
-* [CCPP Technical Documentation](https://ccpp-techdoc.readthedocs.io/en/v4.0/)
+* [CCPP Technical Documentation](https://ccpp-techdoc.readthedocs.io/en/latest/)
 * [CCPP Requirements](https://dtcenter.org/community-code/common-community-physics-package-ccpp/requirements)
 * [CCPP User Support](https://dtcenter.org/community-code/common-community-physics-package-ccpp/user-support)
