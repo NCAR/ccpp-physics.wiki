@@ -1,4 +1,4 @@
-The day-to-day management of this (ccpp-physics) code repository is under the purview of the Developmental Testbed Center (DTC). The management practices and policies are determined by the CCPP Physics Code Management Committee, which has representatives from the major contributing organizations: 
+The day-to-day management of this code repository is under the purview of the Developmental Testbed Center (DTC). The management practices and policies are determined by the CCPP Physics Code Management Committee, which has representatives from the major contributing organizations: 
 - Developmental Testbed Center (DTC)
 - Navy Research Laboratory (NRL)
 - National Center for Atmospheric Research (NCAR) 
