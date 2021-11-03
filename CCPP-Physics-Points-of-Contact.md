@@ -23,7 +23,7 @@ From a technical standpoint, PoCs are implemented as [GitHub code owners](https:
 - CCPP code managers may solicit additional reviewers
 - PoCs should provide a timely review or remove themselves from list of reviewers
 - PoCs can consult primary scheme developers and/or subject-matter experts to support their review
-- PoCs should either “approve” or “request changes” to a PR. If changes are requested, there will be iteration(s) with the developer. PoCs can also reject a PR if it is scientific or technical approach is unsound.
+- PoCs should either “approve” or “request changes” to a PR. If changes are requested, there will be iteration(s) with the developer. PoCs can also reject a PR if its scientific or technical approach is unsound.
 - The PR will be available to merge as soon as two assigned reviewers have approved (1 CCPP code manager and 1 physics PoC) and the required tests have been completed.
     - The testing requirements are an area of active development of the CCPP Physics Code Management Committee.
     - For now, updated to ccpp-physics need to pass the NOAA Unified Forecast System (UFS) regression tests before they can be merged.
