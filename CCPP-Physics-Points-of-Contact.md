@@ -1,7 +1,7 @@
 # Overview
 Each primary physics scheme in the CCPP Physics code repository has one or more individuals that serve as Points of Contact (PoCs) for the scheme. PoCs are drawn from the pool of Subject Matter Expert(s) (SMEs) for a scheme. Points of Contact foster community in the development of primary physical parameterizations by creating a friendly environment for collaborative development, create long-term vision for the distribution and support of primary physical parameterizations, and prevent uncoordinated changes to schemes. 
 
-A list of primary physics schemes and their PoCs can be found [here](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact).
+A list of primary physics schemes and their PoCs can be found [here](https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0).
 
 # Primary roles, responsibilities and required skills for code owners
 - Roles
