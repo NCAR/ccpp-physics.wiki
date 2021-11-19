@@ -7,6 +7,7 @@ The day-to-day management of this code repository is under the purview of the De
   - Mesoscale and Microscale Meteorology (MMM) Laboratory
   - Research Applications Laboratory (RAL)
 - National Oceanic and Atmospheric Administration (NOAA)
+  - Atlantic Oceanographic and Meteorological Laboratory (AOML)
   - Environmental Modeling Center (EMC)
   - Global System Laboratory (GSL)
   - Physical Sciences Laboratory (PSL)
