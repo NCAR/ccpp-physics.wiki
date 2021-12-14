@@ -1,1 +1,1 @@
-[August 2021 - December 2021](https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-meetings-August----December-2021)
+[2021 minutes](https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-meetings-August----December-2021)
