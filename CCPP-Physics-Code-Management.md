@@ -17,3 +17,4 @@ There is an ongoing effort to formalize and document the code management practic
 
 * [Meeting Minutes](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management-Meeting-Minutes)
 * [Primary schemes Points of Contact (PoCs)](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact)
+* [CCPP Requirements and Technical Specifications](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Requirements-and-Technical-Specifications)
