@@ -15,10 +15,15 @@ Leverages NOAA-NCAR MOA. Goal is to be able to share the CCPP framework with NOA
 Goals, workshop outcomes, audience, organizing committee, logistics, things to think about, and possible invited speakers.
 Likely *not* combined with a UFS physics workshop.
 
+Comment from Andrew Hazelton - NOAA Affiliate2:27 PM
+For a DTC evaluation metrics workshop I attended, there were surveys sent out beforehand about key metrics. Maybe something similar could be created for key discussion topics for the CCPP and sent to all groups?
 
+Per Andy's comment above, some "homework" beforehand so the we can come into the workshop with an efficient agenda/topics to cover.
+Familiarize the potential workshop attendees on what CCPP has to offer --for those now yet aware too much.
 
+Lisa B.: different sessions depending on a given workshop attendee's experience with CCPP --from initial/beginner, to advanced.
 
-
+Ligia and Mike working on a corresponding CCPP Visioning DTC proposal for AOP 2022.
 
 ----------------
 ## Date: Wed 1 Dec 2021
