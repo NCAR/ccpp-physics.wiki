@@ -3,7 +3,18 @@
 ----------------
 ## Date: Wed 15 Dec 2021
 
-Meeting notes now on the wiki page.
+Attendees: Mike Ek, Andy Hazelton, Dom Heinzeller, Jeff McQueen, Jeremy Gibbs, Jimy Dudhia, Ligia Bernardet, Lisa Bengtsson, Matt Dawson
+
+Meeting notes now on the wiki page: https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2021-meetings.
+Ligia's slide for today: CCPP-Physics_Code_Mgmt_20211215: https://docs.google.com/presentation/d/16J_AzpL3CteNVgWKMEk7M-tm-YxBzEKcDF067xsmhOc/edit#slide=id.gea8fd115cd_0_17.
+
+Update on POC for physics schemes.
+
+Discuss CCPP visioning workshop: DTC proposal for AOP 2022 (slides 7-13 in Ligia's slides for today)
+Leverages NOAA-NCAR MOA. Goal is to be able to share the CCPP framework with NOAA and NCAR, also NRL (others that may adopt CCPP).
+Goals, workshop outcomes, audience, organizing committee, logistics, things to think about, and possible invited speakers.
+
+
 
 
 
