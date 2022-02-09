@@ -31,7 +31,7 @@ Will the GFSv17 suites be available in the public release at some point soon?
 Lisa Bengtsson - NOAA Affiliate2:42 PM\
 I think we should be careful of calling a suite GFSv17_beta, to avoid confusion that it is GFSv17 until it becomes operational.
 
-Lisa Bengtsson - NOAA Affiliate2:59 PM
+Lisa Bengtsson - NOAA Affiliate2:59 PM\
 It would be nice if we could continue the discussion next time. 
 
 
