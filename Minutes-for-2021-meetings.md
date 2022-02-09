@@ -3,7 +3,7 @@
 ----------------
 ## Date: Wed 9 Feb 2021
 
-Attendees: Mike Ek, Matt Dawson, Ligia Bernardet, Andy Hazelton, Louisa Nance, Lisa Bengtsson, Jimy Dudhia, Joe Olson, Kate Zhang.
+Attendees: Mike Ek, Matt Dawson, Ligia Bernardet, Andy Hazelton, Louisa Nance, Lisa Bengtsson, Jimy Dudhia, Joe Olson, Kate Zhang, Fanglin Yang.
 
 Slides: https://docs.google.com/presentation/d/1CsVrWB5HDSXzSOj6IoBGjzTRZT9bOERsHe9n_aUSYyY/edit#slide=id.p1
 
