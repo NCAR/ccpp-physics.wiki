@@ -23,11 +23,9 @@ Can we: "Release jointly/simultaneously with UFS Medium-Range Weather and/or UFS
 
 CHAT:\
 Ligia Bernardet - NOAA Federal2:08 PM
-If you are interested in signing up for the aerosol/chemistry interface workshop, please fill this Google form:   https://docs.google.com/forms/d/1KcuZxhOTukPfNoRQ1xIY6eWs35fDQODy0-eM1S2SsvE/edit?ts=61aa1b1e
-
+If you are interested in signing up for the aerosol/chemistry interface workshop, please fill this Google form:   https://docs.google.com/forms/d/1KcuZxhOTukPfNoRQ1xIY6eWs35fDQODy0-eM1S2SsvE/edit?ts=61aa1b1e.
 Andrew Hazelton - NOAA Affiliate2:29 PM
 Will the GFSv17 suites be available in the public release at some point soon?
-
 Lisa Bengtsson - NOAA Affiliate2:42 PM
 I think we should be careful of calling a suite GFSv17_beta, to avoid confusion that it is GFSv17 until it becomes operational.
 
