@@ -21,6 +21,8 @@ CCPP v6 release planned for no later than June 2022.\
 Review of previous CCPP releases, and details and upcoming timeline for the June 2022 CCPP release.\
 Can we: "Release jointly/simultaneously with UFS Medium-Range Weather and/or UFS Short-Range Weather Applications so that a single CCPP release can be used with SCM or UFS, simplifying doc and support"?
 
+CHAT:
+
 
 
 ----------------
