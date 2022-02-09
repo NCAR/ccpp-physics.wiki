@@ -13,7 +13,7 @@ Questions for Matt:\
 Jimy: how will physics/aerosol/chemistry would interact?\
 Matt: e.g. radiation/clouds interaction.\
 Jimy: PBL interactions important.\
-Ligia: the workshop is less on the physics interactions, and more the interface (infrastructure) between aerosols/chemistry and the (CCPP) physics.\
+Ligia: the workshop is less on the physics interactions, and more the interface (infrastructure) between aerosols/chemistry and the (CCPP) physics.
 
 Ligia presented (see slides per above):\
 CCPP v6 release planned for no later than June 2022\
