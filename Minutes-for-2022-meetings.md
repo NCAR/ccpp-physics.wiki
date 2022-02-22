@@ -21,6 +21,15 @@ CCPP v6 release planned for no later than June 2022.\
 Review of previous CCPP releases, and details and upcoming timeline for the June 2022 CCPP release.\
 Can we: "Release jointly/simultaneously with UFS Medium-Range Weather and/or UFS Short-Range Weather Applications so that a single CCPP release can be used with SCM or UFS, simplifying doc and support"?
 
+A few topics that were brought up by participants that are important to record. In case someone missed the meeting, here is a summary of the main issues and decisions.
+A participant said we do not need to release the csawmg suite because nobody is developing those schemes in CCPP. 
+If RRFS is released, it should have MYNN sfc layer (that is what developers are currently using)
+Three participants spoke in favor of only releasing well-established suites so we 1) do not give untested code to graduate students, and 2) do not have the burden to document schemes that we do not know if are going forward. They expressed concerns about releasing the GFS v17 prototype 8 suite.
+A participant brought up the need to support a release for a few years so researchers can write their papers. This means that whenever the stack advances on a platform, changes may be needed in the release code to make it compatible. Possible, but considerable work. Good investment of resources?
+A participant brought up the need to to run a code very similar to the operational model. In other words, they would like to run the GFS v16 schemes/suites and not the GFS v16 suite using top-of-main code. Another participant thought that top-of-main GFS v16 code is not so different from what was implemented operationally, so they did not have much concern about this.
+Naming of suites requires more discussion. DTC needs to clearly communicate what is operational vs experimental. And needs to communicate if something is GFS_vXX suite but with more advanced code.
+It was decided to communicate asynchronously via Slack over the next few days and revisit the topic in the next meeting.
+
 CHAT:\
 Ligia Bernardet - NOAA Federal2:08 PM\
 If you are interested in signing up for the aerosol/chemistry interface workshop, please fill this Google form:   https://docs.google.com/forms/d/1KcuZxhOTukPfNoRQ1xIY6eWs35fDQODy0-eM1S2SsvE/edit?ts=61aa1b1e.
