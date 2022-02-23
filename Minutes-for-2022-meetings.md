@@ -1,4 +1,11 @@
 # CCPP physics code management meeting notes
+----------------
+## Date: Wed 23 Feb 2022
+
+Attendees: Mike Ek, Matt Dawson, Ligia Bernardet, Andy Hazelton, Louisa Nance, Lisa Bengtsson, Jimy Dudhia, Joe Olson, Kate Zhang, Fanglin Yang.
+
+Slides: 
+
 
 ----------------
 ## Date: Wed 9 Feb 2022
