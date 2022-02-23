@@ -4,10 +4,11 @@
 
 Attendees: Ligia Bernardet, Mike Ek, Laura Fowler, Chunxi Zhang, Jim Doyle, Lisa Bengtsson, Matt Dawson, Fanglin Yang, Jeremy Gibbs, Joe Olson, Jimy Dudhia.
 
-GitHub: CCPP Physics Code Management: https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management
+GitHub: CCPP Physics Code Management: https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management.
 
 
-Slides: 
+Slides: CCPP-Physics_Code_Mgmt_20220223: https://docs.google.com/presentation/d/1jHRIimE7einhgMHx4TE-WNBth22ARB-WJ4X21p00914/edit#slide=id.p1.
+
 
 
 ----------------
