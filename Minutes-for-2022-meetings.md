@@ -2,7 +2,10 @@
 ----------------
 ## Date: Wed 23 Feb 2022
 
-Attendees: Mike Ek, Matt Dawson, Ligia Bernardet, Andy Hazelton, Louisa Nance, Lisa Bengtsson, Jimy Dudhia, Joe Olson, Kate Zhang, Fanglin Yang.
+Attendees: Ligia Bernardet, Mike Ek, Laura Fowler, Chunxi Zhang, Jim Doyle, Lisa Bengtsson, Matt Dawson, Fanglin Yang, Jeremy Gibbs, Joe Olson, Jimy Dudhia.
+
+GitHub: CCPP Physics Code Management: https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management
+
 
 Slides: 
 
