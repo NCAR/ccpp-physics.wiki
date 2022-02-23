@@ -8,7 +8,7 @@ GitHub: CCPP Physics Code Management: https://github.com/NCAR/ccpp-physics/wiki/
 
 Slides: CCPP-Physics_Code_Mgmt_20220223: https://docs.google.com/presentation/d/1jHRIimE7einhgMHx4TE-WNBth22ARB-WJ4X21p00914/edit#slide=id.p1.
 
-Aerosol workshop review (slides) by Matt Dawson.
+Aerosol workshop review (slides) by Matt Dawson (included in Ligia's slides above).
 
 
 ----------------
