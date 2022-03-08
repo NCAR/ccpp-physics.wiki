@@ -1,5 +1,12 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 09 Mar 2022
+
+Attendees: Ligia Bernardet, Mike Ek, Laura Fowler, Chunxi Zhang, Jim Doyle, Lisa Bengtsson, Matt Dawson, Fanglin Yang, Jeremy Gibbs, Joe Olson, Jimy Dudhia.
+
+Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1.
+
+----------------
 ## Date: Wed 23 Feb 2022
 
 Attendees: Ligia Bernardet, Mike Ek, Laura Fowler, Chunxi Zhang, Jim Doyle, Lisa Bengtsson, Matt Dawson, Fanglin Yang, Jeremy Gibbs, Joe Olson, Jimy Dudhia.
