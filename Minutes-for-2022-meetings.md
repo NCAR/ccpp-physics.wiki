@@ -12,7 +12,7 @@ Evolving CCPP code management: Fanglin discussed the Emerging EMC needs relevant
 CHAT:\
 Laura Fowler\
 2:42 PM\
-Just "post" instead of "post-op"?
+Just "post" instead of "post-op"? (Re: naming convention)
 
 Jimy Dudhia\
 2:44 PM\
