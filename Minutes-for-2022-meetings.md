@@ -2,10 +2,10 @@
 ----------------
 ## Date: Wed 09 Mar 2022
 
-Attendees: Mike Ek, Chunxi Zhang, Grant Firl, Jeff McQueen Jimy Dudhia Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, *Fanglin Yang.
+Attendees: Mike Ek, Chunxi Zhang, Grant Firl, Jeff McQueen Jimy Dudhia Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, Fanglin Yang.
 
 Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1.
-Ligia presented Upcoming Releases with CCPP, and showed the Suites planned for upcoming releases.
+Ligia presented/the group discussed the Upcoming Releases with CCPP, and showed the Suites planned for upcoming releases. Also discussed was the naming of suites.
 
 
 ----------------
