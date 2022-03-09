@@ -7,7 +7,7 @@ Attendees: Mike Ek, Chunxi Zhang, Grant Firl, Jeff McQueen Jimy Dudhia Kate Zhan
 Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1.
 Ligia presented/the group discussed the Upcoming Releases with CCPP, and showed the Suites planned for upcoming releases. Also discussed was the naming of suites.
 
-Evolving CCPP code management: Fanglin discussed the Emerging EMC needs relevant to CCPP.
+Evolving CCPP code management: Fanglin discussed the Emerging EMC needs relevant to CCPP (i.e. CCPP fork at EMC).
 
 CHAT:\
 Laura Fowler\
@@ -18,10 +18,9 @@ Jimy Dudhia\
 2:44 PM\
 maybe past instead of post
 
-
-
-
-
+Jimy Dudhia\
+2:58 PM\
+Each lab could have a fork
 
 
 ----------------
