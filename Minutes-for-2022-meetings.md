@@ -8,7 +8,8 @@ Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/
 Ligia presented/the group discussed the Upcoming Releases with CCPP, and showed the Suites planned for upcoming releases. Also discussed was the naming of suites.
 
 CHAT:\
-
+Laura Fowler2:42 PM
+Just "post" instead of "post-op"?
 
 
 
