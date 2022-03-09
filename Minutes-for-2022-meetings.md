@@ -8,26 +8,7 @@ Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/
 Ligia presented/the group discussed the Upcoming Releases with CCPP, and showed the Suites planned for upcoming releases. Also discussed was the naming of suites.
 
 CHAT:\
-Jimy Dudhia2:01 PM\
-Grant I heard you are moving?
-Ligia Bernardet - NOAA Federal2:01 PM\
-Slides for today: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1
-You2:01 PM\
-https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
-Grant Firl - NOAA Affiliate2:02 PM\
-Jimy, yes, moving starting on the 19th to north of Amherst, MA.
-Jimy Dudhia2:02 PM\
-staying with NOAA?
-Ligia Bernardet - NOAA Federal2:04 PM\
-https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1
-You2:26 PM\
-Hi Fanglin.
-Slides for today: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1
-Fanglin Yang - NOAA Federal2:26 PM\
-thx, MIke
-You2:27 PM\
-Minutes for 2022 meetings
-https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
+
 
 
 
