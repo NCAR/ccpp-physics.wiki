@@ -9,7 +9,7 @@ Ligia presented/the group discussed the Upcoming Releases with CCPP, and showed 
 
 CHAT:\
 Laura Fowler
-2:42 PM
+2:42 PM\
 Just "post" instead of "post-op"?
 
 
