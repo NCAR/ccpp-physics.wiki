@@ -16,5 +16,6 @@ The day-to-day management of this code repository is under the purview of the De
 There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here. Questions or comments about this effort can be directed to the [CCPP Forum](https://dtcenter.org/forum/ccpp-user-support).
 
 * [Meeting Minutes](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management-Meeting-Minutes)
-* [Primary schemes Points of Contact (PoCs)](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact)
+* [Primary Schemes Points of Contact (PoCs)](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact)
+* [Naming Convention for CCPP Suites](https://github.com/NCAR/ccpp-physics/wiki/Naming-convention-for-CCPP-suites)
 * [CCPP Requirements and Technical Specifications](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Requirements-and-Technical-Specifications)
