@@ -42,3 +42,12 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
           * `dev_HRRR`: developmental suite analogous to the NOAA operational HRRR model
           * `dev_RAP`: developmental suite analogous to the NOAA operational RAP model
 
+* **What is the meaning of the acronyms used above?**
+    * UFS = Unified Forecast System
+    * GFS = Global Forecast System (a NOAA UFS-based operational modeling system for medium-range weather forecasting)
+    * RRFS = Rapid Refresh Forecast System (a NOAA UFS-based modeling system under development for short-range weather forecasting)
+    * WoFS = Warn-on Forecasting System (a NOAA UFS-based modeling system under development for severe weather watches and warnings)
+    * HRRR = High-Resolution Rapid Refresh (a NOAA operational modeling system for short-range weather forecasting)
+    * RAP = Rapid Refresh (a NOAA operational modeling system for medium-range weather forecasting)
+    * CCPP = Common Community Physics Package
+
