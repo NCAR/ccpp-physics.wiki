@@ -25,7 +25,7 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
 
 * **What are some of the possible "additional decorators" mentioned in the rules?**
 
-  `coupled` (to designate a variant for a coupled model), and `ens` (to designate an ensemble member)
+  Possible decorators are `coupled` (to designate a variant for a coupled model), and `ens` (to designate an ensemble member)
 
 * **Following this naming convention, what will the names of the suites supported with CCPP v6 be?**
   
