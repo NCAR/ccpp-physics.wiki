@@ -38,7 +38,6 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
           * `dev_GFSv17_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
           * `dev_GFSv17_coupled_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
           * `dev_RRFSv1_beta`: developmental suite planned for RRFS v1, second instantiation (beta)
-          * `dev_RRFSv1_beta`: developmental suite planned for RRFS v1, second instantiation (beta)
           * `dev_WoFSv1_alpha`: developmental suite planned for WoFS v1, first instantiation (alpha)
           * `dev_HRRR`: developmental suite analogous to the NOAA operational HRRR model
           * `dev_RAP`: developmental suite analogous to the NOAA operational RAP model
