@@ -2,6 +2,9 @@
 
 The CCPP Physics contains physical parameterizations, which are used by host models in suites. This page describes the naming convention used for the CCPP v6 public release.
 * Keep suite name as short strings, but have robust documentation about attributes (in CCPP scientific and Technical documentation)
+* Specify host model, since at this time a suite needs minor differences to run in different hosts
+   * UFS:` FV3`
+   * CCPP Single-Column Model: `SCM`
 * Avoid institution name to be more collaborative
 * Clearly convey what is developmental, operational, and post-operational. Post-operational refers to a suite that is used in an operational model but whose content (that is, the actual physical parameterizations code) has marched ahead of what was used in operations. Use the following prefixes to denote the type of suite:
   * Developmental: `dev`
