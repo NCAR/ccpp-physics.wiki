@@ -32,18 +32,18 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
 
 * **Following this naming convention, what will the names of the suites supported with CCPP v6 be?**
   
-  The supported suites will be
+  The supported suites with the UFS are listed below. For the Single Column Model, SCM will be used instead of FV3.
      * Operational suites
          * None
      * Post-operational suites
-          * `plus_GFSv16`: suite used in GFS v16 with schemes whose code has been advanced since operational implementation 
+          * `FV3_plus_GFSv16`: suite used in GFS v16 with schemes whose code has been advanced since operational implementation 
      * Developmental suites
-          * `dev_GFSv17_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
-          * `dev_GFSv17_coupled_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
-          * `dev_RRFSv1_beta`: developmental suite planned for RRFS v1, second instantiation (beta)
-          * `dev_WoFSv1_alpha`: developmental suite planned for WoFS v1, first instantiation (alpha)
-          * `dev_HRRR`: developmental suite analogous to the NOAA operational HRRR model
-          * `dev_RAP`: developmental suite analogous to the NOAA operational RAP model
+          * `FV3_dev_GFSv17_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
+          * `FV3_dev_GFSv17_coupled_alpha`: developmental suite planned for GFS v17, first instantiation (alpha)
+          * `FV3_dev_RRFSv1_beta`: developmental suite planned for RRFS v1, second instantiation (beta)
+          * `FV3_dev_WoFSv1_alpha`: developmental suite planned for WoFS v1, first instantiation (alpha)
+          * `FV3_dev_HRRR`: developmental suite analogous to the NOAA operational HRRR model
+          * `FV3_dev_RAP`: developmental suite analogous to the NOAA operational RAP model
 
 * **What is the meaning of the acronyms used above?**
     * UFS = Unified Forecast System
@@ -53,4 +53,5 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
     * HRRR = High-Resolution Rapid Refresh (a NOAA operational modeling system for short-range weather forecasting)
     * RAP = Rapid Refresh (a NOAA operational modeling system for medium-range weather forecasting)
     * CCPP = Common Community Physics Package
+    * SCM = CCPP Single Column Model
 
