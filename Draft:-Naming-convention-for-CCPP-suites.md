@@ -31,7 +31,7 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
 
   Possible decorators are `coupled` (to designate a variant for a coupled model), and `ens` (to designate an ensemble member)
 
-* **Following this naming convention, what will the names of the suites supported with CCPP v6 be?**
+* **If this convention were applied to CCPP v6 (to be released in June 2022), what would the names of the supported suites be?**
   
   The supported suites with the UFS are listed below. For the Single Column Model, SCM will be used instead of FV3.
      * Operational suites
