@@ -24,7 +24,7 @@ The CCPP Physics contains physical parameterizations, which are used by host mod
 # FAQ
 * **When will these rules go into effect?**
 
-  They will go into effect for the CCPP v6 release planned for June 2022.
+  TBD.
 
 * **What are some of the possible "additional decorators" mentioned in the rules?**
 
