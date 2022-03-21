@@ -1,8 +1,9 @@
 # DRAFT Rules for Naming Suites
 
-The CCPP Physics contains physical parameterizations, which are used by host models in suites. This page describes the naming convention used for the CCPP v6 public release.
+The CCPP Physics contains physical parameterizations, which are used by host models in suites. This page describes a proposal for naming convention of suites.
+
 * Keep suite name as short strings, but have robust documentation about attributes (in CCPP scientific and Technical documentation)
-* Specify host model, since at this time a suite needs minor differences to run in different hosts
+* Specify host model, since at this time a suite needs minor differences to run in different hosts. E.g., 
    * UFS: `FV3`
    * CCPP Single-Column Model: `SCM`
 * Avoid institution name to be more collaborative
