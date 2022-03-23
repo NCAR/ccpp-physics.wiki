@@ -6,6 +6,8 @@ Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Jimy Dudhia, Joe Olson, Laura
 
 Slides: https://docs.google.com/presentation/d/1OaiS9u9FoBJe0QWyqf5Z61fREb7mo6qisQSimhVCb0w/edit#slide=id.p1
 
+Discussion of CCPP public release as part of SRW App in May 2022 and MRW App in June 2022 (led by EPIC). CCPP standalone release in June 2022.
+
 
 ----------------
 ## Date: Wed 09 Mar 2022
