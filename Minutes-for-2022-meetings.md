@@ -13,7 +13,7 @@ Review of CCPP suites.
 Back to the naming convention for suites.
 
 
-CHAT:\
+CHAT:
 
 Ligia Bernardet - NOAA Federal\
 2:03 PM\
