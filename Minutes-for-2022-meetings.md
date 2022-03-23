@@ -15,23 +15,40 @@ Back to the naming convention for suites.
 
 CHAT:\
 
-Ligia Bernardet - NOAA Federal2:03 PM
-https://docs.google.com/presentation/d/1OaiS9u9FoBJe0QWyqf5Z61fREb7mo6qisQSimhVCb0w/edit#slide=id.p1
-You2:04 PM
+Ligia Bernardet - NOAA Federal\
+2:03 PM\
+Slides for today: https://docs.google.com/presentation/d/1OaiS9u9FoBJe0QWyqf5Z61fREb7mo6qisQSimhVCb0w/edit#slide=id.p1
+
+Mike Ek\
+2:04 PM\
 Minutes for 2022 meetings: https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
-Jimy Dudhia2:05 PM
+
+Jimy Dudhia\
+2:05 PM\
 I am missing
-You2:06 PM
+
+Mike Ek\
+2:06 PM\
 @Jimy: You are missing?
-Jimy Dudhia2:06 PM
+
+Jimy Dudhia\
+2:06 PM\
 from the Member list
-You2:06 PM
+
+Mike Ek\
+2:06 PM\
 @Jimy: raise your hand and tell Ligia! (I'll call on you)
-Andrew Hazelton - NOAA Affiliate2:17 PM
+
+Andrew Hazelton\
+2:17 PM\
 I think you may have mentioned this previously, but there will be a HAFS suite if/when there is a HAFS public release, correct?
-Jimy Dudhia2:19 PM
+
+Jimy Dudhia\
+2:19 PM\
 HAFSv1 is planned to go operational in 2023 just before RRFSv1
-You2:30 PM
+
+Mike Ek\
+2:30 PM\
 @Laura: we'll get to your question/comment in a moment.
 
 
