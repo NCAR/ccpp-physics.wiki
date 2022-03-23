@@ -12,11 +12,15 @@ Review of CCPP suites.
 
 Back to the naming convention for suites.
 
-Jimy: With a fast cadence for UFS releases (per EPIC): how will this affect the suite naming? (CCPP must keep up somehow.)
+Comment by Jimy: With a fast cadence for UFS releases (per EPIC): how will this affect the suite naming? (CCPP must keep up somehow.)
 
 Review of Physics Points of Contact (PoCs) and UFS Suite Definition Files (SDFs)/Regression Tests (RTs)
 
+Comment by Lisa: Let us not forget those schemes/suites that are perhaps used for research and not destined for operations.
 
+Comment/question by Ligia: move untested schemes *not* to a legacy directory, but perhaps an *untested* directory?
+
+Comment/question by Laura: are there SCM-specific RTs? Affects what physics can be included in the SCM.
 
 CHAT:
 
@@ -63,6 +67,11 @@ Jimy Dudhia\
 Ligia Bernardet\
 l2:37 PM\
 CCPP Primary Schemes Points of Contact: https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0
+
+Jimy Dudhia\
+2:44 PM\
+Some could be tested in the SCM
+
 
 
 
