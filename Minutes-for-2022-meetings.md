@@ -12,6 +12,11 @@ Review of CCPP suites.
 
 Back to the naming convention for suites.
 
+Jimy: With a fast cadence for UFS releases (per EPIC): how will this affect the suite naming? (CCPP must keep up somehow.)
+
+Review of Physics Points of Contact (PoCs) and UFS Suite Definition Files (SDFs)/Regression Tests (RTs)
+
+
 
 CHAT:
 
@@ -50,6 +55,20 @@ HAFSv1 is planned to go operational in 2023 just before RRFSv1
 Mike Ek\
 2:30 PM\
 @Laura: we'll get to your question/comment in a moment.
+
+Jimy Dudhia\
+2:37 PM\
+@Mike specifically the suggestion was to return to our previous discussion on file names in the CCPP directory
+
+Ligia Bernardet\
+l2:37 PM\
+CCPP Primary Schemes Points of Contact: https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0
+
+
+
+
+
+
 
 
 ----------------
