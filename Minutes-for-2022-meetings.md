@@ -4,6 +4,14 @@
 
 Attendees: Mike Ek, Chunxi Zhang, Grant Firl, Jeff McQueen Jimy Dudhia Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, Fanglin Yang.
 
+Slides: 
+
+
+----------------
+## Date: Wed 09 Mar 2022
+
+Attendees: Mike Ek, Chunxi Zhang, Grant Firl, Jeff McQueen Jimy Dudhia Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, Fanglin Yang.
+
 Slides: CCPP-Physics_Code_Mgmt_20220306: https://docs.google.com/presentation/d/1cb42YO9g0ELLVRjCOuSFThN6MPyCKgTma8kWESdTk5w/edit#slide=id.p1.
 Ligia presented/the group discussed the upcoming releases with CCPP, and showed the suites planned for upcoming releases. Also discussed was the naming of suites. There was good agreement wrt the naming convention, so we will propagate this proposal to the UFS and SCM code managers. One detail to iron out is that the proposed prefix _post-op_ was considered in bad taste as it sounds like a medical term. There was concern that the terminology _post_ in a suite name can lead to confusion because some interstitial schemes have _post_ in their name. If anyone has a suggestion regarding a better name, please speak up! Just as a reminder, the information we are trying to communicate is that a suite is operational (such as GFS v16) but the codes of the schemes have marched ahead with new development (therefore _GFSv16_post_op_). One caveat of the proposed nomenclature is that it does not address how ensemble members should be names. Since we are not dealing with this situation for the upcoming release, we decided to leave this discussion for the future. No matter how good the names are, we still need good documentation to explain the details. Additionally, if users want to communicate which code they used (for a paper or presentation), they need to say both the suite name and the version of teh code used (i..e., release number or hash).
 
