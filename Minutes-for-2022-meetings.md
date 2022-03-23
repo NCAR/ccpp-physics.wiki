@@ -18,7 +18,7 @@ Review of Physics Points of Contact (PoCs) and UFS Suite Definition Files (SDFs)
 
 Comment by Lisa: Let us not forget those schemes/suites that are perhaps used for research and not destined for operations.
 
-Comment/question by Ligia: move untested schemes *not* to a legacy directory, but perhaps an *untested* directory?
+Comment/question by Ligia: move untested schemes *not* to a *legacy* directory, but perhaps an *untested* directory?
 
 Comment/question by Laura: are there SCM-specific RTs? Affects what physics can be included in the SCM.
 
@@ -72,12 +72,30 @@ Jimy Dudhia\
 2:44 PM\
 Some could be tested in the SCM
 
+Pedro Jimenez Munoz\
+2:51 PM\
+that is a good idea
 
+Jimy Dudhia\
+2:53 PM\
+not in favor of moving either
 
+Jimy Dudhia\
+2:54 PM\
+I agree with Laura\
+You have to define support too
 
+Jimy Dudhia\
+2:56 PM\
+DTC can't support people trying to add these schemes to their host model suites
 
+chunxi zhang\
+2:59 PM\
+In the future when we bring a scheme back into RTs, it is very likely that this scheme will be implemented into a new SDF. For this reason, it is ok to put all non-RT SDFs into the legacy directory. 
 
-
+Lisa Bengtsson\
+3:00 PM\
+Ligia, is the gravity wave drag suite in the SCM release planned to be different than P8? They are listed differently in your table.
 
 
 ----------------
