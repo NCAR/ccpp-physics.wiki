@@ -96,7 +96,7 @@ In the future when we bring a scheme back into RTs, it is very likely that this 
 Lisa Bengtsson\
 3:00 PM\
 Ligia, is the gravity wave drag suite in the SCM release planned to be different than P8? They are listed differently in your table.
-Thanks.
+thanks :-)
 
 ----------------
 ## Date: Wed 09 Mar 2022
