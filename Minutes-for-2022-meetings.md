@@ -10,7 +10,7 @@ Discussion of CCPP public release as part of SRW App in May 2022 and MRW App in 
 
 Review of CCPP suites.
 
-Back to the naming convention for suites.
+Back to the naming convention for suites. Proposal: To minimize disruption, keep existing suite names as is. Implement convention name for new ones that are added. Move wiki page about naming convention to the UFS Weather Model or FV3ATM wiki (Fanglin also requested that we add some information about existing suites, such as date of creation); in ccpp-physics wiki, simply say those are our recommendations and link to the UFS page (and any other page is existing, e.g., for MPAS).
 
 Comment by Jimy: With a fast cadence for UFS releases (per EPIC): how will this affect the suite naming? (CCPP must keep up somehow.)
 
@@ -18,9 +18,15 @@ Review of Physics Points of Contact (PoCs) and UFS Suite Definition Files (SDFs)
 
 Comment by Lisa: Let us not forget those schemes/suites that are perhaps used for research and not destined for operations.
 
-Comment/question by Ligia: move untested schemes *not* to a *legacy* directory, but perhaps an *untested* directory?
+Comment/question by Ligia: move untested schemes *not* to a *legacy* directory, but perhaps an *untested* directory? Ligia to find out if putting untested schemes in a separate directory will complicate building the code (Steve said it should not be a problem). Ligia to find out the mechanics. We did not reach a final decision about what to do with the untested schemes.
 
 Comment/question by Laura: are there SCM-specific RTs? Affects what physics can be included in the SCM.
+
+Jimy requested that we revisit the discussion about standardizing scheme names in an upcoming meeting.
+
+The group wants to be briefed in the SCM regression tests - agenda item for future meeting.
+
+We ran out of time and did not get to the last agenda item (EMC/UFS fork) - agenda item for future meeting.
 
 CHAT:
 
