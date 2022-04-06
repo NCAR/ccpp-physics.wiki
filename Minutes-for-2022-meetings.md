@@ -13,6 +13,34 @@ Constants in CCPP rely on host models that they are in. Grant provided 2 slides 
 Sue Chen's presentation on: "Toward Consistent Physical Constants sets For Interoperable Earth System Models". Sue's slides: [link]. Full model interoperability requires careful matching of physical constant sets embedded in each model component. Sue is from the Naval Research Lab in Monterey, CA.
 
 CHAT:
+Ligia Bernardet\
+2:13 PM\
+ Slides (other than Sue's) for today: https://docs.google.com/presentation/d/15XyfmaFCUaYZ4bg93zWaexfwfN6SHKrdvYNzOmJoJYk/edit#slide=id.p1
+
+Mike Ek\
+2:19 PM\
+@Pedro @Kate: can you please fill in the poll? (link below if you joined after I pasted this in the chat)
+
+Mike Ek\
+2:04 PM\
+CCPP Code management mtg time poll--Round2: https://docs.google.com/spreadsheets/d/1p1SUpLY-MvWX-Nk9pA8sSRn571cScPM4ofJed_cACWs/edit#gid=998114258
+
+Mike Ek\
+2:20 PM\
+Please put general notes in the poll using the far right column, or add a comment for a given day/time (cell). thanks.
+
+Pedro Jimenez Munoz\
+2:21 PM\
+yes, I will fill the pool later today
+
+Andrew Hazelton\
+2:29 PM\
+Is there a feel for how big the errors introduced by these constant differences are?
+
+Mike Ek\
+2:34 PM\
+Sue: yes, please share your slides with Ligia --and myself, as well. Thanks for your informative presentation!
+
 
 
 ----------------
