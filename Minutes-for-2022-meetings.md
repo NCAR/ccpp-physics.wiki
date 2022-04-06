@@ -2,10 +2,13 @@
 ----------------
 ## Date: Wed 06 Apr 2022
 
-Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber, Fanglin Yang.
+Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Sue Chen (NRL). 
 
-Slides: 
+CCPP Code management mtg time poll--Round2: https://docs.google.com/spreadsheets/d/1p1SUpLY-MvWX-Nk9pA8sSRn571cScPM4ofJed_cACWs/edit#gid=998114258
 
+Slides: https://docs.google.com/presentation/d/15XyfmaFCUaYZ4bg93zWaexfwfN6SHKrdvYNzOmJoJYk/edit#slide=id.p1
+
+Constants in CCPP rely on host models that they are in.
 
 
 ----------------
