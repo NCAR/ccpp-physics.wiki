@@ -10,6 +10,10 @@ Slides: https://docs.google.com/presentation/d/15XyfmaFCUaYZ4bg93zWaexfwfN6SHKrd
 
 Constants in CCPP rely on host models that they are in. Grant provided 2 slides information for discussion.
 
+Sue Chen's presentation on: Physics Constants Dictionary. Sue is from the Naval Research Lab in Monterey, CA.
+
+CHAT:
+
 
 ----------------
 ## Date: Wed 23 Mar 2022
