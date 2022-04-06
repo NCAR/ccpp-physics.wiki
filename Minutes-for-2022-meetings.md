@@ -13,9 +13,7 @@ Constants in CCPP rely on host models that they are in. Grant provided 2 slides 
 Sue Chen's presentation on: "Toward Consistent Physical Constants sets For Interoperable Earth System Models". Sue's slides: [link]. Full model interoperability requires careful matching of physical constant sets embedded in each model component. Sue is from the Naval Research Lab in Monterey, CA.
 Ligia: "planted a seed" about the importance of properly dealing with constants.
 
-"Generalized aerosol/chem interface", re: Hackathon on 29 April and 6 May, 1-3pm (see Ligia's slides here).
-
-
+"Generalized aerosol/chem interface", re: Hackathon on 29 April and 6 May, 1-3pm (see Ligia's slides above).
 
 CHAT:
 Ligia Bernardet\
@@ -61,6 +59,11 @@ github location for CPC https://github.com/ESCOMP/PhysicalConstantsDictionary/bl
 Mike Ek\
 2:56 PM\
 Thank you Sue!
+
+Andrew Hazelton\
+2:57 PM\
+Yes thank you - interesting presentation!
+
 
 ----------------
 ## Date: Wed 23 Mar 2022
