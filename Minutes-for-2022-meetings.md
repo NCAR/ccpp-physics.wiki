@@ -45,7 +45,13 @@ Mike Ek\
 2:36 PM\
 @Pedro: thanks!
 
+Fanglin Yang\
+2:43 PM\
+can g [gravity] be called as a function of latitude and height at run time as well ?
 
+Sue Chen\
+2:47 PM\
+github location for CPC https://github.com/ESCOMP/PhysicalConstantsDictionary/blob/master/pcd.yaml
 
 
 ----------------
