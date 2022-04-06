@@ -1,5 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 06 Apr 2022
+
+Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber, Fanglin Yang.
+
+Slides: 
+
+
+
+----------------
 ## Date: Wed 23 Mar 2022
 
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber, Fanglin Yang.
