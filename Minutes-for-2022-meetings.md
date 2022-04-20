@@ -5,7 +5,7 @@
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Gretchen Mullendore (NCAR/MMM).
 
 Presentation from Gretchen and Laura about NCAR/MMM and their models: WRF and MPAS, and NCAR's SIMA. CCPP to share physics between WRF and MPAS (and SIMA, CM1=Cloud Model 1). MMM works with the community on model (physics) code development, and addressing this work in an Exascale environment with many computational/infrastructure challenges.
-Gretchen's/Laura's slide deck: 
+Gretchen's/Laura's slide deck: https://docs.google.com/presentation/d/1ZbIbFYIy8ewv92qB18asU3Jz6ZXvwVAyad0FO0fk2ls/edit#slide=id.p.
 
 
 
