@@ -1,5 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 20 Apr 2022
+
+Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Gretchen Mullendore (NCAR/MMM).
+
+Presentation from Gretchen about NCAR/MMM and their models: WRF and MPAS, and NCAR's SIMA. CCPP to share physics between WRF and MPAS (and SIMA, CM1).
+
+
+
+----------------
 ## Date: Wed 06 Apr 2022
 
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Sue Chen (NRL).
