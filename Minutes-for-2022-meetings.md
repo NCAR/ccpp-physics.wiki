@@ -4,14 +4,23 @@
 
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Gretchen Mullendore (NCAR/MMM).
 
-Presentation from Gretchen and Laura about NCAR/MMM and their models: WRF and MPAS, and NCAR's SIMA. CCPP to share physics between WRF and MPAS (and SIMA, CM1=Cloud Model 1). MMM works with the community on model (physics) code development, and addressing this work in an Exascale environment with many computational/infrastructure challenges.
+Presentation from Gretchen and Laura about NCAR/MMM and their models: WRF and MPAS, and NCAR's SIMA. CCPP to share physics between WRF and MPAS (and SIMA & CM1=Cloud Model 1). MMM works with the community on model (physics) code development, and addressing this work in an Exascale environment with many computational/infrastructure challenges.
 Gretchen's/Laura's slide deck: https://docs.google.com/presentation/d/1ZbIbFYIy8ewv92qB18asU3Jz6ZXvwVAyad0FO0fk2ls/edit#slide=id.p.
 
-Lively discussion about the needs of e.g. MMM, NOAA, CGD in CCPP. The issue of capgen came up again (CGD working on that).
-
-
+Lively discussion about the needs of e.g. MMM, NOAA, CGD in CCPP. The issue of capgen came up again (CGD working on this).
 
 CHAT:
+Mike Ek\
+2:01 PM]
+https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
+
+Jimy Dudhia\
+2:35 PM\
+I see now that YSU in CCPP is basically (i,k) the way we want it.
+
+Steve Goldhaber\
+2:50 PM\
+The CCPP Framework needs to support model-dependent runtime parameters.
 
 
 ----------------
