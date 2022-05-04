@@ -5,7 +5,7 @@
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jeff McQueen, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson.
 
 Ligia's slides for today: https://docs.google.com/presentation/d/1sQr_FAyGNhJaFaMpXGVbovN4JQi_nNVMzD4vORnNdkg/edit#slide=id.p1
-Review/overview of the purpose of this group of CCPP physics developers/POCs.
+Review/overview of the purpose of this group of CCPP physics developers/POCs. For the most part, the group was in favor of the proposed code management approach. However, there was concern about the need to allocate resources to have true interoperability, that is, to have schemes/suites working with multiple host models.
 
 
 CHAT:
