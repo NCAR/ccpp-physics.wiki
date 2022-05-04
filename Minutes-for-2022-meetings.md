@@ -2,7 +2,7 @@
 ----------------
 ## Date: Wed 04 May 2022
 
-Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matt Dawson, Pedro Jimenez Munoz, Steve Goldhaber. Guest: Gretchen Mullendore (NCAR/MMM).
+Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jeff McQueen, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson.
 
 Ligia's slides for today: https://docs.google.com/presentation/d/1sQr_FAyGNhJaFaMpXGVbovN4JQi_nNVMzD4vORnNdkg/edit#slide=id.p1
 
