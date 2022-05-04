@@ -5,9 +5,45 @@
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jeff McQueen, Jim Doyle, Jimy Dudhia, Joe Olson, Kate Zhang, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Matt Dawson.
 
 Ligia's slides for today: https://docs.google.com/presentation/d/1sQr_FAyGNhJaFaMpXGVbovN4JQi_nNVMzD4vORnNdkg/edit#slide=id.p1
+Review/overview of the purpose of this group of CCPP physics developers/POCs.
 
 
+CHAT:
+CCPP physics code management meeting notes: https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
 
+Ligia's slides for today: https://docs.google.com/presentation/d/1sQr_FAyGNhJaFaMpXGVbovN4JQi_nNVMzD4vORnNdkg/edit#slide=id.p1
+
+GSL CCPP job: https://www.usajobs.gov/job/650320400
+
+Andrew Hazelton\
+There are regression tests for different components of UFS. Does a scheme have to pass all of them or just a general UFS RT?
+
+Jimy Dudhia\
+Automated tests can be linked to PRs. We do this in WRF but that needs some setting up on a special computing resource.
+
+Fanglin Yang\
+@Andrew for UFS, we'd like to have any additions to CCPP to pass all RTs relevant to all UFS applications targeted for operation
+
+chunxi zhang\
+A scheme has to pass all of them as well as ORT tests: threading, decomposition, restart, debug.
+
+Grant Firl\
+@Jimy UFS can also run RTs by putting tags in the PR.
+
+Andrew Hazelton\
+Good to know - thanks!
+
+Fanglin Yang\
+@Dustin, I cannot agree with you more
+
+Jimy Dudhia\
+@Dustin I also agree. The developer only has to care about models that have their scheme in their RT suites
+
+Fanglin Yang\
+Also, different host model may have different requirement to meet "operational" standards.    We should not let one model's standard host hostage of other models
+
+chunxi zhang\
+26 SDFs are used in RTs
 
 
 ----------------
