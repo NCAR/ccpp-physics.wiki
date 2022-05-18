@@ -2,9 +2,17 @@
 ----------------
 ## Date: Wed 18 May 2022 (230-3pm)
 
-Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson.
+Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez Munoz.
 
+Fanglin presenting (one slide): https://docs.google.com/presentation/d/1PXtDWobuu_r1PZ0gEGBNoCXETr4Cvx36AuNg-3tNfkw/edit#slide=id.p
+Main points:
+* single precision 
+* GPU 
+* support for deep atmosphere modeling
+* 3D physics 
+* physics-dynamics coupling
 
+Ligia comment: Some of these discussions pertain a lot to the CCPP Framework (e.g., 3D approach), so it goes beyond this group
 
 
 
