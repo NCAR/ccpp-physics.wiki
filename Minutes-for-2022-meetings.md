@@ -12,11 +12,23 @@ Main points:
 * 3D physics 
 * physics-dynamics coupling
 
-Ligia comment: Some of these discussions pertain a lot to the CCPP Framework (e.g., 3D approach), so it goes beyond this group
+Future: invite guests to provide add'l perspective outside of this CCPP working group. 
 
+CHAT:
+Ligia Bernardet\
+Are these proposed discussions CCPP-specific? Is there a role for ICAMS in this discussion?
 
+Ligia Bernardet\
+Some of these discussions pertain a lot to the CCPP Framework (e.g., 3D approach), so it goes beyond this group
 
+Jimy Dudhia\
+ocean and wave model coupling
 
+Lisa Bengtsson\
+Ligia; Filip Vana at ECMWF worked on re-coding the IFS to work with single precision,  he could be a good person to ask to give an update on which processes to keep in double precision.
+
+Ligia Bernardet\
+@Lisa Great, let's make that connection
 
 ----------------
 ## Date: Wed 04 May 2022
