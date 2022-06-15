@@ -17,6 +17,9 @@ Ligia
 
 Ligia's slide deck for today: CCPP-Physics_Code_Mgmt_20220615: https://docs.google.com/presentation/d/1nB7nX-J59jySRK4Wj6x9Wo0CVUxijm2uT1TBgosIgAI/edit#slide=id.g134e4502a25_0_21.
 
+Laura Fowlder's presentation from the WRF/MPAS workshop at this link: .
+
+
 CHAT:
 
 James Doyle\
