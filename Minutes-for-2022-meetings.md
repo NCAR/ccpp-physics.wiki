@@ -4,6 +4,19 @@
 
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez Munoz.
 
+From Ligia's 14 June 2022 email:
+Hello CCPP Physics group,
+Here is what we have planned:
+- Announcement: No meeting on 6/29. If you are available/interested, please attend the talk about physics in single precision by Filip Vana (ECMWF) at 10 MT on that day.
+- Brief update about the upcoming CCPP v6 public release.
+- Update about the CCPP work that DTC will be conducting in the next period-of-performance (which starts on July 1).
+- NCAR SIMA review of CCPP starts on 6/16. Is there anyone that can provide a brief update on the goals and process for this review?
+- Main topic: Laura Fowler repeat the presentation she gave last week at the WRF/MPAS workshop about a shared repository of CCPP-compliant physics for the WRF/MPAS/CM1 models. While this content overlaps with what she already presented to us last April, it has additional details and it will be an opportunity for us to review and discuss the material.
+I am looking forward to our conversation!
+Ligia
+
+
+CHAT:
 
 
 
