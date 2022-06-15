@@ -2,9 +2,9 @@
 ----------------
 ## Date: Wed 15 June 2022 (230-3pm)
 
-Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez Munoz.
+Attendees: Mike Ek, Chunxi Zhang, Dustin Swales, Grant Firl, Jim Doyle, Jeremy Gibbs, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matthew Dawson, Pedro Jimenez Munoz.
 
-From Ligia's 14 June 2022 email:
+From Ligia's 14 June 2022 email to this group:
 Hello CCPP Physics group,
 Here is what we have planned:
 - Announcement: No meeting on 6/29. If you are available/interested, please attend the talk about physics in single precision by Filip Vana (ECMWF) at 10 MT on that day.
