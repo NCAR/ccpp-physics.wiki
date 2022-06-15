@@ -1,6 +1,6 @@
 # CCPP physics code management meeting notes
 ----------------
-## Date: Wed 15 June 2022 (230-3pm)
+## Date: Wed 15 June 2022
 
 Attendees: Mike Ek, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jeremy Gibbs, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matthew Dawson, Pedro Jimenez Munoz.
 
