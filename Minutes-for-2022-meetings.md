@@ -19,7 +19,6 @@ Ligia's slide deck for today: CCPP-Physics_Code_Mgmt_20220615: https://docs.goog
 
 Laura Fowlder's presentation from the WRF/MPAS workshop at this link: https://www2.mmm.ucar.edu/wrf/users/workshops/WS2022/full_presentations/session1.fowler.pdf.
 
-
 CHAT:
 
 James Doyle\
@@ -79,9 +78,17 @@ Jimy Dudhia\
 2:50 PM\
 Ideally in one place, and each model accesses it from github using manage_externals.
 
+Ligia Bernardet\
+3:00 PM\
+I think it would be helpful to continue this discussion in our next meeting, how we continue to collaborate.
 
+Lisa Bengtsson\
+3:01 PM\
+I would be curious to learn more about the current differences between MPAS, WRF and CM1 (e.g dycore... ).
 
-
+Jimy Dudhia\
+3:01 PM\
+CM1 is more WRF like, MPAS has no j index
 
 
 ----------------
