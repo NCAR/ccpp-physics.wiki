@@ -15,6 +15,12 @@ Here is what we have planned:
 I am looking forward to our conversation!
 Ligia
 
+Ligia's slide deck for today: CCPP-Physics_Code_Mgmt_20220615: https://docs.google.com/presentation/d/1nB7nX-J59jySRK4Wj6x9Wo0CVUxijm2uT1TBgosIgAI/edit#slide=id.g134e4502a25_0_21.
+
+
+
+
+
 
 CHAT:
 
