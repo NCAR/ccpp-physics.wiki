@@ -17,7 +17,7 @@ Ligia
 
 Ligia's slide deck for today: CCPP-Physics_Code_Mgmt_20220615: https://docs.google.com/presentation/d/1nB7nX-J59jySRK4Wj6x9Wo0CVUxijm2uT1TBgosIgAI/edit#slide=id.g134e4502a25_0_21.
 
-Laura Fowlder's presentation from the WRF/MPAS workshop at this link: .
+Laura Fowlder's presentation from the WRF/MPAS workshop at this link: https://www2.mmm.ucar.edu/wrf/users/workshops/WS2022/full_presentations/session1.fowler.pdf.
 
 
 CHAT:
@@ -25,6 +25,63 @@ CHAT:
 James Doyle\
 2:02 PM\
 I have another meeting at 2:30 MDT, and will have to drop after 30 mins.  
+
+Ligia Bernardet\
+l2:23 PM\
+@Jow, I was wrong. There is an error in the slide I showed, The RAP suite uses the MYNN sfc layer, as seen in the code (https://github.com/NOAA-EMC/fv3atm/blob/develop/ccpp/suites/suite_FV3_RAP.xml) and in the CCPP Scientific Doc (https://dtcenter.ucar.edu/GMTB/v6.0.0p/sci_doc/html/rap_suite_page.html). I will fix my slide.
+
+Joseph Olson\
+2:24 PM\
+OK, no worries.
+
+Jimy Dudhia\
+2:40 PM\
+I would say, yes we have the meta files, but mainly use them to document the arguments and hope to keep them compliant with other CCPP efforts.
+
+Grant Firl\
+2:41 PM\
+Is there corresponding metadata for the MPAS host?
+
+Jimy Dudhia\
+2:43 PM\
+I don't know what stage that effort is at, but I doubt it progressed far.
+
+Ligia Bernardet\
+2:43 PM\
+@Jimy Tks
+
+Grant Firl\
+2:43 PM\
+But, there has been an attempt to keep physics metadata consistent across schemes?
+
+Jimy Dudhia\
+2:44 PM\
+Yes, we have used rules for meta files from some previous version of CCPP itself.
+
+Grant Firl\
+2:44 PM\
+OK, thanks. That's helpful.
+
+Ligia Bernardet\
+2:46 PM\
+Jimy, so there is a connection between the this effort and the (yet to be completed) CCPP Dictionary of Standard Names?
+
+Jimy Dudhia\
+2:48 PM\
+Yes, not updated to latest dictionary but at least same format for meta files.
+
+Ligia Bernardet\
+2:49 PM\
+Will a given parameterization (say, YSU PBL) be maintained both in the CCPP compliant shared physics repo and in the regular WRF, MPAS repos?
+Will you support simulations that combine CCPP-physics and non-CCPP-physics?
+
+Jimy Dudhia\
+2:50 PM\
+Ideally in one place, and each model accesses it from github using manage_externals.
+
+
+
+
 
 
 ----------------
