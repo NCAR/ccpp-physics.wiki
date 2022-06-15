@@ -92,7 +92,7 @@ CM1 is more WRF like, MPAS has no j index
 
 
 ----------------
-## Date: Wed 18 May 2022 (230-3pm)
+## Date: Wed 18 May 2022 (shortened meeting: 230-3pm)
 
 Attendees: Mike Ek, Andrew Hazelton, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez Munoz.
 
