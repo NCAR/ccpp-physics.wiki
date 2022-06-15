@@ -2,7 +2,7 @@
 ----------------
 ## Date: Wed 15 June 2022 (230-3pm)
 
-Attendees: Mike Ek, Chunxi Zhang, Dustin Swales, Grant Firl, Jim Doyle, Jeremy Gibbs, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matthew Dawson, Pedro Jimenez Munoz.
+Attendees: Mike Ek, Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jeremy Gibbs, Jimy Dudhia, Joe Olson, Laura Fowler, Ligia Bernardet, Lisa Bengtsson, Louisa Nance, Matthew Dawson, Pedro Jimenez Munoz.
 
 From Ligia's 14 June 2022 email to this group:
 Hello CCPP Physics group,
