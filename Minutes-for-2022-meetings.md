@@ -23,7 +23,9 @@ Ligia's slide deck for today: CCPP-Physics_Code_Mgmt_20220615: https://docs.goog
 
 
 CHAT:
-
+James Doyle\
+2:02 PM\
+I have another meeting at 2:30 MDT, and will have to drop after 30 mins.  
 
 
 ----------------
