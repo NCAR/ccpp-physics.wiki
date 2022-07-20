@@ -5,6 +5,8 @@
 Attendees: 
 
 
+Chat:
+
 
 ----------------
 ## Date: Wed 15 June 2022
