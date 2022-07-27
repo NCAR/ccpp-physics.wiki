@@ -2,7 +2,7 @@
 ----------------
 ## Date: Wed 27 July 2022
 
-Attendees: 
+Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz Kate Zhang, Andrew Hazelton
 
 [Slides](https://docs.google.com/presentation/d/1BK3MjD00EEUa_vxjOWVRx6qNPagW9RlUVsswRWZnWE8/edit#slide=id.p1)
 
