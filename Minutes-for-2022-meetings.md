@@ -7,10 +7,15 @@ Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jim
 [Slides](https://docs.google.com/presentation/d/1BK3MjD00EEUa_vxjOWVRx6qNPagW9RlUVsswRWZnWE8/edit#slide=id.p1)
 
 Ligia walked through her slide deck.
+
 2:15 -  Back and forth about which fork (NCAR/ufs-community) development PR's should point to. Small adjustment to text in the document.
+
 2:20 -  Some discussion on the Roles and Responsibility. Forking could lead to prolific fork with many feature branches, code managers need to manage and "trim" branches.
+
 2:30 -  Ultimately we have no ability tell people what to do with their own forks. The UFS-community fork will be maintained by us, so we wan keep it in good order. Remove point #3 from document on development guidance.
+
 2:40 - Documentation update in the fork? 
+
 2:45 - Considerations for other models. Jim Doyle mentioned that Neptune uses a copy of the ccpp code, as they are not contributing at the moment, but this will ultimately change.
 Chat:
 
