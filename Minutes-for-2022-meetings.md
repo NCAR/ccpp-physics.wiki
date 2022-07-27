@@ -4,6 +4,7 @@
 
 Attendees: 
 
+[Slides](https://docs.google.com/presentation/d/1BK3MjD00EEUa_vxjOWVRx6qNPagW9RlUVsswRWZnWE8/edit#slide=id.p1)
 
 Chat:
 
