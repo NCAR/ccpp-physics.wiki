@@ -5,6 +5,7 @@
 Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz Kate Zhang, Andrew Hazelton
 
 [Slides](https://docs.google.com/presentation/d/1BK3MjD00EEUa_vxjOWVRx6qNPagW9RlUVsswRWZnWE8/edit#slide=id.p1)
+Discussion about UFS Fork of CCPP Physics (see [document with guidelines](https://docs.google.com/document/d/1DgDrzyVfkC9sM5gM57vlI9KG133broIYQr8RkcDma3k/edit#heading=h.bsfn4r8tpzlq))
 
 Ligia walked through her slide deck.
 
@@ -17,7 +18,8 @@ Ligia walked through her slide deck.
 2:40 - Documentation update in the fork? 
 
 2:45 - Considerations for other models. Jim Doyle mentioned that Neptune uses a copy of the ccpp code, as they are not contributing at the moment, but this will ultimately change.
-Chat:
+
+Decision: Circulate the [Fork Guidelines document](https://docs.google.com/document/d/1DgDrzyVfkC9sM5gM57vlI9KG133broIYQr8RkcDma3k/edit#heading=h.bsfn4r8tpzlq) with this group (include those not present in today's meeting) and the UFS Steering Committee further to collect comments. 
 
 
 ----------------
