@@ -1,5 +1,18 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 24 August 2022
+
+***UPDATE: Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz Kate Zhang, Andrew Hazelton
+
+Jim Doyle and Alex Reinecke (NRL): presentation about their experience using CCPP in NEPTUNE. ***PRESENTATION LINK
+
+***other discussion
+
+CHAT:
+***copy/paste from google meet chat box
+
+
+----------------
 ## Date: Wed 27 July 2022
 
 Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz Kate Zhang, Andrew Hazelton
