@@ -2,9 +2,10 @@
 ----------------
 ## Date: Wed 24 August 2022
 
-***UPDATE: Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Jimy Dudhia, Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz Kate Zhang, Andrew Hazelton
+***UPDATE: Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle,  Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz, Kate Zhang, Lulin Xue, Alex Reinecke
 
 Jim Doyle and Alex Reinecke (NRL): presentation about their experience using CCPP in NEPTUNE. ***PRESENTATION LINK
+Alex mentioned that NRL contributions to CCPP repo are not prioritized to merge back into the main repo. Ligia explained that CCPP team was understaffed during the period when Dom, Grant and Laurie changed jobs. The CCPP team is in better position now to take care of the new activities. 
 
 ***other discussion
 
