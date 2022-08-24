@@ -4,8 +4,15 @@
 
 ***UPDATE: Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle,  Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz, Kate Zhang, Lulin Xue, Alex Reinecke
 
+Ligia introduced Lulin to the team and Lulin introduced himself in a bit more detail.
+
 Jim Doyle and Alex Reinecke (NRL): presentation about their experience using CCPP in NEPTUNE. ***PRESENTATION LINK
+
+Some exchanges took place between Alex and Fanglin on challenges related to the deep atmosphere dynamics and physics.
+
 Alex mentioned that NRL contributions to CCPP repo are not prioritized to merge back into the main repo. Ligia explained that CCPP team was understaffed during the period when Dom, Grant and Laurie changed jobs. The CCPP team is in better position now to take care of the new activities. 
+
+Jim talked about CCPP suites that have been tested in NEPTUNE. GFSv16 (Suite2) and GSDv1 (Suite 4?) results are shown. GFSv16 produced cold bias in low level relative to ERA5 reanalysis (maybe cloud radiation interactions, missing of low-level cloud etc.) NEPTUNE sensitivity to PBL and convection.
 
 ***other discussion
 
