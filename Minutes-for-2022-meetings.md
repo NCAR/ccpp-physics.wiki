@@ -12,7 +12,9 @@ Some exchanges took place between Alex and Fanglin on challenges related to the 
 
 Alex mentioned that NRL contributions to CCPP repo are not prioritized to merge back into the main repo. Ligia explained that CCPP team was understaffed during the period when Dom, Grant and Laurie changed jobs. The CCPP team is in better position now to take care of the new activities. 
 
-Jim talked about CCPP suites that have been tested in NEPTUNE. GFSv16 (Suite2) and GSDv1 (Suite 4?) results are shown. GFSv16 produced cold bias in low level relative to ERA5 reanalysis (maybe cloud radiation interactions, missing of low-level cloud etc.) NEPTUNE sensitivity to PBL and convection.
+Jim talked about CCPP suites that have been tested in NEPTUNE. GFSv16 (Suite2) and GSDv1 (Suite 4?) results are shown. GFSv16 produced cold bias in low level relative to ERA5 reanalysis (maybe cloud radiation interactions, missing of low-level cloud etc.) NEPTUNE sensitivity to PBL and convection. MYNN improved the results relative to Saturation Adjustment TKE EDMF PBL. Precipitation is sensitive to convection parameterizations. No one scheme outperforms other uniformly. CCPP is very helpful for testing different physics in NEPTUNE. New MYNN improves 200 hPa cold bias relative to old MYNN but is similar at 500 and 850 hPa. This far field effect from the PBL change needs further investigation (discussion with Joe Olson is needed). 
+
+
 
 ***other discussion
 
