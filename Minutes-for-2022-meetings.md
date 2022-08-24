@@ -15,8 +15,12 @@ Alex mentioned that NRL contributions to CCPP repo are not prioritized to merge 
 Jim talked about CCPP suites that have been tested in NEPTUNE. GFSv16 (Suite2) and GSDv1 (Suite 4?) results are shown. GFSv16 produced cold bias in low level relative to ERA5 reanalysis (maybe cloud radiation interactions, missing of low-level cloud etc.) NEPTUNE sensitivity to PBL and convection. MYNN improved the results relative to Saturation Adjustment TKE EDMF PBL. Precipitation is sensitive to convection parameterizations. No one scheme outperforms other uniformly. CCPP is very helpful for testing different physics in NEPTUNE. New MYNN improves 200 hPa cold bias relative to old MYNN but is similar at 500 and 850 hPa. This far field effect from the PBL change needs further investigation (discussion with Joe Olson is needed). 
 
 
-
 ***other discussion
+
+Fanglin asked about the large precipitation difference between NEPTUNE and GFS.
+Chunxi questioned about the Tiedtke results that the Tiedtke version may have bugs.
+Lulin asked if the similar small differences in the low level and large signal higher up exist when different physics were tested.
+
 
 CHAT:
 ***copy/paste from google meet chat box
