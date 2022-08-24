@@ -20,11 +20,16 @@ Jim talked about CCPP suites that have been tested in NEPTUNE. GFSv16 (Suite2) a
 Fanglin asked about the large precipitation difference between NEPTUNE and GFS.
 Chunxi questioned about the Tiedtke results that the Tiedtke version may have bugs.
 Lulin asked if the similar small differences in the low level and large signal higher up exist when different physics were tested.
-
+Lisa: If the test experiments carried out here considered the interactions among schemes? Careful design is needed.
 
 CHAT:
 ***copy/paste from google meet chat box
-
+Grant Firl - NOAA Affiliate2:29 PM
+There is a PR into ccpp-physics main as of today that has gone through UFS RTs. It should be merged within a week or so.
+Ligia Bernardet - NOAA Federal2:42 PM
+The "GSD" suite is now called the RAP suite
+Kate Zhang - NOAA Affiliate3:00 PM
+I have to leave for the other meeting.
 
 ----------------
 ## Date: Wed 27 July 2022
