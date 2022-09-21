@@ -1,5 +1,55 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 21 September 2022
+
+Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Joe Olson, Matthew Dawson, Jimy Dudhia, Jeff McQueen, Andy Hazelton
+
+[Slides](https://docs.google.com/presentation/d/1viNaJ4LuJZUTbZvpafdDoJGT0394AngMBElHyfmjC8E/edit#slide=id.p1)
+
+Discussion:
+
+There will not be CCPP releases to coincide with each SRW/MRW release. 
+No SCM standalone releases for each EPIC App release.
+Need to move to a "realtime" user documentation? (Not easy to maintain for the developers. Point users to Github issues/discussion for the latest info)
+
+UFS fork now pointing to ufs-community/ccpp-physics.
+Can't transfer GitHub Issues between organizations (NCAR/ufs-community).
+[Guidlines on UFS fork](https://docs.google.com/document/d/1DgDrzyVfkC9sM5gM57vlI9KG133broIYQr8RkcDma3k/edit#heading=h.bsfn4r8tpzlq)
+
+"Codeowners" for RTs?
+
+Actions:
+For Dustin: Create document on how to use remotes for developers in the new fork.
+
+Chat:
+James Doyle2:27 PM
+That's a good point about the github information in the pull requests etc.
+Jimy Dudhia2:37 PM
+You could even add an issue with a link
+Lisa Bengtsson - NOAA Federal2:37 PM
+It looks like in .gitmodules we are still pointing to:   url = https://github.com/NCAR/ccpp-framework
+oops that framework
+url = https://github.com/NCAR/ccpp-physics
+Grant Firl - NOAA Affiliate2:38 PM
+https://github.com/NOAA-EMC/fv3atm/blob/develop/.gitmodules
+Dustin:38 PM
+Guidance on working with "the fork":
+https://docs.google.com/document/d/1DgDrzyVfkC9sM5gM57vlI9KG133broIYQr8RkcDma3k/edit#heading=h.bsfn4r8tpzlq
+Grant Firl - NOAA Affiliate2:38 PM
+@Lisa, It looks to me like fv3atm develop is pointing to ufs-community/ufs/dev
+Lisa Bengtsson - NOAA Federal2:39 PM
+hm, I think I'm looking in the wrong place
+Dustin2:39 PM
+@Lisa 
+https://github.com/NOAA-EMC/fv3atm/commit/dab7d71b2bf1ab2c8dc66353e617e8552efceec3
+Lisa Bengtsson - NOAA Federal2:41 PM
+Maybe ufs-weather-model is not pointing to this updated NOAA-EMC/FV3?
+chunxi zhang - NOAA Affiliate2:41 PM
+@Lisa, If you cloned the ufs-weather-model just now, in FV3 directory, it still pointed to NCAR because the merge of the PR https://github.com/ufs-community/ufs-weather-model/pull/1429 is on the way.
+Lisa Bengtsson - NOAA Federal2:41 PM
+yes
+I see now
+
 ## Date: Wed 6 September 2022
 
 Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle,  Laura Fowler, Ligia Bernardet, Pedro Jimenez Munoz, Kate Zhang, Lulin Xue, Alex Reinecke
