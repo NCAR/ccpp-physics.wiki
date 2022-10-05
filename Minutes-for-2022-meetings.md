@@ -1,5 +1,48 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 5 October 2022
+Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Matthew Dawson, Jimy Dudhia, Jeff McQueen, Andy Hazelton
+
+Semantic versioning change: https://semver.org/
+Plans for UFS fork:
+- Announcement in NCAR/ccpp-physics
+- Lisa sent email to PSL developers to submit PRs to The UFS Fork.
+- Lisa will advertise
+- GSL still thinking about next steps.
+
+Chat Notes:
+Matthew Dawson2:08 PM
+https://semver.org/
+chunxi zhang - NOAA Affiliate2:31 PM
+https://docs.google.com/document/d/1UPt5x2Ef3FjWvFvn-RVYmaMdIje1RZilAHuteu61ed0/edit
+Lisa Bengtsson - NOAA Federal2:36 PM
+Can someone past the wiki slides in the chat?
+paste
+Jimy Dudhia2:40 PM
+It may be that someone from a different center affects your code and you want to know that
+Ligia Bernardet - NOAA Federal2:41 PM
+points of contact https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0
+https://docs.google.com/presentation/d/1monbqg4FLkNPNknWcmA2Z0Bye1kv9tI2G8ifRIUEyWc/edit#slide=id.g160509d43a4_0_12
+Jimy Dudhia2:43 PM
+If someone forks the ccpp physics, do the codeowners go with it?
+Dustin Swales2:44 PM
+@Jimy. At the moment, yes
+Jimy Dudhia2:44 PM
+OK
+Jimy Dudhia2:51 PM
+pbl generic common seems to have specific GFS physics switches in it.
+Dustin Swales2:53 PM
+Not too generic
+Jimy Dudhia2:54 PM
+hence the GFS in the name for this case
+Jimy Dudhia2:58 PM
+yes, they fill tracers according to microphysics options (GFS switches)
+Jimy Dudhia3:00 PM
+the codeowners for some of the GFS interstitials need to be GFS people
+Ligia Bernardet - NOAA Federal3:00 PM
+https://github.com/ufs-community/ccpp-physics/wiki/Guidance-for-Managing-CCPP-Physics-UFS-Application-Fork
+
+
 ## Date: Wed 21 September 2022
 
 Attendees: Chunxi Zhang, Dustin Swales, Fanglin Yang, Grant Firl, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Joe Olson, Matthew Dawson, Jimy Dudhia, Jeff McQueen, Andy Hazelton
