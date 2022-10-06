@@ -9,16 +9,16 @@ Backwards (in)Compatibility
 - Matt recommended we look into Semantic versioning change: https://semver.org/
 
 UFS fork
-- The fork is up and running at https://github.com/ufs-community/ccpp-physics/
-- We decided to make a change to the [UFS Fork Guidelines](https://github.com/ufs-community/ccpp-physics/wiki/Guidance-for-Managing-CCPP-Physics-UFS-Application-Fork so that all development targeted for the UFS is directed to the UFS Fork (and not directly to the authoritative repo)
-- Dustin will check if there is a way in GitHub to prevent CODEOWNERS being tapped on twice to review the same code (once in the UFS Fork, then again in the authoritative repo)
-- We decided to assign points-of-contact (aka, CODEOWNERS) to some interstitial schemes (e.g., thompson pre and post should have the same codeowners as the thompson scheme itself). Dustin will begin populating [table](https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0).
-- After that, Ligia will contact points-of-contact (aka, CODEOWNERS) to request that they review PRs on the Fork
+- The fork is up and running at https://github.com/ufs-community/ccpp-physics/.
+- We decided to make a change to the [UFS Fork Guidelines](https://github.com/ufs-community/ccpp-physics/wiki/Guidance-for-Managing-CCPP-Physics-UFS-Application-Fork) so that all development targeted for the UFS is directed to the UFS Fork (and not directly to the authoritative repo).
+- Dustin will check if there is a way in GitHub to prevent CODEOWNERS being tapped on twice to review the same code (once in the UFS Fork, then again in the authoritative repo).
+- After that, Ligia will contact points-of-contact (aka, CODEOWNERS) to request that they review PRs on the Fork.
+- We decided to assign points-of-contact (aka, CODEOWNERS) to some interstitial schemes (e.g., thompson pre and post should have the same codeowners as the thompson scheme itself). Dustin will begin populating [table].(https://docs.google.com/spreadsheets/d/14y0Th_sSpCqlssEMNfSZ_Ni9wrpPqfpPY0kRG7jCZB8/edit#gid=0).
 - We need to further advertise the fork
-  - Ligia will post a blurb in NCAR/ccpp-physics wiki
+  - Ligia will post a blurb in NCAR/ccpp-physics wiki.
   - Lisa sent email to PSL developers to submit PRs to the UFS Fork.
-  - Lisa will advertise in UFS-R2O Physics team meeting
-  - GSL still thinking about next steps about their code mgmt to submit physics to the UFS
+  - Lisa will advertise in UFS-R2O Physics team meeting.
+  - GSL still thinking about next steps about their code mgmt to submit physics to the UFS.
 
 The group would like to (re)discuss the topic of standardization of scheme nomenclature and structure of interstitials in a future meeting.
 
