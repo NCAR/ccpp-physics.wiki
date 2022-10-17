@@ -13,7 +13,7 @@ The day-to-day management of this code repository is under the purview of the De
   - Physical Sciences Laboratory (PSL)
   - National Severe Storms Laboratory (NSSL)
 
-There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here. Questions or comments about this effort can be directed to the [CCPP Forum](https://dtcenter.org/forum/ccpp-user-support).
+There is an ongoing effort to formalize and document the code management practices and policies. As they mature, they will be listed here. Questions or comments about this effort can be directed to the [CCPP GitHub Discussions](https://github.com/NCAR/ccpp-physics/discussions).
 
 * [Meeting Minutes](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Code-Management-Meeting-Minutes)
 * [Primary Schemes Points of Contact (PoCs)](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact)
