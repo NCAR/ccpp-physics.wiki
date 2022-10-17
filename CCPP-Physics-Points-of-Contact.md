@@ -15,9 +15,9 @@ A list of primary physics schemes and their PoCs can be found [here](https://doc
   - Working knowledge of scheme in scientific and technical terms
   - Working knowledge of git/GitHub
 
-From a technical standpoint, PoCs are implemented as [GitHub code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners). When a pull request (PR) modifying a primary scheme is issued:
+From a technical standpoint, PoCs may be manually tagged or implemented as [GitHub code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners). When a pull request (PR) modifying a primary scheme is issued:
 
-- PoCs receive automatic request for review
+- PoCs receive request for review
 - CCPP code managers may solicit additional reviewers
 - PoCs should provide a timely review or remove themselves from list of reviewers
 - PoCs can consult primary scheme developers and/or subject-matter experts to support their review
