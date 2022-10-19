@@ -18,6 +18,10 @@ If PRs to ccpp-physics cause ccpp_prebuild to break for a given host, that host 
 Proposal: Use CI to run ccpp_prebuild for all participating models when PRs are submitted to the main branch, alert hosts of failures, and have them fix the problem in a timely manner
 Next step: DTC to meet with NRL code managers to discuss
 
+NRL's recent issue is that a variable need to be saved in the restart file but is currently not in, which does not cause compile failure but will change the results.
+
+Grant's comments: two types of problems. One is when new physics variables are added that breaks the compilation. The other is the I/O files need to be updated when changes are introduced. 
+
 * Can versioning of schemes help?
 
 Structure of interstitial schemes
