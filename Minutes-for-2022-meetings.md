@@ -8,7 +8,16 @@ We have a new page of the NCAR/ccpp-physics wiki (https://github.com/NCAR/ccpp-p
 
 Backwards (in)Compatibility
 * A DTC proposal
-** 
+NRL's host model meta data is no longer updated with the physics meta data update. Want to know when to update the host model side codes when physics updates are introduced. DTC proposes to use github functionality to automatically test the compatibility using ccpp_prebuild.py. This will be run at the background (on github server) and produce results. 
+
+Compatibility between host and ccpp-physics is
+Not strictly related to changes in ccpp-physics interfaces (physics .meta files)
+Not strictly related to changes in a given host’s interface (host .meta file)
+Related to the “glue” between ccpp-physics and the host: ccpp_prebuild
+If PRs to ccpp-physics cause ccpp_prebuild to break for a given host, that host needs to be alerted!
+Proposal: Use CI to run ccpp_prebuild for all participating models when PRs are submitted to the main branch, alert hosts of failures, and have them fix the problem in a timely manner
+Next step: DTC to meet with NRL code managers to discuss
+
 * Can versioning of schemes help?
 
 Structure of interstitial schemes
