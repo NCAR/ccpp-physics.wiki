@@ -48,7 +48,8 @@ Rename the suite level interstitial code. Most of interstitial code started with
     GFS_PBL_generic_pre  => suite_int_PBL_pre
     GFS_suite_interstitial_1 (2, 3, 4, 5) => ?
 
-
+Ligia's question: If host models are different, should the interstitial files be more specific? 
+Joe's comment: Should not use GFS or UFS as the suite name. 
 
 
 Chat Notes:
@@ -70,6 +71,42 @@ Grant Firl - NOAA Affiliate2:18 PM
 host metadata only
 Jimy Dudhia2:32 PM
 developers may want to version their own schemes for other reasons, and would be free to do so
+Grant Firl - NOAA Affiliate2:33 PM
+I agree Jimy. I still think that there is a use for schemes to have a version associated with them, I'm just not sure that it makes sense for the CCPP to assign that.
+Dustin Swales2:34 PM
+My concern is with potential conflicts with schemes that already do their own versioning.
+Fanglin Yang - NOAA Federal2:47 PM
+host_app ?
+Jimy Dudhia2:47 PM
+UFS may be too general for dycores (in future)
+Andrew Hazelton - NOAA Affiliate2:48 PM
+Have to leave a few minutes early - thanks Ligia and all!
+Grant Firl - NOAA Affiliate2:49 PM
+Yes, Lulin. Good point. The naming convention of scheme_name.host.F90 does work for this (SCM and FV3 can use same SDF)
+Dustin Swales2:34 PM
+My concern is with potential conflicts with schemes that already do their own versioning.
+Fanglin Yang - NOAA Federal2:47 PM
+host_app ?
+Jimy Dudhia2:47 PM
+UFS may be too general for dycores (in future)
+Andrew Hazelton - NOAA Affiliate2:48 PM
+Have to leave a few minutes early - thanks Ligia and all!
+Grant Firl - NOAA Affiliate2:49 PM
+Yes, Lulin. Good point. The naming convention of scheme_name.host.F90 does work for this (SCM and FV3 can use same SDF)
+Jimy Dudhia2:50 PM
+They may have different index orders
+Grant Firl - NOAA Affiliate2:51 PM
+I'm not sure that there is a general answer for all hosts/scheme types.
+Jimy Dudhia2:52 PM
+GFS_PBL_generic_pre is very host specific by the way
+Grant Firl - NOAA Affiliate2:53 PM
+Yes, it is preparing arrays for vertical diffusion by any PBL scheme that expects an array of constituents to diffuse
+Dustin Swales2:53 PM
+If there is one thing that come of this, I hope it's the demise of GFS_suite_interstitial_1/2/3/4/5!
+Lisa Bengtsson - NOAA Federal2:54 PM
+^ yes
+Joseph Olson - NOAA Federal2:54 PM
+^^ agreed
 
 
 ## Date: Wed 5 October 2022
