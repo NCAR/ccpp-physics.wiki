@@ -48,6 +48,10 @@ Rename the suite level interstitial code. Most of interstitial code started with
     GFS_PBL_generic_pre  => suite_int_PBL_pre
     GFS_suite_interstitial_1 (2, 3, 4, 5) => ?
 
+Some interstitial code could be combined?
+
+Some interstitial code can be cleaned up?
+
 Ligia's question: If host models are different, should the interstitial files be more specific? 
 Joe's comment: Should not use GFS or UFS as the suite name. 
 
@@ -107,6 +111,8 @@ Lisa Bengtsson - NOAA Federal2:54 PM
 ^ yes
 Joseph Olson - NOAA Federal2:54 PM
 ^^ agreed
+Grant Firl - NOAA Affiliate2:55 PM
+There is A LOT of room for improvement in all interstitial organization.
 
 
 ## Date: Wed 5 October 2022
