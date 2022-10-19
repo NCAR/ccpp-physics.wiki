@@ -21,6 +21,7 @@ Next step: DTC to meet with NRL code managers to discuss
 NRL's recent issue is that a variable need to be saved in the restart file but is currently not in, which does not cause compile failure but will change the results.
 
 Grant's comments: two types of problems. One is when new physics variables are added that breaks the compilation. The other is the I/O files need to be updated when changes are introduced. 
+Chunxi's comment: Global version of USF pass the RAP suite restart test but not the regional version. 
 
 * Can versioning of schemes help?
 
@@ -58,7 +59,8 @@ Lisa Bengtsson - NOAA Federal2:14 PM
 Does the RAP suite pass restart reproducibility test in UFS?
 Grant Firl - NOAA Affiliate2:18 PM
 host metadata only
-
+Jimy Dudhia2:32 PM
+developers may want to version their own schemes for other reasons, and would be free to do so
 
 
 ## Date: Wed 5 October 2022
