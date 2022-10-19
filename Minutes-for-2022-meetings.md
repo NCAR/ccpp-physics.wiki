@@ -6,7 +6,7 @@ Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet
 A brief announcement about the ccpp-physics wiki 
 
 
-Backwards (in)Compatibility
+Backwards Compatibility
 
 
 Structure of interstitial schemes
