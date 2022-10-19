@@ -6,8 +6,9 @@ Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet
 A brief announcement about the ccpp-physics wiki 
 We have a new page of the NCAR/ccpp-physics wiki (https://github.com/NCAR/ccpp-physics/wiki/Supporting-CCPP-for-various-host-models). Please read it and let us know if you have any comments or suggestions.
 
-Backwards Compatibility
+Backwards (in)Compatibility
 * A DTC proposal
+** 
 * Can versioning of schemes help?
 
 Structure of interstitial schemes
