@@ -59,60 +59,100 @@ Joe's comment: Should not use GFS or UFS as the suite name.
 Chat Notes:
 Ligia Bernardet - NOAA Federal2:01 PM
 https://docs.google.com/presentation/d/1M8sB_4TqwnJY46uPOMAkfCryILaOel2FO8LhjOOoYSI/edit#slide=id.p1
+
 Grant Firl - NOAA Affiliate2:05 PM
 Ligia, everyone else can hear.
+
 Andrew Hazelton - NOAA Affiliate2:05 PM
 I can hear OK
+
 You2:05 PM
 Ligia cannot hear anyone
+
 Kate Zhang - NOAA Affiliate2:05 PM
 I can hear
+
 Grant Firl - NOAA Affiliate2:11 PM
 It checks out the top of the development branch of the host to try ccpp_prebuild.py with the updated physics code.
+
 Lisa Bengtsson - NOAA Federal2:14 PM
 Does the RAP suite pass restart reproducibility test in UFS?
+
 Grant Firl - NOAA Affiliate2:18 PM
 host metadata only
+
 Jimy Dudhia2:32 PM
 developers may want to version their own schemes for other reasons, and would be free to do so
+
 Grant Firl - NOAA Affiliate2:33 PM
 I agree Jimy. I still think that there is a use for schemes to have a version associated with them, I'm just not sure that it makes sense for the CCPP to assign that.
+
 Dustin Swales2:34 PM
 My concern is with potential conflicts with schemes that already do their own versioning.
+
 Fanglin Yang - NOAA Federal2:47 PM
 host_app ?
+
 Jimy Dudhia2:47 PM
 UFS may be too general for dycores (in future)
+
 Andrew Hazelton - NOAA Affiliate2:48 PM
 Have to leave a few minutes early - thanks Ligia and all!
+
 Grant Firl - NOAA Affiliate2:49 PM
 Yes, Lulin. Good point. The naming convention of scheme_name.host.F90 does work for this (SCM and FV3 can use same SDF)
+
 Dustin Swales2:34 PM
 My concern is with potential conflicts with schemes that already do their own versioning.
+
 Fanglin Yang - NOAA Federal2:47 PM
 host_app ?
+
 Jimy Dudhia2:47 PM
 UFS may be too general for dycores (in future)
+
 Andrew Hazelton - NOAA Affiliate2:48 PM
 Have to leave a few minutes early - thanks Ligia and all!
+
 Grant Firl - NOAA Affiliate2:49 PM
 Yes, Lulin. Good point. The naming convention of scheme_name.host.F90 does work for this (SCM and FV3 can use same SDF)
+
 Jimy Dudhia2:50 PM
 They may have different index orders
+
 Grant Firl - NOAA Affiliate2:51 PM
 I'm not sure that there is a general answer for all hosts/scheme types.
+
 Jimy Dudhia2:52 PM
 GFS_PBL_generic_pre is very host specific by the way
+
 Grant Firl - NOAA Affiliate2:53 PM
 Yes, it is preparing arrays for vertical diffusion by any PBL scheme that expects an array of constituents to diffuse
+
 Dustin Swales2:53 PM
 If there is one thing that come of this, I hope it's the demise of GFS_suite_interstitial_1/2/3/4/5!
+
 Lisa Bengtsson - NOAA Federal2:54 PM
 ^ yes
+
 Joseph Olson - NOAA Federal2:54 PM
 ^^ agreed
+
 Grant Firl - NOAA Affiliate2:55 PM
 There is A LOT of room for improvement in all interstitial organization.
+
+Grant Firl - NOAA Affiliate2:56 PM
+Moorthi and Fanglin say that cnvc90 needs to stay due to legacy output requirements
+
+Dustin Swales2:56 PM
+There is an old issue, opened 2-years ago by Dom, discussing this. https://github.com/NCAR/ccpp-physics/issues/495
+I plan on addressing this on the next few months.
+
+Grant Firl - NOAA Affiliate2:57 PM
+But, perhaps its functionality could be reorganized!
+
+Lisa Bengtsson - NOAA Federal2:57 PM
+Thank you for this discussion!
 
 
 ## Date: Wed 5 October 2022
