@@ -1,5 +1,21 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 19 October 2022
+Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Matthew Dawson, Jimy Dudhia, Jeff McQueen, Andy Hazelton, Lulin Xue, Fanglin Yang, Li Zhang,
+
+A brief announcement about the ccpp-physics wiki 
+
+
+Backwards (in)Compatibility
+
+
+Structure of interstitial schemes
+
+
+Chat Notes:
+
+
+
 ## Date: Wed 5 October 2022
 Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Matthew Dawson, Jimy Dudhia, Jeff McQueen, Andy Hazelton
 
