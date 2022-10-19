@@ -39,6 +39,8 @@ Ligia's comment: CCPP did not apply the semantic versioning of schemes in the pa
 Alex's comment: Can add extra digit to the version number within a major release.  
 Dustin's comment: CI test will help identify the broken point. 
 
+At this point the group does not see a need to introduce versioning. We could discuss further when Matt is present, since he was the one who brought up this topic.
+
 Structure of interstitial schemes
 Three levels of interstitial codes: scheme level, suite level, and small tasks.
 
@@ -53,7 +55,9 @@ Some interstitial code could be combined?
 Some interstitial code can be cleaned up?
 
 Ligia's question: If host models are different, should the interstitial files be more specific? 
-Joe's comment: Should not use GFS or UFS as the suite name. 
+Joe's comment: Should not use GFS or UFS as the suite name.
+
+We decided to continue this discussion about interstitials next time. 
 
 
 Chat Notes:
