@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 19 October 2022
-Attendees: Chunxi Zhang, Dustin Swales, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke, Jim Doyle
+Attendees: Chunxi Zhang, Dustin Swales, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke, Jim Doyle, Fanglin Yang, 
 
 A brief announcement about the ccpp-physics wiki 
 We have a new page of the NCAR/ccpp-physics wiki (https://github.com/NCAR/ccpp-physics/wiki/Supporting-CCPP-for-various-host-models). Please read it and let us know if you have any comments or suggestions.
@@ -40,6 +40,15 @@ Alex's comment: Can add extra digit to the version number within a major release
 Dustin's comment: CI test will help identify the broken point. 
 
 Structure of interstitial schemes
+Three levels of interstitial codes: scheme level, suite level, and small tasks.
+
+Should we rename the suite level interstitial code? 
+Rename the suite level interstitial code. Most of interstitial code started with “GFS_”? For example:
+    GFS_suite_interstitial_rad_reset => suite_int_rad_reset
+    GFS_PBL_generic_pre  => suite_int_PBL_pre
+    GFS_suite_interstitial_1 (2, 3, 4, 5) => ?
+
+
 
 
 Chat Notes:
