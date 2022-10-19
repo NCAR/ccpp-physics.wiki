@@ -24,10 +24,37 @@ Grant's comments: two types of problems. One is when new physics variables are a
 
 * Can versioning of schemes help?
 
+A suggestion was made to consider semantic versioning of schemes 
+Given a version number MAJOR.MINOR.PATCH, increment the
+MAJOR version when you make incompatible API changes
+MINOR version when you add functionality in a backwards compatible manner
+PATCH version when you make backwards compatible bug fixes
+That could alert hosts that care about a given scheme wrt of backward incompatibility. Would that be helpful?
+If so, we could add a line or file to each scheme detailing the version and increment it as development goes forward?
+But note that CCPP is used as suites (not as individual schemes), so versions of individual schemes may be of limited use
+
+Pedro's comments: Change the CCPP-physics version with the version number. 
+
 Structure of interstitial schemes
 
 
 Chat Notes:
+Ligia Bernardet - NOAA Federal2:01 PM
+https://docs.google.com/presentation/d/1M8sB_4TqwnJY46uPOMAkfCryILaOel2FO8LhjOOoYSI/edit#slide=id.p1
+Grant Firl - NOAA Affiliate2:05 PM
+Ligia, everyone else can hear.
+Andrew Hazelton - NOAA Affiliate2:05 PM
+I can hear OK
+You2:05 PM
+Ligia cannot hear anyone
+Kate Zhang - NOAA Affiliate2:05 PM
+I can hear
+Grant Firl - NOAA Affiliate2:11 PM
+It checks out the top of the development branch of the host to try ccpp_prebuild.py with the updated physics code.
+Lisa Bengtsson - NOAA Federal2:14 PM
+Does the RAP suite pass restart reproducibility test in UFS?
+Grant Firl - NOAA Affiliate2:18 PM
+host metadata only
 
 
 
