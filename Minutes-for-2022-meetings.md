@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 19 October 2022
-Attendees: Chunxi Zhang, Dustin Swales, Laura Fowler, Jim Doyle, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke
+Attendees: Chunxi Zhang, Dustin Swales, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke
 
 A brief announcement about the ccpp-physics wiki 
 We have a new page of the NCAR/ccpp-physics wiki (https://github.com/NCAR/ccpp-physics/wiki/Supporting-CCPP-for-various-host-models). Please read it and let us know if you have any comments or suggestions.
@@ -33,7 +33,10 @@ That could alert hosts that care about a given scheme wrt of backward incompatib
 If so, we could add a line or file to each scheme detailing the version and increment it as development goes forward?
 But note that CCPP is used as suites (not as individual schemes), so versions of individual schemes may be of limited use
 
-Pedro's comments: Change the CCPP-physics version with the version number. 
+Pedro's comments: Change the CCPP-physics version with the version number.
+Ligia's comment: CCPP did not apply the semantic versioning of schemes in the past. 
+Alex's comment: Can add extra digit to the version number within a major release.  
+Dustin's comment: CI test will help identify the broken point. 
 
 Structure of interstitial schemes
 
