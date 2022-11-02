@@ -43,6 +43,9 @@ Many hosts also have different "species" of physics too, e.g. processed combined
 *processes
 Jimy Dudhia2:35 PM
 mp_thompson_pre only does things with error flags
+Jimy Dudhia2:37 PM
+I think we have to identify which interstitials are host-dependent
+Many of the GFS ones seem to be
 
 
 # CCPP physics code management meeting notes
