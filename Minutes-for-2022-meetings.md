@@ -1,10 +1,10 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 02 November 2022
-Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Pedro Jimenez, Joe Olson, Jimy Dudhia, Jeff Mcqueen, Matthew Dawson, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke, Jim Doyle, Fanglin Yang, Dustin Swales, Lisa Bengtsson, 
+Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Pedro Jimenez, Joe Olson, Jimy Dudhia, Jeff Mcqueen, Matthew Dawson, Andy Hazelton, Lulin Xue, Li Zhang | Dustin Swales, Lisa Bengtsson, Alex Reinecke, Fanglin Yang,
 
 Structure of interstitial schemes:
-
+Chunxi debriefs the team on the topic from the beginning. 
 
 Chat Notes:
 
