@@ -24,7 +24,7 @@ Ligia: Answer is yes to Chunxi's question. The design of CCPP is to have the fle
 
 Laura: What is the difference between wrapper and interstitial layer? Chunxi: use mp_thompson as an example to explain the difference. Suggest to combine the mp_thompson_pre and _post into mp_thompson scheme.
 
-
+Ligia: Maybe one way moving forward is to prototype or use an example to develop our thought processes and potential solution. Solutions can be different for different use cases. Laura: mp_thompson may not be the best example due to dimension limitations. Hope to keep the _pre and _post interstitial schemes so that MPAS can use the structure with different functions. 
 
 Chat Notes:
 
