@@ -18,9 +18,11 @@ From Grant: the goal is not to overly describe the rules for interstitial codes.
 
 From Ligia: Agree with Grant. The question should be "what is the naming convention for interstitial schemes?" Agree with Chunxi that the current naming structure is bad and need to change. The discussion should be on... Laura: interstitial layer is part of host models. They will be very different in different host models. It does matter for UFS to know the interstitial structure of MPAS.
 
-Chunxi's responses: Agree with Ligia on removing "GFS". Are there any host models that call the physics differently? Laura: MPAS and WRF are very different than UFS. State variables are not updated the same way as UFS. The order and function of interstitial codes are different too. Chunxi: 
+Chunxi's responses: Agree with Ligia on removing "GFS". Are there any host models that call the physics differently? Laura: MPAS and WRF are very different than UFS. State variables are not updated the same way as UFS. The order and function of interstitial codes are different too. Chunxi: Use wrapper for state variable updates???
 
-Ligia: Answer is yes to Chunxi's question. 
+Ligia: Answer is yes to Chunxi's question. The design of CCPP is to have the flexibility to call physics in different ways. 
+
+Laura: What is the difference between wrapper and interstitial layer?
 
 Chat Notes:
 
