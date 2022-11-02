@@ -28,7 +28,11 @@ Ligia: Maybe one way moving forward is to prototype or use an example to develop
 
 Jimy: Should identify which interstitial codes are independent relative to hosts. Grant: Will get big pushback from developers on what variables to use. 
 
-Pedro: If the IC is specific to a host, then the name should include the host name. Laura: Don't sure why the host model name should be in the interstitial code name.
+Pedro: If the IC is specific to a host, then the name should include the host name. Laura: Don't sure why the host model name should be in the interstitial code name. Pedro: If one has no background on what are out there and only has a dycore, it is helpful to have the host name in the interstitial schemes.
+
+Laura: Why should MPAS interstitial codes be part of the CCPP physics? It will become hard to manage when more host models are part of the CCPP ecosystem. 
+
+Ligia: Some host models do share interstitial schemes. 
 
 Chat Notes:
 
@@ -48,6 +52,13 @@ mp_thompson_pre only does things with error flags
 Jimy Dudhia2:37 PM
 I think we have to identify which interstitials are host-dependent
 Many of the GFS ones seem to be
+Jimy Dudhia2:43 PM
+we are storing them all in the same directory in ccpp_physics
+chunxi zhang - NOAA Affiliate2:44 PM
+@Jimy, yes, and currently there are only a few different interstitials between SCM and FV3
+Jimy Dudhia2:45 PM
+other models will multiply this number
+
 
 
 # CCPP physics code management meeting notes
