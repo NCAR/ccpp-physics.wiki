@@ -1,5 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 02 November 2022
+Attendees: Chunxi Zhang, Dustin Swales, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke, Jim Doyle, Fanglin Yang, 
+
+
+
+Chat Notes:
+
+# CCPP physics code management meeting notes
+----------------
 ## Date: Wed 19 October 2022
 Attendees: Chunxi Zhang, Dustin Swales, Ligia Bernardet, Lisa Bengtsson, Pedro Jimenez, Joe Olson, Jimy Dudhia, Andy Hazelton, Lulin Xue, Li Zhang, Alex Reinecke, Jim Doyle, Fanglin Yang, 
 
