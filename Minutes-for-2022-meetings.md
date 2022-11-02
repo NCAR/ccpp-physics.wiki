@@ -14,7 +14,7 @@ Comment from Laura: Are these suggestions applied to all other developers? Feel 
 
 From Jimy: most of the existing codes are for GFS. It is reasonable to have GFS in the name. Chunxi: only a few interstitial codes are for the host model. Many are not. 
 
-From Grant: the goal is not to overly describe the rules for interstitial codes. Need some guidelines and suggestions for how to name the interstitial scheme names. 
+From Grant: the goal is not to overly describe the rules for interstitial codes. Need some guidelines and suggestions for how to name the interstitial scheme names. Names can be more descriptive than current forms. The bottomline is to come up with a guideline to make these names more meaningful and descriptive.
 
 
 Chat Notes:
