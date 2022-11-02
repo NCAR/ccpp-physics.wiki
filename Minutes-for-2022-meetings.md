@@ -26,7 +26,9 @@ Laura: What is the difference between wrapper and interstitial layer? Chunxi: us
 
 Ligia: Maybe one way moving forward is to prototype or use an example to develop our thought processes and potential solution. Solutions can be different for different use cases. Laura: mp_thompson may not be the best example due to dimension limitations. Hope to keep the _pre and _post interstitial schemes so that MPAS can use the structure with different functions. 
 
+Jimy: Should identify which interstitial codes are independent relative to hosts. Grant: Will get big pushback from developers on what variables to use. 
 
+Pedro: If the IC is specific to a host, then the name should include the host name. Laura: Don't sure why the host model name should be in the interstitial code name.
 
 Chat Notes:
 
