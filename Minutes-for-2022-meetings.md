@@ -10,7 +10,11 @@ Ligia comment: Simpler may not be better in many cases.
 
 Question 1: Should we rename the suite level interstitial code? Rename the interstitial scheme by removing "GFS_". How to deal with names like "GFS_suite_interstitial_1 (2,3,4,5).
 
-Comment from Laura: Are these suggestions applied to all other developers? Feel like this is a strong constraint for developers. The lack of flexibility seems to be difficult to follow.
+Comment from Laura: Are these suggestions applied to all other developers? Feel like this is a strong constraint for developers. The lack of flexibility seems to be difficult to follow. Interstitial codes should be associated with host model rather than with CCPP framework. 
+
+From Jimy: most of the existing codes are for GFS. It is reasonable to have GFS in the name. Chunxi: only a few interstitial codes are for the host model. Many are not. 
+
+From Grant: the goal is not to overly describe the rules for interstitial codes. Need some guidelines and suggestions for how to name the interstitial scheme names. 
 
 
 Chat Notes:
