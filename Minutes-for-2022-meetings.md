@@ -32,7 +32,7 @@ Pedro: If the IC is specific to a host, then the name should include the host na
 
 Laura: Why should MPAS interstitial codes be part of the CCPP physics? It will become hard to manage when more host models are part of the CCPP ecosystem. 
 
-Ligia: Some host models do share interstitial schemes. 
+Ligia: Some host models do share interstitial schemes. Laura: Physics should be independent and archived in CCPP-physics. Not the interstitial codes. Grant: It is not appropriate to label interstitial codes with dycore or host models. They just describe how host deals with variables, not strictly part of the host model. 
 
 Chat Notes:
 
