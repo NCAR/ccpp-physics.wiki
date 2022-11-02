@@ -66,7 +66,8 @@ Andrew Hazelton - NOAA Affiliate2:50 PM
 I have to duck out a few minutes early - thanks!
 Ligia Bernardet - NOAA Federal2:55 PM
 As we get ready to wrap up, please type here if you have suggestion on the next steps for going forward with this topic
-
+Jimy Dudhia2:59 PM
+I will send an idea
 
 
 # CCPP physics code management meeting notes
