@@ -18,9 +18,24 @@ From Grant: the goal is not to overly describe the rules for interstitial codes.
 
 From Ligia: Agree with Grant. The question should be "what is the naming convention for interstitial schemes?" Agree with Chunxi that the current naming structure is bad and need to change. The discussion should be on... Laura: interstitial layer is part of host models. They will be very different in different host models. It does matter for UFS to know the interstitial structure of MPAS.
 
+Chunxi's responses: Agree with Ligia on removing "GFS". Are there any host models that call the physics differently? Laura: MPAS and WRF are very different than UFS. State variables are not updated the same way as UFS. The order and function of interstitial codes are different too. Chunxi: 
 
+Ligia: Answer is yes to Chunxi's question. 
 
 Chat Notes:
+
+Jimy Dudhia2:17 PM
+GFS_suite_interstitial_rad_reset.F90 has code like this use machine,       only: kind_phys
+      use GFS_typedefs,  only: GFS_control_type
+      use CCPP_typedefs, only: GFS_interstitial_type
+You2:22 PM
+https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings
+Grant Firl - NOAA Affiliate2:24 PM
+Yes, different host models do many different orders with physics
+Grant Firl - NOAA Affiliate2:25 PM
+Many hosts also have different "species" of physics too, e.g. processed combined in different ways.
+*processes
+
 
 # CCPP physics code management meeting notes
 ----------------
