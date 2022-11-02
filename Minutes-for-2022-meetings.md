@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 02 November 2022
-Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Pedro Jimenez, Joe Olson, Jimy Dudhia, Jeff Mcqueen, Matthew Dawson, Andy Hazelton, Lulin Xue, Li Zhang | Dustin Swales, Lisa Bengtsson, Alex Reinecke, Fanglin Yang,
+Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Pedro Jimenez, Joe Olson, Jimy Dudhia, Jeff Mcqueen, Matthew Dawson, Andy Hazelton, Lulin Xue, Li Zhang, Mike Ek | Dustin Swales, Lisa Bengtsson, Alex Reinecke, Fanglin Yang,
 
 Structure of interstitial schemes:
 Chunxi debriefs the team on the topic from the beginning. There are three levels of interstitial schemes: 1. scheme level, 2. suite level, and 3. small task. Most lines in the SDF are interstitial schemes. Want to have a cleaner look of the SDF so that clean up of the interstitial schemes. 
