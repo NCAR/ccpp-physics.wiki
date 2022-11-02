@@ -20,11 +20,13 @@ From Ligia: Agree with Grant. The question should be "what is the naming convent
 
 Chunxi's responses: Agree with Ligia on removing "GFS". Are there any host models that call the physics differently? Laura: MPAS and WRF are very different than UFS. State variables are not updated the same way as UFS. The order and function of interstitial codes are different too. Chunxi: Use wrapper for state variable updates???
 
-Ligia: Answer is yes to Chunxi's question. The design of CCPP is to have the flexibility to call physics in different orders. 
+Ligia: Answer is yes to Chunxi's question. The design of CCPP is to have the flexibility to call physics in different ways. 
 
 Laura: What is the difference between wrapper and interstitial layer? Chunxi: use mp_thompson as an example to explain the difference. Suggest to combine the mp_thompson_pre and _post into mp_thompson scheme.
 
 Ligia: Maybe one way moving forward is to prototype or use an example to develop our thought processes and potential solution. Solutions can be different for different use cases. Laura: mp_thompson may not be the best example due to dimension limitations. Hope to keep the _pre and _post interstitial schemes so that MPAS can use the structure with different functions. 
+
+
 
 Chat Notes:
 
@@ -39,6 +41,8 @@ Yes, different host models do many different orders with physics
 Grant Firl - NOAA Affiliate2:25 PM
 Many hosts also have different "species" of physics too, e.g. processed combined in different ways.
 *processes
+Jimy Dudhia2:35 PM
+mp_thompson_pre only does things with error flags
 
 
 # CCPP physics code management meeting notes
