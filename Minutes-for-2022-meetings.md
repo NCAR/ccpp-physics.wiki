@@ -16,7 +16,8 @@ From Jimy: most of the existing codes are for GFS. It is reasonable to have GFS 
 
 From Grant: the goal is not to overly describe the rules for interstitial codes. Need some guidelines and suggestions for how to name the interstitial scheme names. Names can be more descriptive than current forms. The bottomline is to come up with a guideline to make these names more meaningful and descriptive.
 
-From Ligia: Agree with Grant. The question should be "what is the naming convention for interstitial schemes?" Agree with Chunxi that the current naming structure is bad and need to change. The discussion should be on: Laura: interstitial layer is part of host models. They will be very different in different host models. It does matter for UFS to know the interstitial structure of MPAS.
+From Ligia: Agree with Grant. The question should be "what is the naming convention for interstitial schemes?" Agree with Chunxi that the current naming structure is bad and need to change. The discussion should be on... Laura: interstitial layer is part of host models. They will be very different in different host models. It does matter for UFS to know the interstitial structure of MPAS.
+
 
 
 Chat Notes:
