@@ -34,6 +34,10 @@ Laura: Why should MPAS interstitial codes be part of the CCPP physics? It will b
 
 Ligia: Some host models do share interstitial schemes. Laura: Physics should be independent and archived in CCPP-physics. Not the interstitial codes. Grant: It is not appropriate to label interstitial codes with dycore or host models. They just describe how host deals with variables, not strictly part of the host model. 
 
+Pedro: Agree with Grant that there are more than one levels in the interstitial codes. Chunxi: Are we used just one data structure? Ligia: Not necessarily the case. Grant: That's why CCPP require variables at the intrinsic level. Chunxi: If IC has switches inside, then it has to be used by certain host model data structure. 
+
+Ligia: Like the form of today's meeting. Want to identify the problems, refine the questions. 
+
 Chat Notes:
 
 Jimy Dudhia2:17 PM
@@ -58,6 +62,10 @@ chunxi zhang - NOAA Affiliate2:44 PM
 @Jimy, yes, and currently there are only a few different interstitials between SCM and FV3
 Jimy Dudhia2:45 PM
 other models will multiply this number
+Andrew Hazelton - NOAA Affiliate2:50 PM
+I have to duck out a few minutes early - thanks!
+Ligia Bernardet - NOAA Federal2:55 PM
+As we get ready to wrap up, please type here if you have suggestion on the next steps for going forward with this topic
 
 
 
