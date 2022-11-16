@@ -32,6 +32,12 @@ Primary schemes matter too:
 2. A cohesive interstitial strategy more-or-less requires that all primary schemes are “on the same footing”
 
 CCPP Big Picture Thoughts:
+1. How do we strike a balance between developer flexibility and ensuring interoperability?
+2. Until now, CCPP has been “laissez-faire” with respect to organization. It seems like true interoperability across hosts requires a clearer division between primary/interstitial schemes and better guidelines for interstitial scheme structure (AKA suite construction)
+3. Do we even want interoperable interstitials? Should we expect each host to want to write their own?
+4. Do “pretty”/short SDFs matter more than giving users/developers a clearer picture of what is happening within a suite with “ugly”/long ones?
+
+
 
 Chat Notes:
 
