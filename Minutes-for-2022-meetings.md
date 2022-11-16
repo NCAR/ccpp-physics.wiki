@@ -3,10 +3,23 @@
 ## Date: Wed 16 November 2022
 Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Dustin Swales, Pedro Jimenez, Fanglin Yang, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Li Zhang | Alex Reinecke, Jimy Dudhia, Jeff Mcqueen, Mike Ek
 
-DTC's thoughts on CCPP interstitial schemes:
+Active discussions in the last two meetings. 
+
+DTC's thoughts on CCPP interstitial schemes: led by Grant. Slide available at: https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.p1 (will be moved to new place soon)
+
+Motivation: 1. Interoperability is not "deep". A category of structural/organizational dependence remains. 2. Too many interstitial schemes. 3. Host models provide little guidance for constructing suites from scratch.
+
+Goals: 1. Develop a strategy for improving the current set of IS (interstitial schemes). 2. Develop guidance for future interstitials, both within the UFS and for other hosts (while maintaining flexibility). 3. Use new interstitial guidance to better organize primary scheme code.
+
+Inventory of current IS: https://docs.google.com/spreadsheets/d/1_Zw5B49QM_HHgMhstwz_8xFkG9ygxvAkxKmpm2ECP28/edit#gid=368751223
+
 
 
 Chat Notes:
+
+Lisa Bengtsson - NOAA Federal2:02 PM
+haha!
+
 
 ## Date: Wed 02 November 2022
 Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Pedro Jimenez, Joe Olson, Jimy Dudhia, Jeff Mcqueen, Matthew Dawson, Andy Hazelton, Lulin Xue, Li Zhang, Mike Ek | Dustin Swales, Lisa Bengtsson, Alex Reinecke, Fanglin Yang,
