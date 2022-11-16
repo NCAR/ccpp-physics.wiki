@@ -13,6 +13,10 @@ Goals: 1. Develop a strategy for improving the current set of IS (interstitial s
 
 Inventory of current IS: https://docs.google.com/spreadsheets/d/1_Zw5B49QM_HHgMhstwz_8xFkG9ygxvAkxKmpm2ECP28/edit#gid=368751223
 
+Examples of different categories:
+1. Technical dependence on host: GFS_debug.F90. This was a conscious decision and only example.
+2. Organizational/Philosophical host dependence: Many instances. Assumptions about surface tiling, time-split, tracers (order), etc. Using hard-coded integer controls, UFS-specific diagnostic tendency (sparse array solution), coupling insertion code.
+3. Future CCPP Framework functionality:
 
 
 Chat Notes:
