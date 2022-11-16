@@ -37,12 +37,25 @@ CCPP Big Picture Thoughts:
 3. Do we even want interoperable interstitials? Should we expect each host to want to write their own?
 4. Do “pretty”/short SDFs matter more than giving users/developers a clearer picture of what is happening within a suite with “ugly”/long ones?
 
+Discussions:
+Ligia: Welcome comments from the audience.
 
+Joe: Should be cautious about making too many rules for the primary schemes. Some rules are already too hard to follow for physics developers. Not all the diagnostics the same. Some are just outputs used internally which should not be moved to the end. Grant: acknowledge different kinds of diagnostics. How about moving to just update tendencies from physics (no updates on states). Ligia: CESM needs more flexibility on tendency handling.
+
+Matt: Are we including chemistry in this concept. Tendencies in chemistry are too fast, impossible to follow the framework. Laura: WRF physics returns states not tendencies. Should leave the decision to developers how to handle tendencies. Lulin: blabla. Li Zhang: agree with Matt's concerns. The chemistry coupling with CCPP only concerns aerosol direct effect for now. In the future, we may include the secondary effects that will impact microphysics, which tangles the situations. Fanglin: Microphysics and gravity waves need to update states. It is hard for developers to follow the rule for all kinds of applications. Ligia: need subcomponents to be separated. Matt: Solving ODE for chemical reactions. Grant: not preventing the states to be updated internally. Just need a tendency at the end after the calculations. Matt: questions on should the chemical tracer tendencies be provided or an overall concentrations to be returned at the end. Li: some concerns on mass conservations. Fanglin: Ligia and Grant: in the SDF, which schemes are process-split and substepping so that the framework can handle the situations correctly to avoid complicated IS handling them differently. Lisa: confirm the proposed idea is to allow the framework to handle these consistently. Matt: might misunderstand the point.
+
+Ligia: Moving forward, continue the discussions. How many meetings do we want to focus on this topic.
 
 Chat Notes:
 
 Lisa Bengtsson - NOAA Federal2:02 PM
 haha!
+
+Fanglin Yang - NOAA Federal2:40 PM
+evaporation and condensation happen within microphysics, the tendencies are only diagnostics.
+
+Fanglin Yang - NOAA Federal2:54 PM
+https://docs.google.com/presentation/d/1xJVq1AHLdi7Q8tk7t2LSS_uwTQWldHCbpQHZOYoMTE8/edit#slide=id.p   GFS physics update sequence
 
 
 ## Date: Wed 02 November 2022
