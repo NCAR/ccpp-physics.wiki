@@ -9,15 +9,29 @@ DTC's thoughts on CCPP interstitial schemes: led by Grant. Slide available at: h
 
 Motivation: 1. Interoperability is not "deep". A category of structural/organizational dependence remains. 2. Too many interstitial schemes. 3. Host models provide little guidance for constructing suites from scratch.
 
-Goals: 1. Develop a strategy for improving the current set of IS (interstitial schemes). 2. Develop guidance for future interstitials, both within the UFS and for other hosts (while maintaining flexibility). 3. Use new interstitial guidance to better organize primary scheme code.
+Goals: 
+1. Develop a strategy for improving the current set of IS (interstitial schemes). 
+2. Develop guidance for future interstitials, both within the UFS and for other hosts (while maintaining flexibility). 
+3. Use new interstitial guidance to better organize primary scheme code.
 
 Inventory of current IS: https://docs.google.com/spreadsheets/d/1_Zw5B49QM_HHgMhstwz_8xFkG9ygxvAkxKmpm2ECP28/edit#gid=368751223
 
 Examples of different categories:
 1. Technical dependence on host: GFS_debug.F90. This was a conscious decision and only example.
 2. Organizational/Philosophical host dependence: Many instances. Assumptions about surface tiling, time-split, tracers (order), etc. Using hard-coded integer controls, UFS-specific diagnostic tendency (sparse array solution), coupling insertion code.
-3. Future CCPP Framework functionality:
+3. Future CCPP Framework functionality: Tendencies handling. Column mass adjustments. Debugging output. Constructing arrays of constituents to be operated on by physics and updating them. Conservation checking. Index and array transformation (including vertical flipping).
+4. Intrasuite timing assumption: Using assumptions about intrasuite timing and/or tendency application
 
+Preliminary Suggestions
+1. Convert ALL primary schemes to return tendencies only
+2. Remove all hard-coded control logic and all hard-coded constituent array assumptions
+3. What to do about diagnostics?
+
+Primary schemes matter too: 
+1. Primary schemes have made different decisions about things like
+2. A cohesive interstitial strategy more-or-less requires that all primary schemes are “on the same footing”
+
+CCPP Big Picture Thoughts:
 
 Chat Notes:
 
