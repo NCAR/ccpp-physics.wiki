@@ -44,7 +44,7 @@ Joe: Should be cautious about making too many rules for the primary schemes. Som
 
 Matt: Are we including chemistry in this concept. Tendencies in chemistry are too fast, impossible to follow the framework. Laura: WRF physics returns states not tendencies. Should leave the decision to developers how to handle tendencies. Lulin: blabla. Li Zhang: agree with Matt's concerns. The chemistry coupling with CCPP only concerns aerosol direct effect for now. In the future, we may include the secondary effects that will impact microphysics, which tangles the situations. Fanglin: Microphysics and gravity waves need to update states. It is hard for developers to follow the rule for all kinds of applications. Ligia: need subcomponents to be separated. Matt: Solving ODE for chemical reactions. Grant: not preventing the states to be updated internally. Just need a tendency at the end after the calculations. Matt: questions on should the chemical tracer tendencies be provided or an overall concentrations to be returned at the end. Li: some concerns on mass conservations. Fanglin: Ligia and Grant: in the SDF, which schemes are process-split and substepping so that the framework can handle the situations correctly to avoid complicated IS handling them differently. Lisa: confirm the proposed idea is to allow the framework to handle these consistently. Matt: might misunderstand the point.
 
-Ligia: Moving forward, continue the discussions. How many meetings do we want to focus on this topic.
+Ligia: Moving forward, continue the discussions. How many meetings do we want to focus on this topic?
 
 Chat Notes:
 
@@ -56,6 +56,18 @@ evaporation and condensation happen within microphysics, the tendencies are only
 
 Fanglin Yang - NOAA Federal2:54 PM
 https://docs.google.com/presentation/d/1xJVq1AHLdi7Q8tk7t2LSS_uwTQWldHCbpQHZOYoMTE8/edit#slide=id.p   GFS physics update sequence
+
+Dustin Swales2:54 PM
+I support to keep the conversation going
+
+Pedro Jimenez Munoz2:54 PM
+me too.
+
+Lisa Bengtsson - NOAA Federal2:54 PM
+Yes, me too
+
+Grant Firl - NOAA Affiliate2:55 PM
+I definitely support continuing to talk about it, but I don't want this to constantly dominate the conversation/meeting.
 
 
 ## Date: Wed 02 November 2022
