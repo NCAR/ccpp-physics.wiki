@@ -9,9 +9,23 @@ Active discussions in the last three meetings
 
 DTC's thoughts on CCPP interstitial schemes: led by Grant. Slide available at: https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.g18de6175f0e_0_63
 
-Grant: 
+Grant: Explain what CCPP interstitial schemes are to Julio and others. 
+
+Laura on MMM's perspective on this issue: 
 
 Chat Notes:
+
+Fanglin Yang - NOAA Federal2:04 PM
+
+Welcome Julio, nice to meet you again in this platform
+
+Julio Bacmeister2:06 PM
+
+Thanks Fanglin
+
+You2:06 PM
+
+Welcome on board, Julio!
 
 
 
