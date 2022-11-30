@@ -27,6 +27,8 @@ Laura on MMM's perspective on this issue:
 
 Grant: It does not help for the developer to decide whether tendencies to be updated or not in the light of interoperability. 
 Laura: Different hosts treat tendencies differently. Physics should be used within and outside of the CCPP world.
+Dustin: Have things done in the framework or by interstitial codes. Flexibility in physics or in host is a philosophical question.
+Laura: 
 
 Chat Notes:
 
@@ -68,7 +70,9 @@ Jimy Dudhia2:48 PM
 
 good point about microphysics update
 
+Grant Firl - NOAA Affiliate2:56 PM
 
+I would argue that allowing the physics developers to do what they want all the time leads to the long drivers in the first place when host modelers try to cobble everything together. This speaks precisely to one of the main goals of the CCPP
 
 ## Date: Wed 16 November 2022
 Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Dustin Swales, Pedro Jimenez, Fanglin Yang, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Li Zhang | Alex Reinecke, Jimy Dudhia, Jeff Mcqueen, Mike Ek
