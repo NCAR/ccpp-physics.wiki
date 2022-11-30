@@ -1,11 +1,15 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 30 November 2022
-Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Pedro Jimenez, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Mike Ek, Li Zhang | Alex Reinecke, Jimy Dudhia, Jeff Mcqueen, Fanglin Yang,
+Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Fanglin Yang, Dustin Swales, Pedro Jimenez, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Mike Ek, Jimy Dudhia, Li Zhang | Alex Reinecke, Jeff Mcqueen, 
+
+New member: Julio Bacmeister. CAM development chair. Will CCPP-ize CAM physics in the next several months.
 
 Active discussions in the last three meetings
 
 DTC's thoughts on CCPP interstitial schemes: led by Grant. Slide available at: https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.g18de6175f0e_0_63
+
+Grant: 
 
 Chat Notes:
 
