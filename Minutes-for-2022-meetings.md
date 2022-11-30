@@ -62,6 +62,7 @@ We're in violent agreement about the implementation of the interstitial code aro
 ... unless the low-level mp_gt_driver is rewritten to use (i,k) rather than (i,k,j).
 
 
+
 ## Date: Wed 16 November 2022
 Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Dustin Swales, Pedro Jimenez, Fanglin Yang, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Li Zhang | Alex Reinecke, Jimy Dudhia, Jeff Mcqueen, Mike Ek
 
