@@ -9,7 +9,12 @@ Active discussions in the last three meetings
 
 DTC's thoughts on CCPP interstitial schemes: led by Grant. Slide available at: https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.g18de6175f0e_0_63
 
-Grant: Explain what CCPP interstitial schemes are to Julio and others. 
+Grant: Explain what CCPP interstitial schemes are and the motivation of having this meeting to Julio and others. 
+Preliminary suggestions include convert primary schemes to return tendencies only and Remove all hard-coded control logic and all hard-coded constituent array assumptions
+
+Clarifications on "convert primary schemes to return tendencies only": 1. Not suggesting to change actual tendency application strategy! 2. Physics suites are given an input state and fill in an output state, but it is up to the host model to control how the REAL state is updated. So, we’re really only talking about how to update an internal physics state.
+
+
 
 Laura on MMM's perspective on this issue: 
 
@@ -27,7 +32,21 @@ You2:06 PM
 
 Welcome on board, Julio!
 
+You2:07 PM
 
+https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.g1a3fccc2e10_0_7
+
+Grant's google slides for today's discussion
+
+You2:12 PM
+
+https://docs.google.com/spreadsheets/d/1_Zw5B49QM_HHgMhstwz_8xFkG9ygxvAkxKmpm2ECP28/edit#gid=368751223
+
+Interstitial inventory
+
+Julio Bacmeister2:13 PM
+
+Yes. Thanks.
 
 ## Date: Wed 16 November 2022
 Attendees: Chunxi Zhang, Laura Fowler, Ligia Bernardet, Grant Firl, Dustin Swales, Pedro Jimenez, Fanglin Yang, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Li Zhang | Alex Reinecke, Jimy Dudhia, Jeff Mcqueen, Mike Ek
