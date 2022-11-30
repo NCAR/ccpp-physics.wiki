@@ -25,6 +25,9 @@ Laura on MMM's perspective on this issue:
 2. it is certainly easier to design interstitial source code when you have more than. on host model to deal with at once (ex., MPAS+WRF instead of MPAS and WRF separately).
 3. the developer is King with some guidance.
 
+Grant: It does not help for the developer to decide whether tendencies to be updated or not in the light of interoperability. 
+Laura: Different hosts treat tendencies differently. Physics should be used within and outside of the CCPP world.
+
 Chat Notes:
 
 Fanglin Yang - NOAA Federal2:04 PM
