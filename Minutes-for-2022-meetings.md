@@ -61,6 +61,10 @@ We're in violent agreement about the implementation of the interstitial code aro
 
 ... unless the low-level mp_gt_driver is rewritten to use (i,k) rather than (i,k,j).
 
+Jimy Dudhia2:48 PM
+
+good point about microphysics update
+
 
 
 ## Date: Wed 16 November 2022
