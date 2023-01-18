@@ -15,7 +15,7 @@ Julio: How CESM atmospheric physics fit in to the picture after CCPP is adopted?
 
 Ligia: Need another meeting to discuss Julio's questions.
 
-Chunxi and Ligia: How long into the future we need to support the code?
+Chunxi and Ligia: How long into the future we need to support the code? Hash indicates the exact code being used.
 
 Chat Notes:
 
