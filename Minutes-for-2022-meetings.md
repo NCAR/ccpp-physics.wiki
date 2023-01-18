@@ -23,6 +23,8 @@ CCPP release and UFS release should be coordinated. In between releases, hard to
 
 Joe: Don't even consider to take care of the user errors. 
 
+Lisa: There should be a UFS release include all the CCPP details but not checking out codes from different repos.
+
 Chat Notes:
 
 Jimy Dudhia2:28 PM
