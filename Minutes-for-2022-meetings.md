@@ -25,6 +25,8 @@ Joe: Don't even consider to take care of the user errors.
 
 Lisa: There should be a UFS release include all the CCPP details but not checking out codes from different repos.
 
+Dustin: Codes are set up when they are under development. Other places release when codes are frozen. 
+
 Chat Notes:
 
 Jimy Dudhia2:28 PM
