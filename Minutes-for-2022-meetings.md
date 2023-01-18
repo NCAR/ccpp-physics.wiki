@@ -19,7 +19,7 @@ Ligia: Need another meeting to discuss Julio's questions.
 
 Chunxi and Ligia: How long into the future we need to support the code? Hash indicates the exact code being used. Old version is still available for repeating experiments.
 
-CCPP release and UFS release should be coordinated. In between releases, hard to track and coordinate.
+CCPP release and UFS release should be coordinated. In between releases, hard to track and coordinate. Name the suite in a better way.
 
 Chat Notes:
 
