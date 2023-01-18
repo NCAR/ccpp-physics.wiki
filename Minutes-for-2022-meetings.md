@@ -21,6 +21,8 @@ Chunxi and Ligia: How long into the future we need to support the code? Hash ind
 
 CCPP release and UFS release should be coordinated. In between releases, hard to track and coordinate. Name the suite in a better way.
 
+Joe: Don't even consider to take care of the user errors. 
+
 Chat Notes:
 
 Jimy Dudhia2:28 PM
