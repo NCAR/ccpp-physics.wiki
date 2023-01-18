@@ -8,47 +8,6 @@ Active discussions in the last three meetings
 
 Chat Notes:
 
-Fanglin Yang - NOAA Federal2:04 PM
-
-Welcome Julio, nice to meet you again in this platform
-
-Julio Bacmeister2:06 PM
-
-Thanks Fanglin
-
-You2:06 PM
-
-Welcome on board, Julio!
-
-You2:07 PM
-
-https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.g1a3fccc2e10_0_7
-
-Grant's google slides for today's discussion
-
-You2:12 PM
-
-https://docs.google.com/spreadsheets/d/1_Zw5B49QM_HHgMhstwz_8xFkG9ygxvAkxKmpm2ECP28/edit#gid=368751223
-
-Interstitial inventory
-
-Julio Bacmeister2:13 PM
-
-Yes. Thanks.
-
-Grant Firl - NOAA Affiliate2:43 PM
-
-We're in violent agreement about the implementation of the interstitial code around Thompson. It is probably the worst "offender" of software layer bloat. Rather than being a CCPP design decision, this was the result of the underlying WRF-based mp_gt_driver being previously ported to GSM-based GFS, then FV3-based GFS, then finally to CCPP. We agree that it needs to be rewritten with mp_gt_driver as the "star", but I don't see how that gets around the need for interstitials ...
-
-... unless the low-level mp_gt_driver is rewritten to use (i,k) rather than (i,k,j).
-
-Jimy Dudhia2:48 PM
-
-good point about microphysics update
-
-Grant Firl - NOAA Affiliate2:56 PM
-
-I would argue that allowing the physics developers to do what they want all the time leads to the long drivers in the first place when host modelers try to cobble everything together. This speaks precisely to one of the main goals of the CCPP
 
 ## Date: Wed 30 November 2022
 Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Fanglin Yang, Dustin Swales, Pedro Jimenez, Joe Olson, Lisa Bengtsson, Matthew Dawson, Jeremy Gibbs, Andy Hazelton, Lulin Xue, Mike Ek, Jimy Dudhia, Li Zhang | Alex Reinecke, Jeff Mcqueen, 
