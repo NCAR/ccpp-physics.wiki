@@ -13,6 +13,8 @@ Use the same tag and hash across UFS and CCPP code base.
 
 Julio: How CESM atmospheric physics fit in to the picture after CCPP is adopted? Should CESM contribute to the CCPP authoritative repo? What procedures are needed to contribute?
 
+Ligia: Need another meeting to discuss Julio's questions.
+
 Chat Notes:
 
 
