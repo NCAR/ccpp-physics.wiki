@@ -5,7 +5,7 @@ Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Berna
 
 Lisa proposed to discuss on how to better use CCPP suites
 
-Ligia introduced the background: Individual CCPP physics packages can be used in any combination in a simulation, a suite consists of combination of certain physics packages to be used by a host model through suite definition files. Naming of the suite needs some discussions here. Issue is that even the suite and suite name is the same, the code base has been continuous evolving. The results presented at a meeting may use codes very different from the operational codes. Different suite names should represent the actual code base to avoid confusion. 
+Ligia introduced the background: Individual CCPP physics packages can be used in any combination in a simulation, a suite consists of combination of certain physics packages to be used by a host model through suite definition files. Naming of the suite needs some discussions here. Issue is that even the suite and suite name is the same, the code base has been continuous evolving. The results presented at a meeting may use codes very different from the operational codes. Different suite names should represent the actual code base to avoid confusion. Or mention the tag in the presentation.
 
 
 Chat Notes:
