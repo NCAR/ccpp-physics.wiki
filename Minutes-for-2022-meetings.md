@@ -27,6 +27,10 @@ Lisa: There should be a UFS release include all the CCPP details but not checkin
 
 Dustin: Codes are set up when they are under development. Other places release when codes are frozen. 
 
+Ligia: Change experiment name to something else than the suite name. How often can we support new releases? How far back can we support the old codes? 
+
+Joe: If you want to spread CCPP, it will be better to separate from UFS.
+
 Chat Notes:
 
 Jimy Dudhia2:28 PM
@@ -37,7 +41,11 @@ Julio Bacmeister2:29 PM
 
 Thanks Jimy
 
-
+chunxi zhang - NOAA Affiliate2:53 PM
+I believe people just randomly checked out the develop branch of the ufs-weather-model
+The applications do have official tags in the ufs-weather-model repo
+Jimy Dudhia2:56 PM
+sufficient to say this suite in ccppv6.0
 
 
 ## Date: Wed 30 November 2022
