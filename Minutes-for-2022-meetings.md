@@ -9,6 +9,8 @@ Ligia introduced the background: Individual CCPP physics packages can be used in
 
 Changes happen between the initial naming of a suite and the final tag of the frozen code for operations.
 
+Lisa: clarification needed. Same hash that is old may not work anymore now.
+
 Use the same tag and hash across UFS and CCPP code base. 
 
 Julio: How CESM atmospheric physics fit in to the picture after CCPP is adopted? Should CESM contribute to the CCPP authoritative repo? What procedures are needed to contribute?
