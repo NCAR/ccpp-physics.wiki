@@ -9,6 +9,8 @@ Ligia introduced the background: Individual CCPP physics packages can be used in
 
 Changes happen between the initial naming of a suite and the final tag of the frozen code for operations.
 
+Use the same tag and hash across UFS and CCPP code base. 
+
 Chat Notes:
 
 
