@@ -11,6 +11,8 @@ Changes happen between the initial naming of a suite and the final tag of the fr
 
 Use the same tag and hash across UFS and CCPP code base. 
 
+Julio: How CESM atmospheric physics fit in to the picture after CCPP is adopted? Should CESM contribute to the CCPP authoritative repo? What procedures are needed to contribute?
+
 Chat Notes:
 
 
