@@ -17,9 +17,21 @@ Julio: How CESM atmospheric physics fit in to the picture after CCPP is adopted?
 
 Ligia: Need another meeting to discuss Julio's questions.
 
-Chunxi and Ligia: How long into the future we need to support the code? Hash indicates the exact code being used.
+Chunxi and Ligia: How long into the future we need to support the code? Hash indicates the exact code being used. Old version is still available for repeating experiments.
+
+CCPP release and UFS release should be coordinated. 
 
 Chat Notes:
+
+Jimy Dudhia2:28 PM
+
+@Julio CCPP's repository is for others to access your physics. The minimal testing would involve running your suite through the CCPP framework in the SCM
+
+Julio Bacmeister2:29 PM
+
+Thanks Jimy
+
+
 
 
 ## Date: Wed 30 November 2022
