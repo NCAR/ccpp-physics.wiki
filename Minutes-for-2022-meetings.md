@@ -5,7 +5,7 @@ Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Berna
 
 Lisa proposed to discuss on how to better use CCPP suites
 
-Ligia introduced the background: 
+Ligia introduced the background: individual CCPP physics packages can be used in any combination in a simulation, a suite consists of certain combination of physics packages to be used by a host model through suite definition files.
 
 
 Chat Notes:
