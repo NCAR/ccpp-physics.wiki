@@ -1,4 +1,4 @@
-[2022 minutes](https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings)
+[2023 minutes](https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings)
 
 [2022 minutes](https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2022-meetings)
 
