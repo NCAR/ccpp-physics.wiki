@@ -1,7 +1,18 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 01 February 2023
-Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Fanglin Yang, Dustin Swales, Pedro Jimenez, Joe Olson, Lisa Bengtsson, Matthew Dawson, Andy Hazelton, Lulin Xue, Mike Ek, Jimy Dudhia, Li Zhang | Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, 
+Attendees:  Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Pedro Jimenez, Lulin Xue, Mike Ek, Jimy Dudhia, Lisa Bengtsson, | Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Julio Bacmeister, Fanglin Yang, Joe Olson, Matthew Dawson, Andy Hazelton, Li Zhang
+
+Today's topic: resuming "streamlining CCPP interstitial schemes" (https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.p1).
+
+Grant: 
+Look more carefully and identify specific interstitial combination opportunities/strategies
+Comb through existing interstitials getting rid of hard-coded logic/constituents
+Implement mandatory scheme tendency output for primary schemes and move tendency accumulation/application to interstitials in preparation for the ccpp-framework taking this over
+
+SDF Reduction Opportunities: Scheme-specific, Scheme-generic, and Suite-level. Goals: Primary scheme interoperability, suite configurability, future maintainability, strict reproducibility.
+
+
 
 Chat Notes:
 
