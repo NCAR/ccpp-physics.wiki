@@ -20,16 +20,33 @@ Method of cleaning the interstitial schemes: Mike Kavulich's script of tracking 
 
 Discussion: If codes are called in different places in the physics call-chain, they should be grouped into an interstitial scheme. If codes are always called at the same place, they may be combined with the physics scheme. However, we should take a look at the pre and post interstitial schemes carefully not to impact the interoperability of CCPP. Jimy mentioned that some pre and post are determined by host models instead of physics schemes. 
 
-Dustin: Can the framework provide functionality to handle the way the physics is called? 
+Chunxi: EMC wants to see the direction of simplifying and shortening SDF. 
+
+Dustin: Can the framework provide functionality to handle the way the physics is called? Grant: It is not trivial and requires good amount of efforts.
+
+Lisa: Consolidate deep convection schemes since they share some common routines. Some generic interstitial schemes should be provided to handle this situation.
 
 Chat Notes:
 
 Jimy Dudhia2:39 PM
+
 maybe I chose a bad example, but another one would be whether the host needs updates or tendencies in a post stage
+
 Jimy Dudhia2:44 PM
+
 some could also go into the suite's mp generic pre
 
+Grant Firl - NOAA Affiliate2:49 PM
 
+Dustin, that particular nut is harder to crack due to the potential need for the framework to allocate memory for intermediate states.
+
+chunxi zhang - NOAA Affiliate2:49 PM
+
+@Jimy Only scheme specific interstitials (e.g. mp_thompson_pre...) need to combine with the scheme. Other interstitials are still likely necessary.
+
+Jimy Dudhia2:51 PM
+I think of interstitials as host to scheme conversions, so they would be host dependent
+some are scheme to scheme and internal to a suite
 
 ## Date: Wed 18 January 2023
 Attendees: Julio Bacmeister, Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Fanglin Yang, Dustin Swales, Pedro Jimenez, Joe Olson, Lisa Bengtsson, Matthew Dawson, Andy Hazelton, Lulin Xue, Mike Ek, Jimy Dudhia, Li Zhang | Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, 
