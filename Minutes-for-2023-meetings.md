@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 01 February 2023
-Attendees:  Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Pedro Jimenez, Lulin Xue, Mike Ek, Jimy Dudhia, Lisa Bengtsson, | Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Julio Bacmeister, Fanglin Yang, Joe Olson, Matthew Dawson, Andy Hazelton, Li Zhang
+Attendees:  Grant Firl, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Pedro Jimenez, Lulin Xue, Mike Ek, Jimy Dudhia, Lisa Bengtsson, Andy Hazelton, | Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Julio Bacmeister, Fanglin Yang, Joe Olson, Matthew Dawson, Li Zhang
 
 Today's topic: resuming "streamlining CCPP interstitial schemes" (https://docs.google.com/presentation/d/1KPGUAs2IpRrg2KxzvdfutYi8jNXbCOiDKiMXBnv_2rc/edit#slide=id.p1).
 
@@ -12,7 +12,11 @@ Implement mandatory scheme tendency output for primary schemes and move tendency
 
 SDF Reduction Opportunities: Scheme-specific, Scheme-generic, and Suite-level. Goals: Primary scheme interoperability, suite configurability, future maintainability, strict reproducibility.
 
+From primary schemes only to maximally split, there are different levels of complexity of the SDF. We want to identify what level do we expect.
 
+SDF reduction opportunities 1 are the radiation schemes (RRTMG and RRTMGP), opportunities 2 are surface pre and post, opportunities 3 are GFS_suit_interstitial groups. 
+
+Method of cleaning the interstitial schemes: Mike Kavulich's script of tracking variables.
 
 Chat Notes:
 
