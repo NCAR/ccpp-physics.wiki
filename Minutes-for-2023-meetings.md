@@ -18,7 +18,15 @@ SDF reduction opportunities 1 are the radiation schemes (RRTMG and RRTMGP), oppo
 
 Method of cleaning the interstitial schemes: Mike Kavulich's script of tracking variables.
 
+Discussion: If codes are called in different places in the physics call-chain, they should be grouped into an interstitial scheme. If codes are always called at the same place, they may be combined with the physics scheme. However, we should take a look at the pre and post interstitial schemes carefully not to impact the interoperability of CCPP. 
+
 Chat Notes:
+
+Jimy Dudhia2:39 PM
+maybe I chose a bad example, but another one would be whether the host needs updates or tendencies in a post stage
+Jimy Dudhia2:44 PM
+some could also go into the suite's mp generic pre
+
 
 
 ## Date: Wed 18 January 2023
