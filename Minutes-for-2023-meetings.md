@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 15 February 2023
-Attendees:  Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Jim Doyle, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Lulin Xue, Mike Ek, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Joe Olson, | Pedro Jimenez, Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Fanglin Yang, Lisa Bengtsson,
+Attendees:  Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Jim Doyle, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Lulin Xue, Mike Ek, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Joe Olson, Adam Herrington, | Pedro Jimenez, Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Fanglin Yang, Lisa Bengtsson,
 
 
 ## Date: Wed 01 February 2023
