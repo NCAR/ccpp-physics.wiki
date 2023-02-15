@@ -15,6 +15,7 @@ Ligia: Curious when WRF physics will be part of the work? Jesse: test if the fra
 
 Ligia: b4b is a tough standard to meet. Laura: questions to Jesse and Julio if CCPP-ized physics will change the orders of physics calls? Julio: long physics time step is the main issue instead of dycore. Jimy: CAM physics for MPAS may have different strategy. Julio: re-emphasize the time step length. Adam: surface flux and PBL need the same states. 
 
+Call for topic for next meeting! Please let us know what you want to discuss in the future!
 
 Chat Notes:
 
