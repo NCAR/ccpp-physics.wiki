@@ -10,6 +10,10 @@ Julio's presentation: Current CAM physics loop. In the physics loop, the state i
 
 Jesse's presentation: CCPP implementation plan in CAM. SIMA and CAM physics. Many current physics source files are interface routines. CAMDEN is a new model infrastructure for CAM. CCPP implementation plan: for each physics scheme in CAM, the SEs will 1. save a snapshot of the model state before and after the CAM scheme, 2. create a metadata file for the scheme and pull out the source code to be CCPP-compliant, 3. Add at least the "run" phase of new CCPP scheme back into CAM and check b4b, 4. add the full CCPP scheme into CAMDEN, 5. test and validation. People and time: Courtney Peverley, Cheryl Craig, John Truesdale, Kate Thayer-Calder, Peter Lauritzen, and AMP Scientists. Challenges: Time/peopole, Technical. 
 
+Questions and comments:
+Ligia: Curious when WRF physics will be part of the work? Jesse: test if the framework works as expected. Adam: it will depend on SIMA science solicitation proposal outcome for WRF physics to be available for CAM. Jordan: haven't seen WRF CCPP-ized physics being run with CCPP framework. 
+
+Ligia: b4b is a tough standard to meet. Laura: questions to Jesse and Julio if CCPP-ized physics will change the orders of physics calls? Julio: long physics time step is the main issue instead of dycore. Jimy: CAM physics for MPAS may have different strategy. Julio: re-emphasize the time step length. Adam: surface flux and PBL need the same states. 
 
 
 Chat Notes:
@@ -17,6 +21,14 @@ Chat Notes:
 Adam Herrington2:10 PM
 
 slight detail -- cam_dev now emits the emissions where it's calculated
+
+Jimy Dudhia2:48 PM
+
+glad to hear about the SIMA proposals wanting to use WRF physics. We can be involved.
+
+Fanglin Yang - NOAA Federal2:56 PM
+
+same for GFS
 
 
 
