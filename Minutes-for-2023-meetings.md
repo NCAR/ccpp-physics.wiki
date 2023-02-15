@@ -4,8 +4,16 @@
 Attendees:  Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Jim Doyle, Chunxi Zhang, Laura Fowler, Ligia Bernardet, Dustin Swales, Lulin Xue, Mike Ek, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Joe Olson, Adam Herrington, | Pedro Jimenez, Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Fanglin Yang, Lisa Bengtsson,
 
 Today's topic: coordination among different parties on CCPP development and application across model ecosystem. 
+Julio, Jesse, and Adam: CGD reps of SIMA and CCPP efforts. Will present plan related to CCPP today.
 
-Julio, Jesse, and Adam: CGD reps of SIMA and CCPP efforts.
+Julio's presentation: Current CAM physics loop. In the physics loop, the state is constantly updated/adjusted by physics sequentially. The physics subroutines only update the tendencies. The physics loop (tendency accumulator/state updater) updates both state and accumulated tendencies. These functions are outside of physics parameterizations (answer Grant's question). Ligia: the communication between dynamics and physics is only through tendencies. The state update is "virtual state" in the step (Adam). Chunxi's question on how dynamics provides state variables to physics (UFS is different than CAM's strategy). 
+
+Chat Notes:
+
+Adam Herrington2:10 PM
+
+slight detail -- cam_dev now emits the emissions where it's calculated
+
 
 
 ## Date: Wed 01 February 2023
