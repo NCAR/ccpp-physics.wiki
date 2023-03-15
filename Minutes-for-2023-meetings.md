@@ -28,10 +28,10 @@ Q from Julio: What are the plans for I/O inside CCPP?
 A from Grant: It is a general rule that I/O is not handled by CCPP physics.
 A from Dustin: Need interstitial codes to pass variables to I/O handling.
 
-Q from Jesse: What is the lowest level of functionality inside a scheme? How do we define the level of functionality? Should it be left for developers to define? 
+Q from Jesse: What is the lowest level of functionality inside a scheme? How do we define the level of functionality? Should it be left for developers to define? Where should we put the schemes?
 A from Dustin and Grant: Layers of wrappers may show up in a scheme during its history. The lowest level should be the original version of the scheme to work on.
 C from Jesse: 
-C from Ligia: No clear cut in the definition. 
+C from Ligia: No clear cut in the definition. Should put all CCPP physics in a central place as a goal. It is not necessary to have just one repo for all schemes. Submodule of some physics should be OK as long as parties collaborate on code management. 
 
 
 Chat Notes:
