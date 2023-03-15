@@ -33,27 +33,39 @@ A from Dustin and Grant: Layers of wrappers may show up in a scheme during its h
 C from Jesse: 
 C from Ligia: No clear cut in the definition. Should put all CCPP physics in a central place as a goal. It is not necessary to have just one repo for all schemes. Submodule of some physics should be OK as long as parties collaborate on code management. 
 
+Q from Lisa: If it is not in ccpp/physics, then what is the role of ccpp? The host could just point to the repository where the scheme sits?
+
+Save for next meeting.
 
 Chat Notes:
 
 You2:01 PM
 https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
+
 Joseph Olson - NOAA Federal2:02 PM
 Welcome Master Qingfu!
+
 Dustin Swales2:02 PM
 Welcome!
+
 Lisa Bengtsson - NOAA Federal2:03 PM
 Welcome Qingfu! Where did Chunxi go?
+
 Kate Zhang - NOAA Affiliate2:03 PM
 Welcome, Qingfu!
+
 Fanglin Yang - NOAA Federal2:03 PM
 @Lisa, Chunxi joined a private company
+
 Lisa Bengtsson - NOAA Federal2:04 PM
 Best of luck to him, sorry to see him go
+
 Fanglin Yang - NOAA Federal2:04 PM
 still in the weather/climate community
+
 Lisa Bengtsson - NOAA Federal2:04 PM
 nice
+
 You2:06 PM
 https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
 
@@ -62,6 +74,12 @@ Are the cloud and gas optics data read by RTE+RRTMGP or by the host in CCPP?
 
 Dustin Swales2:54 PM
 Read during the init phases
+
+Jimy Dudhia2:54 PM
+Examples of things staying outside are NoahMP and RRTMGP
+
+Lisa Bengtsson - NOAA Federal2:55 PM
+If it is not in ccpp/physics, then what is the role of ccpp? The host could just point to the repository where the scheme sits?
 
 
 ## Date: Wed 15 February 2023
