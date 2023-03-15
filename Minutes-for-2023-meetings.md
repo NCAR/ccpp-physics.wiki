@@ -5,10 +5,20 @@ Attendees: Qingfu Liu, Dustin Swales, Jesse Nusbaumer, Julio Bacmeister, Grant F
 
 Today's topic: "Incorporating Physics From NCAR models in the CCPP" led by Dustin and Grant: https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
 
+~~~~~~~~~~
+Goals: 
+Provide overview of CCPP interoperability concepts (to date).
+Provide overview on recent efforts to implement NCAR CGD and MMM physics schemes in the CCPP. 
 
+CCPP interoperability concepts: 
 
+COSP example: CAM and CCPP-physics implementations.
+
+MMM Physics in the CCPP: 
+~~~~~~~~~~~
 
 Questions and comments:
+
 
 Chat Notes:
 
