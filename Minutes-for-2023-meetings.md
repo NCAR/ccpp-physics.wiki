@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 15 March 2023
-Attendees: Qingfu Liu, Dustin Swales, Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Lisa Bengtsson, Joe Olson, Ligia Bernardet, Lulin Xue, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Fanglin Yang, |  Pedro Jimenez, Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Jim Doyle, Laura Fowler, Mike Ek, Adam Herrington, 
+Attendees: Qingfu Liu, Dustin Swales, Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Lisa Bengtsson, Joe Olson, Ligia Bernardet, Lulin Xue, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Fanglin Yang, Pedro Jimenez, |  Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Jim Doyle, Laura Fowler, Mike Ek, Adam Herrington, 
 
 Today's topic: "Incorporating Physics From NCAR models in the CCPP" led by Dustin and Grant: https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
 
@@ -18,9 +18,50 @@ MMM Physics in the CCPP:
 ~~~~~~~~~~~
 
 Questions and comments:
+Q from Fanglin: what are the outputs of COSP? Just brightness temperature? or others?
+A from Dustin: A whole suite of diagnostics are provided by COSP. 
+
+Q from Fanglin: Exception of WRF physics. 
+A from Ligia: Wrapper over schemes that have been distributed outside of CCPP
+
+Q from Julio: What are the plans for I/O inside CCPP?
+A from Grant: It is a general rule that I/O is not handled by CCPP physics.
+A from Dustin: Need interstitial codes to pass variables to I/O handling.
+
+Q from Jesse: What is the lowest level of functionality inside a scheme? How do we define the level of functionality? Should it be left for developers to define? 
+A from Dustin and Grant: Layers of wrappers may show up in a scheme during its history. The lowest level should be the original version of the scheme to work on.
+C from Jesse: 
+C from Ligia: No clear cut in the definition. 
 
 
 Chat Notes:
+
+You2:01 PM
+https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
+Joseph Olson - NOAA Federal2:02 PM
+Welcome Master Qingfu!
+Dustin Swales2:02 PM
+Welcome!
+Lisa Bengtsson - NOAA Federal2:03 PM
+Welcome Qingfu! Where did Chunxi go?
+Kate Zhang - NOAA Affiliate2:03 PM
+Welcome, Qingfu!
+Fanglin Yang - NOAA Federal2:03 PM
+@Lisa, Chunxi joined a private company
+Lisa Bengtsson - NOAA Federal2:04 PM
+Best of luck to him, sorry to see him go
+Fanglin Yang - NOAA Federal2:04 PM
+still in the weather/climate community
+Lisa Bengtsson - NOAA Federal2:04 PM
+nice
+You2:06 PM
+https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
+
+Fanglin Yang - NOAA Federal2:51 PM
+Are the cloud and gas optics data read by RTE+RRTMGP or by the host in CCPP?
+
+Dustin Swales2:54 PM
+Read during the init phases
 
 
 ## Date: Wed 15 February 2023
