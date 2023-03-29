@@ -33,6 +33,16 @@ In order not to use a wrapper, you need to modify the external scheme.
    * There be one wrapper for each host?
    * There be one wrapper for all hosts, with if statements inside as needed?
 
+Pre- and post- are preferred as they make the SDF more exposed.
+
+Shared repo has CCPP-compliant schemes. SCM can have pre- and post-files.
+
+If a developer has a non-CCPPized scheme and we want to bring it into CCPP. Where would the meta file live?
+
+Laura: keep the param as is. The host comes wit the pre- and post- to use it. Instead of the opposite, in which the param changes to become a wrapper to fit the SCM.
+
+Folks like Dom, Steve may have an opinion? Could be discussed at CCPP visioning workshop.
+
 Chat
 You2:04 PM
 Slides from 2 weeks ago: https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
