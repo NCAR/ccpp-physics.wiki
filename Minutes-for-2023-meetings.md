@@ -1,5 +1,70 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 29 March 2023
+Attendees: Dustin, Ligia, Laura, Joe, Jesse, Jimy, Qingfu, Pedro, Jordan. Andrew, Jim Doyle
+
+Today's topic recap and discussion from last week's "Incorporating Physics From NCAR models in the CCPP". Presentation by Dustin: https://docs.google.com/presentation/d/1rI1R98UvZNARF5qiuOYQpITRI5mz2PSwaAAwns-ypZc/edit#slide=id.g1f45bbe2bd0_0_0
+
+Laura said that in the long term MPAS will probably adopt the CCPP Framework. WRF will probably never adopt the Framework.
+
+
+
+
+
+Questions?
+* Do you agree with these statements about a scheme that is used by both CCPP and non-CCPP hosts:
+  * The scheme should be imported into the CCPP as git submodule
+  * There should be a CCPP-compliant wrapper to call the scheme
+
+Laura and Jimy: Do not agree. A scheme can be used in hosts that use CCPP Framework and not without a wrapper.
+If a wrapper is not used, then there needs to be conversions between host <-> scheme in some way, such as a pre- and post- for the scheme. What are the pros/cons of having a wrapper vs pre- and post? Wrappers: keep teh SDF more concise.
+
+Pre-, post- and wrappers would be host-dependent, while physics is host agnostic.
+
+Wrappers make the CCPP more like "the old way", like a driver.
+
+Wrappers avoid having too many standard names (e.g., for chemistry).
+
+In order not to use a wrapper, you need to modify the external scheme.
+
+    *** Where should the wrapper be stored? In the submodule or in ccpp-physics?
+
+* When multiple hosts use a given scheme and interstitial code is used to connect the host to the scheme, should…
+   * There be one wrapper for each host?
+   * There be one wrapper for all hosts, with if statements inside as needed?
+
+Chat
+You2:04 PM
+Slides from 2 weeks ago: https://docs.google.com/presentation/d/1BGPWMG0pigGNtPc0eM_MYNTMzJOKktyZNapHJ-FjKvg/edit#slide=id.g1f45bbe2bd0_0_0
+You2:06 PM
+Today's slides: https://docs.google.com/presentation/d/1rI1R98UvZNARF5qiuOYQpITRI5mz2PSwaAAwns-ypZc/edit#slide=id.g1f45bbe2bd0_0_0
+Laura Fowler2:23 PM
+I agree with Jimy.
+Jesse Nusbaumer2:24 PM
+Yeah, our plan with CAM was to also try and implement Jimy's strategy, of having multiple interstitials in the SDF around the "core"  physics scheme, with a few key exceptions (like chemistry)
+Jimy Dudhia2:25 PM
+It is why we produced a meta file
+Jimy Dudhia2:29 PM
+pre and post would be host dependent which allows the physics to be agnostic
+Jimy Dudhia2:31 PM
+yes, that is the question,
+Laura Fowler2:34 PM
+It seems to me that using a wrapper is the same as doing it the same old fashion way.
+Jordan Powers2:35 PM
+Laura: Like a driver?
+Laura Fowler2:36 PM
+yes
+Jordan Powers2:37 PM
+Roger.
+Jimy Dudhia2:38 PM
+interstitials keep the scheme at the SDF level, and wrappers hide it below
+
+* How can make sure that there is only one code base of each scheme (e.g., YSU PBL) in the CCPP?
+
+
+
+
+----------------
 ## Date: Wed 15 March 2023
 Attendees: Qingfu Liu, Dustin Swales, Jesse Nusbaumer, Julio Bacmeister, Grant Firl, Lisa Bengtsson, Joe Olson, Ligia Bernardet, Lulin Xue, Jimy Dudhia, Matthew Dawson, Li Zhang, Andy Hazelton, Fanglin Yang, Pedro Jimenez, |  Alex Reinecke, Jeff Mcqueen, Jeremy Gibbs, Jim Doyle, Laura Fowler, Mike Ek, Adam Herrington, 
 
