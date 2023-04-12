@@ -9,12 +9,32 @@ What is the most desirable way of managing physics? Put common physics (e.g., YS
 
 Code Management for CCPP Physics Authoritative Repo Goal: Can this process (as is or with changes) help us move toward a joint repo that can be used by the various modeling groups?
 
+CCPP team is responsible for RTs for all models.
+
+Discussions: 
+Julio volunteer Jesse to respond: Agree with the concept of centralized code management for CCPP physics. But the details of getting to the goal are not clear. Don't want to waste CCPP PR reviewer's time to review functions that may not be used by UFS. 
+Julio: questions on convention of CCPP physics scheme files. How to organize the scheme structure. 
+Dustin: Organization of multiple versions of the same scheme by different host models. 
+Lulin: Group of the same origin of one scheme with multiple versions for different hosts. But a common version should be available for use across hosts.
+Jim: has similar comments and suggest defining a threshold to consolidate differences in different versions of physics. Based on host, the same physics can be different in terms of variables being passed in and used. Therefore, it may not be realistic to have a common physics code for all hosts. 
+Ligia: there are ways to deal with the scenario just being discussed.
+
+Adam: comment on forks. Model X points to model specific fork. Should a branch structure enough to satisfy the need. Ligia: NOAA's interests require separation of code management from branches. 
+Jesse: On CGD end, worry about sync code back to CCPP repo. 
+
 
 
 Chat:
 Ligia Bernardet - NOAA Federal2:04 PM
 
 https://docs.google.com/presentation/d/14PSIpx5enC59H5nse93QAzOsXVAmCaYsN4hVl4fScjc/edit#slide=id.p1
+
+Dustin Swales2:35 PM
+
+You don't need to have a fork, you can use the mothership
+
+NOAA wants a fork
+
 
 
 ## Date: Wed 29 March 2023
