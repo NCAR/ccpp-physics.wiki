@@ -3,11 +3,14 @@
 ## Date: Wed 12 April 2023
 Attendees: Dustin, Ligia, Laura, Joe, Jesse, Jimy, Qingfu, Pedro, Jordan. Andrew, Jim Doyle
 
-Today's topic recap of CCPP-physics code management goals and plans:
+Today's topic recap of CCPP-physics code management goals and plans: Ligia went through some of the original plans.
 
 
 
-Chat
+Chat:
+Ligia Bernardet - NOAA Federal2:04 PM
+
+https://docs.google.com/presentation/d/14PSIpx5enC59H5nse93QAzOsXVAmCaYsN4hVl4fScjc/edit#slide=id.p1
 
 
 ## Date: Wed 29 March 2023
