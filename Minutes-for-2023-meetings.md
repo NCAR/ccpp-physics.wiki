@@ -1,9 +1,13 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 12 April 2023
-Attendees: Dustin, Ligia, Laura, Joe, Jesse, Jimy, Qingfu, Pedro, Jordan. Andrew, Jim Doyle
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
 
 Today's topic recap of CCPP-physics code management goals and plans: Ligia went through some of the original plans.
+
+What is the most desirable way of managing physics? Put common physics (e.g., YSU PBL) in a single repo? Put all physics in authoritative repo? Use submodules to combine the repos?
+
+Code Management for CCPP Physics Authoritative Repo Goal: Can this process (as is or with changes) help us move toward a joint repo that can be used by the various modeling groups?
 
 
 
