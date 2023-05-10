@@ -1,11 +1,22 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 10 May 2023
-Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, John, Alex, Andy, Jordan, Jesse, Kate, Qingfu, Weiwei, Jimy, Jim, Mike Ek
 
-Today's topic recap of CCPP-physics code management goals and plans: Ligia went through some of the original plans.
+Today's topic: the need of stateless schemes.
 
 Chat:
+
+Ligia Bernardet - NOAA Federal2:02 PM
+https://docs.google.com/presentation/d/1rI1R98UvZNARF5qiuOYQpITRI5mz2PSwaAAwns-ypZc/edit#slide=id.g1f45bbe2bd0_0_0
+Grant Firl - NOAA Affiliate2:04 PM
+last bullet should be "GPU-compliant"
+Jimy Dudhia2:08 PM
+also LSM difference?
+Dustin Swales2:09 PM
+I believe both use RUC
+Jimy Dudhia2:09 PM
+OK, RRFS uses NoahMP
 
 
 ## Date: Wed 12 April 2023
