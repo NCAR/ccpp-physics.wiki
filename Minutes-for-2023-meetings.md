@@ -4,7 +4,9 @@
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, John, Alex, Andy, Jordan, Jesse, Kate, Qingfu, Weiwei, Jimy, Jim, Mike Ek
 
 Today's topic: the need of stateless schemes.
-John: The need rooted from the design of NEPTUNE including multiple instances of physics in ensemble and DA system that are run at the same time. 
+John: The need rooted from the design of NEPTUNE including multiple instances of physics in ensemble and DA system that are run at the same time. Need changes at the CCPP governance level to include such requirements. 
+
+
 
 Chat:
 
@@ -24,6 +26,16 @@ Julio Bacmeister2:12 PM
 I apologize, but the term "stateless physics" is unfamiliar to me
 Dustin Swales2:12 PM
 me too
+Ligia Bernardet - NOAA Federal2:15 PM
+Here is the PR John is talking about: https://github.com/NCAR/ccpp-physics/pull/1000
+Julio Bacmeister2:15 PM
+so if the state isn't updated by the physics it is stateless????
+Grant Firl - NOAA Affiliate2:17 PM
+Also https://github.com/NCAR/ccpp-framework/pull/463 which adds the "instance" variable
+Jimy Dudhia2:20 PM
+definitely need an example just to help visualize this
+Dustin Swales2:20 PM
+slides are coming...
 
 
 ## Date: Wed 12 April 2023
