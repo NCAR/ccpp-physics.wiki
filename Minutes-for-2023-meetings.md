@@ -1,5 +1,13 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 10 May 2023
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
+
+Today's topic recap of CCPP-physics code management goals and plans: Ligia went through some of the original plans.
+
+Chat:
+
+
 ## Date: Wed 12 April 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
 
