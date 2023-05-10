@@ -39,6 +39,10 @@ slides are coming...
 Stateless schemes do not rely on shared memory
 Grant Firl - NOAA Affiliate2:50 PM
 Thanks for the nice discussion, John and Dustin!
+Lisa Bengtsson - NOAA Federal2:50 PM
+Could you share the slides? thank you
+Ligia Bernardet - NOAA Federal2:51 PM
+https://docs.google.com/presentation/d/1rI1R98UvZNARF5qiuOYQpITRI5mz2PSwaAAwns-ypZc/edit#slide=id.g1f45bbe2bd0_0_0
 
 ## Date: Wed 12 April 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
