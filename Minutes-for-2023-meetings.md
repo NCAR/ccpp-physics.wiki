@@ -36,7 +36,9 @@ Jimy Dudhia2:20 PM
 definitely need an example just to help visualize this
 Dustin Swales2:20 PM
 slides are coming...
-
+Stateless schemes do not rely on shared memory
+Grant Firl - NOAA Affiliate2:50 PM
+Thanks for the nice discussion, John and Dustin!
 
 ## Date: Wed 12 April 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Joe, Jesse, Kate, Qingfu, Andrew, Adam, Lisa, Jim, Mike Ek
