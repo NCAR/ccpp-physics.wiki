@@ -4,6 +4,7 @@
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, John, Alex, Andy, Jordan, Jesse, Kate, Qingfu, Weiwei, Jimy, Jim, Mike Ek
 
 Today's topic: the need of stateless schemes.
+John: The need rooted from the design of NEPTUNE including multiple instances of physics in ensemble and DA system that are run at the same time. 
 
 Chat:
 
@@ -17,6 +18,12 @@ Dustin Swales2:09 PM
 I believe both use RUC
 Jimy Dudhia2:09 PM
 OK, RRFS uses NoahMP
+Ligia Bernardet - NOAA Federal2:10 PM
+Yes, RRFS uses NoahMP
+Julio Bacmeister2:12 PM
+I apologize, but the term "stateless physics" is unfamiliar to me
+Dustin Swales2:12 PM
+me too
 
 
 ## Date: Wed 12 April 2023
