@@ -30,6 +30,14 @@ Jimy Dudhia2:18 PM
 our rule for WRF is one minute per km grid size for radiation frequency
 Jesse Nusbaumer2:26 PM
 Does the CCPP assume a host model language?  It seems (?) like the host model language will impact the CCPP interface as much as the physics parameterization language
+Grant Firl - NOAA Affiliate2:36 PM
+Another point RE: data locality is that, at least now, we cannot assume GPU-residence for the entire model when using the CCPP -- related to your separation of concerns bullet. We must be able to support all combinations of components on heterogeneous architectures, so data locality is a HUGE concern for us.
+Grant Firl - NOAA Affiliate2:49 PM
+A GPU-ized tridiagonal solver could be directly applicable to other PBL schemes used in the GFS, so that would be nice
+Fanglin Yang - NOAA Federal2:49 PM
+@Grant this is great to know
+Jeremy Sauer2:51 PM
+Really good point Grant.  I think we'd be interested to contribute and help CCPP in addressing  new complexity aspects like heterogeneous hardware, mixed languages, performance optimizations , memory layout etc.
 
 
 
