@@ -1,12 +1,10 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 24 May 2023
-Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jeremy, Domingo, Tim, Weiwei, Fanglin, Jimy, Jim, Andy, Jeremy Gibbs, Lisa, Kate, Joe, 
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jeremy, Domingo, Tim, Weiwei, Fanglin, Jimy, Jim, Andy, Jeremy Gibbs, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
 Today's topic: GPU!!!
-
-
-
+Talk by Jeremy and Domingo on NCAR FastEddy LES model:
 
 Chat:
 
