@@ -46,6 +46,14 @@ Fanglin Yang - NOAA Federal2:54 PM
 It appears the scaling with model vertical layers is excellent.  Science wise this has the potential to allow us to run the model with much higher vertical resolution to better resolve wave vertical propagations.  Ideally we should be running GFS with 200 layers (up to 80km) to improve the simulation of the QBO
 James Doyle2:56 PM
 I have to drop off now.  Thanks for the presentations.  Are the slides available anywhere?
+Jesse Nusbaumer2:58 PM
+@Grant we at NCAR are about to have a new SE that is supposed to work on GPUs + CCPP on our end.  It would be great if we  could get him involved in your effort as well with the framework, even if it just means sitting in on meetings if possible
+Grant Firl - NOAA Affiliate2:59 PM
+Absolutely, Jesse. We should be pulling on the same rope as much as possible. We haven't started meetings yet for our project (just received funding), but when we do, we should talk about getting you all involved.
+Jesse Nusbaumer2:59 PM
+Yeah, that would be great, thanks!
+Grant Firl - NOAA Affiliate3:00 PM
+@Fanglin, I love the idea of more layers as a PBL person!
 
 
 ## Date: Wed 10 May 2023
