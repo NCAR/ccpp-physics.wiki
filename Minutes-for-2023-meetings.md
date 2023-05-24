@@ -4,9 +4,33 @@
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jeremy, Domingo, Tim, Weiwei, Fanglin, Jimy, Jim, Andy, Jeremy Gibbs, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
 Today's topic: GPU!!!
-Talk by Jeremy and Domingo on NCAR FastEddy LES model:
+
+Talk by Jeremy and Domingo on NCAR FastEddy model: resident GPU LES model. Need more physics to be a full weather model. Potential connections to CCPP are there. 
+Jeremy: CCPP compliance relies on Fortran standard. How much flexibility exists for CCPP to handle different languages. 
+Grant: Framework is written in python and can autogenerate codes in any language. But standards were setup under limited resources for Fortran mostly.
+
+Talk by isidora: CCPP-compliant physics initiative by GSL scientific computing branch. 
 
 Chat:
+Julio Bacmeister2:04 PM
+Hi Fanglin, Nice to see you
+Fanglin Yang - NOAA Federal2:04 PM
+yes, same here
+Timothy Sliwinski - NOAA Affiliate2:11 PM
+We're getting feedback from the OWL mic, I think. Can you mute yourself, Ligia?
+Thanks. Much better.
+Julio Bacmeister2:14 PM
+Any possibility for terrain elevation?
+You2:14 PM
+Yes, Julio. You will see the examples oon.
+soon.
+Fanglin Yang - NOAA Federal2:16 PM
+or RRTMGp ?
+Jimy Dudhia2:18 PM
+our rule for WRF is one minute per km grid size for radiation frequency
+Jesse Nusbaumer2:26 PM
+Does the CCPP assume a host model language?  It seems (?) like the host model language will impact the CCPP interface as much as the physics parameterization language
+
 
 
 ## Date: Wed 10 May 2023
