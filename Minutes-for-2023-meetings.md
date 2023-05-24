@@ -11,6 +11,8 @@ Grant: Framework is written in python and can autogenerate codes in any language
 
 Talk by isidora: CCPP-compliant physics initiative by GSL scientific computing branch. 
 
+Talk by Grant: For CCPP to choose which physics schemes should be run on CPU or GPU. GSL-funded efforts.
+
 Chat:
 Julio Bacmeister2:04 PM
 Hi Fanglin, Nice to see you
@@ -38,7 +40,12 @@ Fanglin Yang - NOAA Federal2:49 PM
 @Grant this is great to know
 Jeremy Sauer2:51 PM
 Really good point Grant.  I think we'd be interested to contribute and help CCPP in addressing  new complexity aspects like heterogeneous hardware, mixed languages, performance optimizations , memory layout etc.
-
+Jeremy Sauer2:53 PM
+Re: i or k index in "Do loops" GPUs shouldn't be using loops. That said memory layout does matter since coalesced memory access is still extremely important..
+Fanglin Yang - NOAA Federal2:54 PM
+It appears the scaling with model vertical layers is excellent.  Science wise this has the potential to allow us to run the model with much higher vertical resolution to better resolve wave vertical propagations.  Ideally we should be running GFS with 200 layers (up to 80km) to improve the simulation of the QBO
+James Doyle2:56 PM
+I have to drop off now.  Thanks for the presentations.  Are the slides available anywhere?
 
 
 ## Date: Wed 10 May 2023
