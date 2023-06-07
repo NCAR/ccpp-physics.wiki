@@ -14,7 +14,6 @@ GPU framework and physics supports may be combined.
 Part 4: Preparing for Physics of the Future
 Part 5: Demographics
 
-
 Chat:
 You2:05 PM
 Sorry for joining the meeting late
