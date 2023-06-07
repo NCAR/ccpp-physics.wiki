@@ -10,6 +10,9 @@ Collect email address as an option if the participant want to help or engage in 
 Part 3: New CCPP Functionality Requests (to be supported in the future)
 This section is optional. Change languages to be less CCPP specific. 
 May want to add one option on using the same constants throughout the physics. Standard names for constants as a solution.
+GPU framework and physics supports may be combined.
+Part 4: Preparing for Physics of the Future
+Part 5: Demographics
 
 
 Chat:
@@ -31,6 +34,9 @@ Perhaps it can combined with the topic of lookup tables or saturation functions?
 
 Ligia Bernardet - NOAA Federal2:42 PM
 Yes, it is interesting to connect constants (and parametric constants) with lookup tables or saturation functions. And consistency in general.
+
+Dustin Swales - NOAA Federal2:47 PM
+We have GPU compliant scheme now, but now way to exercise this functionality
 
 
 ## Date: Wed 24 May 2023
