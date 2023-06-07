@@ -1,5 +1,38 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 7 Jun 2023
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
+
+Today's topic: going through the CCPP vision workshop survey contents
+Part 1: CCPP overview (must have)
+Part 2: CCPP code management
+Collect email address as an option if the participant want to help or engage in organizing breakout groups. 
+Part 3: New CCPP Functionality Requests (to be supported in the future)
+This section is optional. Change languages to be less CCPP specific. 
+May want to add one option on using the same constants throughout the physics. Standard names for constants as a solution.
+
+
+Chat:
+You2:05 PM
+Sorry for joining the meeting late
+
+Michael Kavulich2:18 PM
+An "I don't know what this is" option would be better than making responses optional
+
+Jimy Dudhia2:18 PM
+Don't Know column
+could also go from don't know to very interested
+
+Jimy Dudhia2:21 PM
+This question is optional?
+
+Lisa Bengtsson - NOAA Federal2:41 PM
+Perhaps it can combined with the topic of lookup tables or saturation functions?
+
+Ligia Bernardet - NOAA Federal2:42 PM
+Yes, it is interesting to connect constants (and parametric constants) with lookup tables or saturation functions. And consistency in general.
+
+
 ## Date: Wed 24 May 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jeremy, Domingo, Tim, Weiwei, Fanglin, Jimy, Jim, Andy, Jeremy Gibbs, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
