@@ -89,6 +89,39 @@ Fanglin Yang - NOAA Federal2:50 PM
 Ligia Bernardet - NOAA Federal2:54 PM
 So in GD3 various columns need to be solved simultaneously because they affect each other in the timestep?
 
+Lisa Bengtsson - NOAA Federal2:55 PM
+For operations it will probably be too expensive to not parallelize physics.
+
+Grant Firl - NOAA Affiliate2:56 PM
+Does anybody know if the benefits of time-splitting are greater than the benefits of having 3D physics with dycore-calculated horizontal gradients?
+
+Jimy Dudhia2:56 PM
+In GD3 they get summed after the column physics
+
+Adam Herrington2:56 PM
+good question grant! time-splitting is important for long physics time-steps
+
+Ligia Bernardet - NOAA Federal2:56 PM
+@Jimy OK, if they get summed AFTER, then it can be done outside of physics
+
+Jimy Dudhia2:56 PM
+It might just be the K coefficients you need
+
+Grant Firl - NOAA Affiliate2:57 PM
+We'll also be talking about this in the CCPP  Visioning Workshop! We should save some discussion for then... LOL
+
+James Doyle2:57 PM
+Great discussion everyone and very interesting - Thanks!
+
+Dustin Swales - NOAA Federal2:58 PM
+Good stuff!
+
+Fanglin Yang - NOAA Federal2:58 PM
+@Grant time splitting might be important for maintaining model stability as well
+
+James Doyle2:58 PM
+Agree Fanglin with that point about stability
+
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
