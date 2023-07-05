@@ -13,7 +13,9 @@ Lisa: not sure if the 3D perspective a consideration of physics or dycore. Don't
 
 Fanglin: comment on time splitting physics and computing of tendency terms on different grids. Jimy agreed with Fanglin's concern and think the calculation of tendency should be taken care of by the dycore when irregular grids are used.
 
-Pedro: 
+Pedro: Adam, Jimy and Joe chimed in on the topic of horizontal diffusion between physics and dycore.
+
+Sho: 
 
 Chat:
 Grant Firl - NOAA Affiliate2:11 PM
@@ -56,6 +58,15 @@ Tks, that is what I tried to ask. Whether the horiz derivatives that a scheme ne
 Lisa Bengtsson - NOAA Federal2:27 PM
 For the CA and cold pool work, we are not using tendencies, but rather moving "objects" in 2D.
 
+Fanglin Yang - NOAA Federal2:28 PM
+@Ligia another point is that the grid configurations between physics and dycore are also different
+
+Ligia Bernardet - NOAA Federal2:28 PM
+Unless we insert more calls to dycore between physics calls.
+@Fanglin Hmmm Something else to take into account
+
+Sho Yokota - NOAA Affiliate2:29 PM
+https://docs.google.com/presentation/d/1CdxQSF20cUP-uLZ0MjqOMnnftcaFFQYh/edit?usp=sharing&ouid=112129678525705993946&rtpof=true&sd=true
 
 
 ## Date: Wed 7 Jun 2023
