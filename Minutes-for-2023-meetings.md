@@ -76,6 +76,7 @@ Jimy,  yes, but the slope varies with ehight and depends on the coordinate defin
 
 Jimy Dudhia2:42 PM
 I think it is to avoid strong slopes - we see problems in horizontal diffusion unless we restrict it in those cases.
+Useful info - thanks
 
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
