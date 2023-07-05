@@ -71,6 +71,12 @@ https://docs.google.com/presentation/d/1CdxQSF20cUP-uLZ0MjqOMnnftcaFFQYh/edit?us
 Jimy Dudhia2:39 PM
 I think it depends on the slope of the coordinate
 
+Fanglin Yang - NOAA Federal2:41 PM
+Jimy,  yes, but the slope varies with ehight and depends on the coordinate definition
+
+Jimy Dudhia2:42 PM
+I think it is to avoid strong slopes - we see problems in horizontal diffusion unless we restrict it in those cases.
+
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
