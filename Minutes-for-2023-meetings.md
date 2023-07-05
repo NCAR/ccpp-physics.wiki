@@ -1,5 +1,56 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 5 Jul 2023
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
+
+Today's topic: 3D physics in CCPP physics
+
+Grant opened up with CCPP visioning workshop survey results. 
+
+Joe: using tendency from the column in the neighbouring cells for better simulation. PBL in fine res, horizontal stress terms are non negligible relative to the vertical term. These should be included in the model but not necessary a component of CCPP.
+
+Lisa: not sure if the 3D perspective a consideration of physics or dycore. Don't know how to answer the survey question. Ligia responds: 
+
+Fanglin: comment on time splitting physics and computing of tendency terms on different grids. Jimy agreed with Fanglin's concern and think the calculation of tendency should be taken care of by the dycore when irregular grids are used.
+
+Pedro: 
+
+Chat:
+Grant Firl - NOAA Affiliate2:11 PM
+Pie chart of survey responses for what "3D physics" means to them: https://drive.google.com/file/d/1nAIxTI7xlgq7uEneq0wjybUXf_1IrY05/view?usp=sharing
+
+Jimy Dudhia2:17 PM
+even more complex for MPAS grid
+
+Dustin Swales - NOAA Federal2:18 PM
+Great points Fanglin.
+Lisa, convection is a time-split process. No?
+
+Lisa Bengtsson - NOAA Federal2:20 PM
+Dustin, I'm not sure what you mean?
+
+Grant Firl - NOAA Affiliate2:21 PM
+Convection is treated as time-split (as opposed to process-split) in the UFS.
+
+Fanglin Yang - NOAA Federal2:22 PM
+Dustin, this schematic may help answer the question https://docs.google.com/presentation/d/1xJVq1AHLdi7Q8tk7t2LSS_uwTQWldHCbpQHZOYoMTE8/edit#slide=id.p
+
+Ligia Bernardet - NOAA Federal2:25 PM
+@Dustin, can you summarize what you heard form Fanglin, I just want to make sure we capture this correctly
+
+Dustin Swales - NOAA Federal2:25 PM
+The state passed to convection is not the same as the state passed to the physics.  So for time-split schemes, like convection, any 3d derived fields computed between dycore and physics are computed with a different state than in the scheme themselves?
+
+Dustin Swales - NOAA Federal2:26 PM
+time-split process implies that it is using the "internal physics state", not the state from the dycore
+
+Fanglin Yang - NOAA Federal2:26 PM
+correct
+
+Lisa Bengtsson - NOAA Federal2:27 PM
+ah, I see, yes.
+
+
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
