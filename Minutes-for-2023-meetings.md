@@ -50,6 +50,13 @@ correct
 Lisa Bengtsson - NOAA Federal2:27 PM
 ah, I see, yes.
 
+Ligia Bernardet - NOAA Federal2:27 PM
+Tks, that is what I tried to ask. Whether the horiz derivatives that a scheme needs can be computed by the dycore. For time split situations, the dycore will not have that state.
+
+Lisa Bengtsson - NOAA Federal2:27 PM
+For the CA and cold pool work, we are not using tendencies, but rather moving "objects" in 2D.
+
+
 
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
