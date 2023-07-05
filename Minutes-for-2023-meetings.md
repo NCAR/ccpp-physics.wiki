@@ -68,6 +68,8 @@ Unless we insert more calls to dycore between physics calls.
 Sho Yokota - NOAA Affiliate2:29 PM
 https://docs.google.com/presentation/d/1CdxQSF20cUP-uLZ0MjqOMnnftcaFFQYh/edit?usp=sharing&ouid=112129678525705993946&rtpof=true&sd=true
 
+Jimy Dudhia2:39 PM
+I think it depends on the slope of the coordinate
 
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
