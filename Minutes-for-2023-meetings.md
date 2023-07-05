@@ -15,7 +15,9 @@ Fanglin: comment on time splitting physics and computing of tendency terms on di
 
 Pedro: Adam, Jimy and Joe chimed in on the topic of horizontal diffusion between physics and dycore.
 
-Sho: 
+Sho: Jimy and Fanglin discuss where the gradient terms should be calculated.
+
+Joe: Question on terms calculated over the terrain. 
 
 Chat:
 Grant Firl - NOAA Affiliate2:11 PM
@@ -77,6 +79,12 @@ Jimy,  yes, but the slope varies with ehight and depends on the coordinate defin
 Jimy Dudhia2:42 PM
 I think it is to avoid strong slopes - we see problems in horizontal diffusion unless we restrict it in those cases.
 Useful info - thanks
+
+Lisa Bengtsson - NOAA Federal2:49 PM
+@fanglin, in the CA scheme we compute advection and divergence terms on the A-grid given input from the physics at the previous time-step.
+
+Fanglin Yang - NOAA Federal2:50 PM
+@Lisa thx for the clarification
 
 ## Date: Wed 7 Jun 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
