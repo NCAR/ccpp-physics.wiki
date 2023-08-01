@@ -3,7 +3,7 @@ The envisioned code management consists of this authoritative code repository (h
 
 ![Figure](Figures/Authoritative_and_Forks.png)
 
-Development within a given host model community is primarily conducted within their fork and submitted via a PR to the authoritative repository. To avoid confusion, the forks should not maintain a main branch and collect their development in a uniquely named branch, such as modelX/dev.  
+Development within a given host model community is primarily conducted within their fork and submitted via a PR to the authoritative repository. To avoid confusion, the forks should not maintain a main branch and should collect their development in a uniquely named branch, such as modelX/dev.  
 
 Each host modeling team is responsible for devising and conducting tests, such as regression tests, to ascertain that CCPP innovations work well with their model. The main branch of the authoritative repository should be compatible with all host models, which is enforced by tests for all host models using the CCPP and/or contributing development. Such tests are conducted prior to commits to the authoritative repository.
 
