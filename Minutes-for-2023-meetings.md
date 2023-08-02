@@ -9,6 +9,14 @@ Ligia opens the meeting and uses Tiedtke situation as an example for future guid
 
 Fanglin: EMC is interested in testing it in HAFS and reached out to ECMWF for permission to use it.
 
+Discussion: 
+Matus: NRL has been used the new Tiedtke and is happy with it. Not easy to put it in MPAS from the NRL side. 
+Laura: MMM spent efforts in making the scheme CCPP-compliant. Issues related to units should be taken care of by the host models. Should have just one repo.
+Jim: Wait for Wei's return to review and consolidate the code. 
+Fanglin: OK to wait for Wei's review. EMC has its own version for testing now. Scale-aware part needs some thoughts. 
+Jimy: Significant differences between NRL and MMM versions. Two types diff: dycore dependent part and TTDs
+Ligia: Interested in having a dycore independent version. 
+
 
 
 Chat:
@@ -29,6 +37,27 @@ when will Wei be back from vacation?
 
 Jimy Dudhia2:23 PM
 mid-Sept, she just left
+
+Jimy Dudhia2:27 PM
+The other factor here is that the NRL version has changes to the MPAS version that we need to study more carefully
+
+James Doyle2:28 PM
+I agree Jimy - we need to make sure those changes are OK.  Best to wait and have Wei review it.
+
+Jimy Dudhia2:29 PM
+she had a couple of days to look before she left, and I got some comments from her
+
+Dustin Swales - NOAA Federal2:31 PM
+We have a way to handle this problem in the future, via ccpp-physics importing the MMM shared physics repository.
+For this development we are going to do it the "old way"
+
+Sorry, not "old way" "hard way"
+
+Grant Firl - NOAA Affiliate2:32 PM
+I see that the CCPP/NRL version is using physcons. That is host-specific and should be fixed.
+
+Jimy Dudhia2:32 PM
+We need Wei to elaborate on what she told me
 
 
 ## Date: Wed 5 Jul 2023
