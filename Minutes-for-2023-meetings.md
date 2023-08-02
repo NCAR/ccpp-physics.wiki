@@ -5,7 +5,9 @@ Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jes
 
 Today's topic: Tiedtke convection scheme consolidation and 3D physics recap (https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p1)
 
-Ligia opens the meeting and uses Tiedtke situation as an example for future guidance in code management. 
+Ligia opens the meeting and uses Tiedtke situation as an example for future guidance in code management. Fanglin clarifies that the version contributed by Chunxi Zhang has been tested and used in UFS. Jim, Matus and Jimy confirmed that the current WRF Tiedtke by Chunxi was originated from the ECMWF code and tech note. 
+
+Fanglin: EMC is interested in testing it in HAFS and reached out to ECMWF for permission to use it.
 
 Chat:
 
