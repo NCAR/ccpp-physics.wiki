@@ -93,6 +93,14 @@ I asked Lisa if she would have to redo the CA if there was a new dycore and she 
 Fanglin Yang - NOAA Federal2:56 PM
 See https://journals.ametsoc.org/view/journals/mwre/139/11/mwr-d-10-05091.1.xml for the origin of Tiedtke in ARW-WRF (v3.2.1).  It was copied over from iRAMP model.
 
+Jimy Dudhia2:58 PM
+Yes, a generic operator
+
+Ligia Bernardet - NOAA Federal2:58 PM
+We will continue the discussion about 3D Physics during the CCPP Visioning Wkshp in 2 weeks. Woo-hoo, it is coming up!
+
+Ligia Bernardet - NOAA Federal2:59 PM
+Matus, thanks for coming!
 
 ## Date: Wed 5 Jul 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
