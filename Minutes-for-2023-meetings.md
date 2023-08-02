@@ -71,6 +71,14 @@ We need Wei to elaborate on what she told me
 Jimy Dudhia2:33 PM
 It is possibly copied from a 15 year old version
 
+Weiwei Li2:36 PM
+If the PR is merged but MPAS (say Wei Wang) updates the code in some foreseeable future (e.g., in their next public release), who would be responsible to update this code?
+
+Jimy Dudhia2:36 PM
+I think it is closer to the MPAS version but has some original pieces too
+
+Ligia Bernardet - NOAA Federal2:38 PM
+https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p4
 
 ## Date: Wed 5 Jul 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
