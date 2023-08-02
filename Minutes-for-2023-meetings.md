@@ -17,7 +17,7 @@ Laura: MMM spent efforts in making the scheme CCPP-compliant. Issues related to 
 
 Jim: Wait for Wei's return to review and consolidate the code. 
 
-Fanglin: OK to wait for Wei's review. EMC has its own version for testing now. Scale-aware part needs some thoughts. 
+Fanglin: OK to wait for Wei's review. EMC has its own version for testing now. Scale-aware part contributed by Wei needs some thoughts. 
 
 Jimy: Significant differences between NRL and MMM versions. Two types diff: dycore dependent part and TTDs
 
@@ -28,6 +28,7 @@ Fanglin will reach out to Chunxi about the origin of the code. ECMWF has not rep
 
 
 Chat:
+
 Jimy Dudhia2:14 PM
 Correct
 
