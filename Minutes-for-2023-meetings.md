@@ -25,7 +25,13 @@ Ligia: Interested in having a dycore independent version.
 
 Fanglin will reach out to Chunxi about the origin of the code. ECMWF has not replied to EMC's request yet.
 
+Jimy presents the recap of 3D physics and CCPP related issues. 
 
+Jim mentions the stochastic part of the new physics includes some 3D aspects. High-res as a trend may require more attentions to this problem.
+
+Ligia and Jimy have the discussion on implementation outside of the CCPP. Grant raises the question on what to include in the CCPP.  
+
+Meeting on August 16?
 
 Chat:
 
@@ -79,6 +85,10 @@ I think it is closer to the MPAS version but has some original pieces too
 
 Ligia Bernardet - NOAA Federal2:38 PM
 https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p4
+
+Dustin Swales - NOAA Federal2:55 PM
+I asked Lisa if she would have to redo the CA if there was a new dycore and she sighed
+
 
 ## Date: Wed 5 Jul 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
