@@ -5,6 +5,8 @@ Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jes
 
 Today's topic: Tiedtke convection scheme consolidation and 3D physics recap (https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p1)
 
+Ligia opens the meeting and uses Tiedtke situation as an example for future guidance in code management. 
+
 Chat:
 
 
