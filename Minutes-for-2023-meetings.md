@@ -10,12 +10,20 @@ Ligia opens the meeting and uses Tiedtke situation as an example for future guid
 Fanglin: EMC is interested in testing it in HAFS and reached out to ECMWF for permission to use it.
 
 Discussion: 
+
 Matus: NRL has been used the new Tiedtke and is happy with it. Not easy to put it in MPAS from the NRL side. 
+
 Laura: MMM spent efforts in making the scheme CCPP-compliant. Issues related to units should be taken care of by the host models. Should have just one repo.
+
 Jim: Wait for Wei's return to review and consolidate the code. 
+
 Fanglin: OK to wait for Wei's review. EMC has its own version for testing now. Scale-aware part needs some thoughts. 
+
 Jimy: Significant differences between NRL and MMM versions. Two types diff: dycore dependent part and TTDs
+
 Ligia: Interested in having a dycore independent version. 
+
+Fanglin will reach out to Chunxi about the origin of the code. ECMWF has not replied to EMC's request yet.
 
 
 
@@ -58,6 +66,9 @@ I see that the CCPP/NRL version is using physcons. That is host-specific and sho
 
 Jimy Dudhia2:32 PM
 We need Wei to elaborate on what she told me
+
+Jimy Dudhia2:33 PM
+It is possibly copied from a 15 year old version
 
 
 ## Date: Wed 5 Jul 2023
