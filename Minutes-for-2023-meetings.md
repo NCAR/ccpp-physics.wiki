@@ -1,5 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 2 Aug 2023
+Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
+
+Today's topic: Tiedtke convection scheme consolidation and 3D physics recap (https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p1)
+
+Chat:
+
+
+
 ## Date: Wed 5 Jul 2023
 Attendees: Ligia, Lulin, Dustin, Grant, Julio, Jimy, Laura, Pedro, Lisa, Kate, Joe, Jesse, Matt, Mike K., 
 
