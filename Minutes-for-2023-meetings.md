@@ -5,12 +5,30 @@ Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jes
 
 Today's topic: Tiedtke convection scheme consolidation and 3D physics recap (https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDpj2k/edit#slide=id.p1)
 
-Ligia opens the meeting and uses Tiedtke situation as an example for future guidance in code management. Fanglin clarifies that the version contributed by Chunxi Zhang has been tested and used in UFS. Jim, Matus and Jimy confirmed that the current WRF Tiedtke by Chunxi was originated from the ECMWF code and tech note. 
+Ligia opens the meeting and uses Tiedtke situation as an example for future guidance in code management. Fanglin clarifies that the version contributed by Chunxi Zhang has been tested and used in UFS. Jim, Matus and Jimy confirmed that the current WRF Tiedtke by Chunxi was originated from the ECMWF code and tech note. Laura pointed out that there are two Tiedke schemes in the current MMM physics repo. 
 
 Fanglin: EMC is interested in testing it in HAFS and reached out to ECMWF for permission to use it.
 
-Chat:
 
+
+Chat:
+Jimy Dudhia2:14 PM
+Correct
+
+Fanglin Yang - NOAA Federal2:15 PM
+ntiedtke is now used by Central Weather Bureau of Taiwan for operation
+
+Jimy Dudhia2:18 PM
+CWB is using WRF
+
+Jimy Dudhia2:19 PM
+more accurate to say repo code was added to MPAS by Laura
+
+James Doyle2:23 PM
+when will Wei be back from vacation?
+
+Jimy Dudhia2:23 PM
+mid-Sept, she just left
 
 
 ## Date: Wed 5 Jul 2023
