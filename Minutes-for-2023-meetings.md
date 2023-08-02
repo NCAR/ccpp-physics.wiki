@@ -31,6 +31,7 @@ Jim mentions the stochastic part of the new physics includes some 3D aspects. Hi
 
 Ligia and Jimy have the discussion on implementation outside of the CCPP. Grant raises the question on what to include in the CCPP.  
 
+
 Meeting on August 16?
 
 Chat:
@@ -88,6 +89,9 @@ https://docs.google.com/presentation/d/1yTEWbAwGEcGXTuOEGA1wBzUTVeQyn2cKnd55AzDp
 
 Dustin Swales - NOAA Federal2:55 PM
 I asked Lisa if she would have to redo the CA if there was a new dycore and she sighed
+
+Fanglin Yang - NOAA Federal2:56 PM
+See https://journals.ametsoc.org/view/journals/mwre/139/11/mwr-d-10-05091.1.xml for the origin of Tiedtke in ARW-WRF (v3.2.1).  It was copied over from iRAMP model.
 
 
 ## Date: Wed 5 Jul 2023
