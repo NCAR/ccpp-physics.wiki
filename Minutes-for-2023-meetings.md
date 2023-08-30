@@ -1,12 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 30 Aug 2023
-Attendees: Ligia, Lulin, Dustin, Qingfu, Jimy, Laura, Pedro, Weiwei, Jesse, Grant,| 
+Attendees: Ligia, Lulin, Dustin, Qingfu, Jimy, Laura, Pedro, Weiwei, Jesse, Grant, Lisa, Julio, | 
 
 Today's topic: CCPP-Physics repo reorganization: https://docs.google.com/presentation/d/1WnxjIJlp7L6YkIym5lfk-3nIl1yOX0lsOH3aTy1Ayng/edit#slide=id.g240a6f74dc6_0_3
 
 
 Discussion:
+
+Ligia: Option 1b 
 
 Chats:
 
