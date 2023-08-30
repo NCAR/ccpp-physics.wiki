@@ -31,39 +31,51 @@ Chats:
 Lulin Xue
 2:01 PM
 https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
+
 Lulin Xue
 2:06 PM
 https://docs.google.com/presentation/d/1WnxjIJlp7L6YkIym5lfk-3nIl1yOX0lsOH3aTy1Ayng/edit#slide=id.g240a6f74dc6_0_3
+
 Grant Firl - NOAA Affiliate
 2:12 PM
 https://github.com/NCAR/ccpp-framework/discussions/476
+
 Lisa Bengtsson - NOAA Federal
 2:17 PM
 If UFS and NRL share all interstitials and pre/post you could have a UFS_NRL/ directory?
+
 Ligia Bernardet - NOAA Federal
 2:18 PM
 Interstitials/UFS_NRL_SCM directory?
+
 Jimy Dudhia
 2:18 PM
 @Lisa yes that came up offline too, also the issue of ownership
+
 Jimy Dudhia
 2:19 PM
 OK, my example of thompson_pre would be under thompson/
+
 James Doyle
 2:20 PM
 I agree with Lisa's point.   Also, yes, NEPTUNE and not NRL
+
 Jimy Dudhia
 2:25 PM
 I think the directory organization makes them easy enough to find
+
 Jimy Dudhia
 2:28 PM
 External hosts could use CCPP with their own interstitials
+
 Jimy Dudhia
 2:30 PM
 Good point. github forks come with host-specific things they don't need.
+
 Laura Fowler
 2:32 PM
 the magic sauce is the meta file.
+
 Jimy Dudhia
 2:37 PM
 Yes, it is a way to avoid duplicate files
