@@ -8,52 +8,66 @@ Today's topic: CCPP-Physics repo reorganization: https://docs.google.com/present
 
 Discussion:
 
-Ligia: Option 1b 
+Ligia: like the idea 1b instead of flatting everything; ideally, smoke_dust should be treated as a process like other schemes instead of under the UFS
 
+Jimy: Top level should be somewhere everyone can use, so Thomp_pre should be generic? 
+
+Laura: scheme with 1 file vs 10 files, stay at process-level or scheme-level?; Ligia: Thompson_pre is host-specific or not? Dustin: host-specific
+
+Ligia: dependency shared among other schemes; Dustin: yes, e.g., radiation scheme shared between two parameterizations
+
+Grant: in favor of 1b; naming standard is another topic discussed during the workshop (like how WRF does it, e.g., every PBL scheme starts with bl_*); Jimy: start with module_bl, everything PBL is under there
+
+Ligia: Where the interstitials would live? Under host? Or under each physics?
+
+Dustin: in forks or in mothership? UFS/CAM-SIMA only wants their own interstitials
+
+Jessie: should keep everything in the same repo…if we can’t get access to the code, we won’t know how a model works
+
+Pedro: use symbolic link (Dustin noted down)
 
 Chats:
 
-You2:01 PM
+Lulin Xue
+2:01 PM
 https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
-
-You2:06 PM
+Lulin Xue
+2:06 PM
 https://docs.google.com/presentation/d/1WnxjIJlp7L6YkIym5lfk-3nIl1yOX0lsOH3aTy1Ayng/edit#slide=id.g240a6f74dc6_0_3
-
-Grant Firl - NOAA Affiliate2:12 PM
+Grant Firl - NOAA Affiliate
+2:12 PM
 https://github.com/NCAR/ccpp-framework/discussions/476
-
-Lisa Bengtsson - NOAA Federal2:17 PM
+Lisa Bengtsson - NOAA Federal
+2:17 PM
 If UFS and NRL share all interstitials and pre/post you could have a UFS_NRL/ directory?
-
-Ligia Bernardet - NOAA Federal2:18 PM
+Ligia Bernardet - NOAA Federal
+2:18 PM
 Interstitials/UFS_NRL_SCM directory?
-
-Jimy Dudhia2:18 PM
+Jimy Dudhia
+2:18 PM
 @Lisa yes that came up offline too, also the issue of ownership
-
-Jimy Dudhia2:19 PM
+Jimy Dudhia
+2:19 PM
 OK, my example of thompson_pre would be under thompson/
-
-James Doyle2:20 PM
+James Doyle
+2:20 PM
 I agree with Lisa's point.   Also, yes, NEPTUNE and not NRL
-
-Jimy Dudhia2:25 PM
+Jimy Dudhia
+2:25 PM
 I think the directory organization makes them easy enough to find
-
-Jimy Dudhia2:28 PM
+Jimy Dudhia
+2:28 PM
 External hosts could use CCPP with their own interstitials
-
-Jimy Dudhia2:30 PM
+Jimy Dudhia
+2:30 PM
 Good point. github forks come with host-specific things they don't need.
-
-Laura Fowler2:32 PM
+Laura Fowler
+2:32 PM
 the magic sauce is the meta file.
-
-Jesse Nusbaumer2:35 PM
-That's a good point Laura
-
-Jimy Dudhia2:37 PM
+Jimy Dudhia
+2:37 PM
 Yes, it is a way to avoid duplicate files
+
 
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
