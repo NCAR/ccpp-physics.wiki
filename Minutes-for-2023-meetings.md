@@ -12,6 +12,24 @@ Ligia: Option 1b
 
 Chats:
 
+You2:01 PM
+https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
+
+You2:06 PM
+https://docs.google.com/presentation/d/1WnxjIJlp7L6YkIym5lfk-3nIl1yOX0lsOH3aTy1Ayng/edit#slide=id.g240a6f74dc6_0_3
+
+Grant Firl - NOAA Affiliate2:12 PM
+https://github.com/NCAR/ccpp-framework/discussions/476
+
+Lisa Bengtsson - NOAA Federal2:17 PM
+If UFS and NRL share all interstitials and pre/post you could have a UFS_NRL/ directory?
+
+Ligia Bernardet - NOAA Federal2:18 PM
+Interstitials/UFS_NRL_SCM directory?
+
+Jimy Dudhia2:18 PM
+@Lisa yes that came up offline too, also the issue of ownership
+
 
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
