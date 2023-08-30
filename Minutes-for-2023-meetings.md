@@ -36,6 +36,9 @@ OK, my example of thompson_pre would be under thompson/
 James Doyle2:20 PM
 I agree with Lisa's point.   Also, yes, NEPTUNE and not NRL
 
+Jimy Dudhia2:25 PM
+I think the directory organization makes them easy enough to find
+
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
 
