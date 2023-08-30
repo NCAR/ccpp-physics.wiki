@@ -1,6 +1,6 @@
 # CCPP physics code management meeting notes
 ----------------
-## Date: Wed 2 Aug 2023
+## Date: Wed 30 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
 
 Discussion:
