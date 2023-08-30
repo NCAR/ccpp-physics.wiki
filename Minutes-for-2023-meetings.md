@@ -52,6 +52,9 @@ the magic sauce is the meta file.
 Jesse Nusbaumer2:35 PM
 That's a good point Laura
 
+Jimy Dudhia2:37 PM
+Yes, it is a way to avoid duplicate files
+
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
 
