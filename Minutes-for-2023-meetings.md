@@ -10,6 +10,8 @@ Discussion:
 
 Ligia: Option 1b 
 
+
+
 Chats:
 
 You2:01 PM
@@ -38,6 +40,15 @@ I agree with Lisa's point.   Also, yes, NEPTUNE and not NRL
 
 Jimy Dudhia2:25 PM
 I think the directory organization makes them easy enough to find
+
+Jimy Dudhia2:28 PM
+External hosts could use CCPP with their own interstitials
+
+Jimy Dudhia2:30 PM
+Good point. github forks come with host-specific things they don't need.
+
+Laura Fowler2:32 PM
+the magic sauce is the meta file.
 
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
