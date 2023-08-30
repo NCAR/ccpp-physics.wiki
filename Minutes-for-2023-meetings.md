@@ -11,7 +11,6 @@ Discussion:
 Ligia: Option 1b 
 
 
-
 Chats:
 
 You2:01 PM
@@ -49,6 +48,9 @@ Good point. github forks come with host-specific things they don't need.
 
 Laura Fowler2:32 PM
 the magic sauce is the meta file.
+
+Jesse Nusbaumer2:35 PM
+That's a good point Laura
 
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
