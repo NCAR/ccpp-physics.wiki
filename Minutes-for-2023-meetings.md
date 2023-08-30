@@ -30,6 +30,11 @@ Interstitials/UFS_NRL_SCM directory?
 Jimy Dudhia2:18 PM
 @Lisa yes that came up offline too, also the issue of ownership
 
+Jimy Dudhia2:19 PM
+OK, my example of thompson_pre would be under thompson/
+
+James Doyle2:20 PM
+I agree with Lisa's point.   Also, yes, NEPTUNE and not NRL
 
 ## Date: Wed 2 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Jim, Laura, Pedro, Weiwei, Lisa, Kate, Joe, Jesse, Matus, Mike K., Fanglin, Grant, Jimy 
