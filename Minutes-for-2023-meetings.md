@@ -6,9 +6,24 @@ Attendees: Lulin, Peter, Qingfu, Jimy, Laura, Weiwei, Andy, Grant, Lisa, Mike K.
 Today's topics: 1. CCPP visioning workshop post-event survey results. 2. Versioning the CCPP commits. 3. Cleaning up the physics code to make other host models work with the CCPP repo more easily.
 
 Discussion:
-1. Post-CCPP survey results: 
+1. Post-CCPP survey results: Jimy has a good point on multiple hosts with different namelist options and how to reconcile the CCPP SDF.
+2. Versioning the CCPP commits: Matching operational model need to match the hashes in the past. Weiwei: how to differentiate the development version from the operational version. Need to develop a protocol. In UFS, a challenge is the pre-release testing with SDF name that does not correspond to the code. Individual scheme as submodule to avoid confusions. Using the environmental module concept to inform CCPP SDF structure. Communication is a key problem. HSD concept for versioning system. GFS workflow points to the version of the code with different tag. 
 
 Chats:
+
+You2:04 PM
+https://github.com/NCAR/ccpp-physics/wiki/Minutes-for-2023-meetings
+
+Weiwei Li2:40 PM
+This is a good idea @laura
+
+Weiwei Li2:43 PM
+I agree @lisa & @lulin - hard to control :) I guess the communication is so individual-dependent
+
+Jimy Dudhia2:46 PM
+we can at least control public releases by just using CCPP versions, like v6.0 currently.
+the main purpose is to make it repeatable
+
 
 
 ## Date: Wed 30 Aug 2023
