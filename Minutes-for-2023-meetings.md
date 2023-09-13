@@ -8,7 +8,7 @@ Today's topics: 1. CCPP visioning workshop post-event survey results. 2. Version
 Discussion:
 1. Post-CCPP survey results: Jimy has a good point on multiple hosts with different namelist options and how to reconcile the CCPP SDF.
 2. Versioning the CCPP commits: Matching operational model need to match the hashes in the past. Weiwei: how to differentiate the development version from the operational version. Need to develop a protocol. In UFS, a challenge is the pre-release testing with SDF name that does not correspond to the code. Individual scheme as submodule to avoid confusions. Using the environmental module concept to inform CCPP SDF structure. Communication is a key problem. HSD concept for versioning system. GFS workflow points to the version of the code with different tag. 
-3. 
+3. Make sure other host models can access CCPP physics. De-centralize code management. MPAS CCPP physics interaction needs the CCPP framework to handle dynamics-physics consistency. 
 
 Chats:
 
@@ -33,6 +33,15 @@ Lisa Bengtsson - NOAA Federal2:49 PM
 
 Jimy Dudhia2:50 PM
 @Lisa the group is aware that this is something we want to avoid with naming suites in the future
+
+Grant Firl - NOAA Affiliate2:52 PM
+FYI, the ccpp-physics repo organization PR is still a draft an open for comments: https://github.com/ufs-community/ccpp-physics/pull/99
+
+Lisa Bengtsson - NOAA Federal2:53 PM
+@Jimy, yes. I'm aware that you're aware. :-) The tricky thing is to come up with a suite name that can explain what we're running, that is also not very long.
+
+Michael Kavulich2:56 PM
+As unsatisfying as it sounds, I think the best solution is to forbid references to specific products in the names of CCPP suite files. The names do not need to describe the contents (the contents describe the contents!), they only need to be unambiguous. Documentation can be used to describe what suite files correspond to which operational products (GFS v17 prototype 8d corresponds to Suite_Applesauce.xml, code hash abcd123)
 
 
 ## Date: Wed 30 Aug 2023
