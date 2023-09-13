@@ -1,11 +1,12 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 13 Sep 2023
-Attendees: Lulin, Peter, Dustin, Qingfu, Jimy, Laura, Pedro, Weiwei, Jesse, Grant, Lisa, Julio, | 
+Attendees: Lulin, Peter, Qingfu, Jimy, Laura, Weiwei, Andy, Grant, Lisa, Mike K. | 
 
 Today's topics: 1. CCPP visioning workshop post-event survey results. 2. Versioning the CCPP commits. 3. Cleaning up the physics code to make other host models work with the CCPP repo more easily.
 
 Discussion:
+1. Post-CCPP survey results: 
 
 Chats:
 
