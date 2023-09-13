@@ -3,7 +3,7 @@
 ## Date: Wed 13 Sep 2023
 Attendees: Lulin, Peter, Dustin, Qingfu, Jimy, Laura, Pedro, Weiwei, Jesse, Grant, Lisa, Julio, | 
 
-Today's topics: 1. CCPP vision workshop post-event survey results. 2. Versioning the CCPP commits. 3. Cleaning up the physics code to make other host models work with the CCPP repo more easily.
+Today's topics: 1. CCPP visioning workshop post-event survey results. 2. Versioning the CCPP commits. 3. Cleaning up the physics code to make other host models work with the CCPP repo more easily.
 
 Discussion:
 
