@@ -43,6 +43,11 @@ Lisa Bengtsson - NOAA Federal2:53 PM
 Michael Kavulich2:56 PM
 As unsatisfying as it sounds, I think the best solution is to forbid references to specific products in the names of CCPP suite files. The names do not need to describe the contents (the contents describe the contents!), they only need to be unambiguous. Documentation can be used to describe what suite files correspond to which operational products (GFS v17 prototype 8d corresponds to Suite_Applesauce.xml, code hash abcd123)
 
+Peter Hjort Lauritzen2:57 PM
+If you are interested, here is a loooong paper discussing these issues:
+
+https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022MS003117
+
 
 ## Date: Wed 30 Aug 2023
 Attendees: Ligia, Lulin, Dustin, Qingfu, Jimy, Laura, Pedro, Weiwei, Jesse, Grant, Lisa, Julio, | 
