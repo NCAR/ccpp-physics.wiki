@@ -1,11 +1,18 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 11 Oct 2023
-Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro | 
+Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro, Qingfu, Mike K., Kate, | 
 
 Today's topics: 1. Running CCPP Physics in single precision mode. 2. Guide lines for accepting new CCPP physics schemes.
 
 Discussion:
+1. 64 bit to 32 bit conversion (https://docs.google.com/presentation/d/1VrhHt-bXnqXwqYDTMxxoai1NrlofRdJqd73JtdnLOp0/edit#slide=id.g28b37fd4566_0_522): 32 bit added to NEPTUNE. Memory and file sizes are the motivation for the conversion. Non vectorized computation will convert all floating point from the memory to 80 bits in CPU, then convert back to the same precision when transfer back to memory. In vectorized computation, CPU adapts native floating point precision. Twice as many reals per kb leads to more NaNs errors. ESMF does not check point type. HAFS trial: heap corruption, signaling NaNs, intel compiler...
+
+Jimy: what vectorized mean? Sam: 
+
+Fanglin: How acceleration between dycore and physics conversion differ? 
+
+2. 32 bit to 64 bit in RFFS (https://docs.google.com/presentation/d/1SyDIZ6_81nC0JONDtA-mvORuNjTcuCDg/edit#slide=id.p3): 
 
 Chats:
 
