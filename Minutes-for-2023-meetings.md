@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 11 Oct 2023
-Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro, Qingfu, Mike K., Kate, | 
+Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro, Qingfu, Mike K., Kate, Laura, | 
 
 Today's topics: 1. Running CCPP Physics in single precision mode. 2. Guide lines for accepting new CCPP physics schemes.
 
@@ -12,9 +12,42 @@ Jimy: what vectorized mean? Sam:
 
 Fanglin: How acceleration between dycore and physics conversion differ? 
 
-2. 32 bit to 64 bit in RFFS (https://docs.google.com/presentation/d/1SyDIZ6_81nC0JONDtA-mvORuNjTcuCDg/edit#slide=id.p3): 
+2. 32 bit to 64 bit in RFFS (https://docs.google.com/presentation/d/1SyDIZ6_81nC0JONDtA-mvORuNjTcuCDg/edit#slide=id.p3): tests within RRFS. Basically the results are the same. 
+
+Fanglin and Jimy: Good to see maps of fields. 
+
+GFS suites and HAFS suites may be considered 
+
+3. Guide lines for accepting new CCPP physics schemes: Need a format to 
+Dustin: more inclusiveness (academia, operational, etc)
+Mike K.: 
+Sam: John M. work on 32 bits problem. Good example for 
+
+Fanglin: From the operational perspective. 
+
+Jimy: What kind of tests should be passed? SCM is a needed which requires interstitial schemes more geared towards GFS regime. 
+
+Mike Ek: Systematic test and evaluation platform. 
+
+For next meeting. 
+Lisa: PUMA microphysics scheme inclusion. Hong's new scheme. 
 
 Chats:
+Samuel Trahan - NOAA Affiliate2:19 PM
+https://docs.google.com/presentation/d/1VrhHt-bXnqXwqYDTMxxoai1NrlofRdJqd73JtdnLOp0/edit#slide=id.g28b37fd4566_0_522
+https://docs.google.com/presentation/d/1SyDIZ6_81nC0JONDtA-mvORuNjTcuCDg/edit#slide=id.p3
+Jimy Dudhia2:36 PM
+Good summary
+Michael Kavulich2:38 PM
+Great point, another win for community collaboration!
+Jimy Dudhia2:41 PM
+WRF criteria (1) sufficiently different from existing schemes, (2) sufficiently documented, ideally published, (3) sufficiently of interest to more than the developer
+Joseph Olson - NOAA Federal2:42 PM
+(4) preferable to have long term developer support
+Jimy Dudhia2:42 PM
+@joe yes, ideally code owner status
+Jimy Dudhia2:50 PM
+Hong may have a scheme soon too
 
 
 ## Date: Wed 13 Sep 2023
