@@ -1,6 +1,6 @@
 # CCPP physics code management meeting notes
 ----------------
-## Date: Wed 13 Sep 2023
+## Date: Wed 11 Oct 2023
 Attendees: Lulin, Sam, Tim, Qingfu, Jimy, Laura, Weiwei, Andy, Grant, Lisa, Mike K. | 
 
 Today's topics: 1. Running CCPP Physics in single precision mode. 2. Guide lines for accepting new CCPP physics schemes.
