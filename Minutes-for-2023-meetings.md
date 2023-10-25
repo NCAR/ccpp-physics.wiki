@@ -5,7 +5,7 @@ Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangl
 
 Today's topics: Proposal for Inclusion of new CCPP Physics Schemes (https://docs.google.com/presentation/d/13QwMEIK3ak6XNi6cLb0FY_vunuVoqiCX/edit#slide=id.p2)
 
-Discussions:
+Discussions: New business: Fanglin and Jim would like to discuss the Tiedtke convective scheme.
 
 Chats:
 
