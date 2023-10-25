@@ -56,6 +56,11 @@ Dustin Swales - NOAA Federal2:50 PM
 Maybe operational UFS could point to a the UFS Fork (skinny)  , and "research UFS" could point to The Root (thick)?
 Grant Firl - NOAA Affiliate2:50 PM
 @Lisa The UFS can easily bring in the Root/main branch (which contains everything) instead of the ufs-community/ufs-dev (which can be lean/clean) to support "non-operational" research.
+@Dustin has the same idea
+Dustin Swales - NOAA Federal2:51 PM
+I also missed Lauras question writing the same response :)
+Lisa Bengtsson - NOAA Federal2:54 PM
+@Grant @Dustin, as long as the developer doesn't have to update several repositories I think it could work.
 
 
 ## Date: Wed 11 Oct 2023
