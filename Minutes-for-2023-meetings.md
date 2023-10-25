@@ -5,7 +5,13 @@ Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mik
 
 Today's topics: Proposal for Inclusion of new CCPP Physics Schemes (https://docs.google.com/presentation/d/13QwMEIK3ak6XNi6cLb0FY_vunuVoqiCX/edit#slide=id.p2)
 
-Discussions: Lisa: The "stakeholders" on the right side of the "onion" diagram need to be updated. It also needs to be made clear what it means to be listed as a "stakeholder". 
+Discussions: 
+
+Lisa: The "stakeholders" on the right side of the "onion" diagram need to be updated. It also needs to be made clear what it means to be listed as a "stakeholder".
+
+Lisa: For the outer ring option #2, who would be responsible for using the "install template" that is filled out by the developer? The person who wants to use it with model X (when it is written for model Y)?
+
+Kate: Which schemes belong in the "root" and which belong in submodules?
 
 New business: Fanglin and Jim would like to discuss the Tiedtke convective scheme.
 
