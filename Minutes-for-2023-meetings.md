@@ -3,7 +3,7 @@
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro, Qingfu, Mike K., Kate, Laura, | 
 
-Today's topics: Proposal for Inclusion of new CCPP Physics Schemes,
+Today's topics: Proposal for Inclusion of new CCPP Physics Schemes (https://docs.google.com/presentation/d/13QwMEIK3ak6XNi6cLb0FY_vunuVoqiCX/edit#slide=id.p2)
 
 Discussions:
 
