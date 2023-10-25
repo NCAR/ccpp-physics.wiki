@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 25 Oct 2023
-Attendees: Lulin, Sam, Tim, Andy, Lisa, Mike K., Joe, Jimy, Grant, Dustin, Fangli, Pedro, Qingfu, Mike K., Kate, Laura, | 
+Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
 
 Today's topics: Proposal for Inclusion of new CCPP Physics Schemes (https://docs.google.com/presentation/d/13QwMEIK3ak6XNi6cLb0FY_vunuVoqiCX/edit#slide=id.p2)
 
