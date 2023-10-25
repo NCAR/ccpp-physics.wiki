@@ -18,47 +18,68 @@ New business: Fanglin and Jim would like to discuss the Tiedtke convective schem
 Chats:
 Grant Firl - NOAA Affiliate2:05 PM
 Slides: https://docs.google.com/presentation/d/13QwMEIK3ak6XNi6cLb0FY_vunuVoqiCX/edit?usp=sharing&ouid=114709562346133955835&rtpof=true&sd=true
+
 Fanglin Yang - NOAA Federal2:15 PM
 EMC/DTC for code management,  not meant for development, right ?
+
 Grant Firl - NOAA Affiliate2:17 PM
 I think that the institutions listed on the right side of the oval probably need to be updated since it is confusing. They were originally "stakeholders", whatever that means -- not source of development or who manages it.
+
 Ligia Bernardet - NOAA Federal2:17 PM
 EPIC does the code mgmt for the UFS Weather Model, which involves many submodules.DTC and EMC co-manage the UFS Fork for CCPP
+
 Lisa Bengtsson - NOAA Federal2:18 PM
 That makes sense Grant, thanks.
+
 Ligia, yes that's true, but currently to "get in"  to the dark blue circle you have to follow the ufs-weather-model regression testing
+
 Ligia Bernardet - NOAA Federal2:19 PM
 @Lisa: correct
+
 Lisa Bengtsson - NOAA Federal2:20 PM
 (which is not only done by EPIC but all the UFS code managers)
+
 Dustin Swales - NOAA Federal2:29 PM
 I support moving testing to the cloud
+
 Ligia Bernardet - NOAA Federal2:30 PM
 We're getting feedback from Laura's mic
+
 Lisa Bengtsson - NOAA Federal2:38 PM
 I'm still a bit confused by this diagram, where would NCAR's physics be in this diagram in the future?
+
 Dustin Swales - NOAA Federal2:40 PM
 Which "NCAR" physics?
+
 Grant Firl - NOAA Affiliate2:40 PM
 It depends on where they want it? MMM and CGD might have different decisions on where they want it.
+
 Ligia Bernardet - NOAA Federal2:42 PM
 MMM/CGD can be brought into the Root CCPP repo selectively, as needed, via optional submodules
 And then it is inside the "red circle" and available to progress down the onion
+
 Grant Firl - NOAA Affiliate2:46 PM
 The ufs-community/ufs-dev branch also contains more than it should, IMO -- those that are not actually operational or candidates
+
 Dustin Swales - NOAA Federal2:47 PM
 @Grant Great point. Maybe we should move non-operationally supported physics from The Fork to The Root?
+
 Ligia Bernardet - NOAA Federal2:48 PM
 The UFS is for research and operations, not just for operations. So, the UFS should have access to developmental schemes
+
 Fanglin Yang - NOAA Federal2:48 PM
 @Grant@Dustin  My preference is to keep UFS fork lean and clean
+
 Dustin Swales - NOAA Federal2:50 PM
 Maybe operational UFS could point to a the UFS Fork (skinny)  , and "research UFS" could point to The Root (thick)?
+
 Grant Firl - NOAA Affiliate2:50 PM
 @Lisa The UFS can easily bring in the Root/main branch (which contains everything) instead of the ufs-community/ufs-dev (which can be lean/clean) to support "non-operational" research.
 @Dustin has the same idea
+
 Dustin Swales - NOAA Federal2:51 PM
 I also missed Lauras question writing the same response :)
+
 Lisa Bengtsson - NOAA Federal2:54 PM
 @Grant @Dustin, as long as the developer doesn't have to update several repositories I think it could work.
 
