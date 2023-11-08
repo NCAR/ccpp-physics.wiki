@@ -9,7 +9,15 @@ Peter: Plans for one of Jesse Nusbaumer, Cheryl Craig, Courtney Peverley to work
 
 Lisa: It is challenging to move forward with PUMAS in UFS until it is available; can maybe work with UFS-based interstitials, but will still be difficult.
 
-Topic 2: We have seen some CCPP Physics PR descriptions say that the changes are for tuning the code to host/application X. This is concerning because it may negatively impact other hosts/apps. We'd like to discuss ho development can be made in a way that benefits the ecosystem.
+Topic 2: We have seen some CCPP Physics PR descriptions say that the changes are for tuning the code to host/application X. This is concerning because it may negatively impact other hosts/apps. We'd like to discuss how development can be made in a way that benefits the ecosystem.
+
+Jim: Do host models using code tuned for other hosts pull in that code to stay up-to-date? Some skill may degrade due to updates in other hosts. Changes can range from bugfixes (which everyone should probably want), to new science changes, to host-specific tuning -- hard to differentiate as code progresses.
+
+Several: There could be a need to have namelist-controlled logicals to control in-code branching where possible. This is preferrable to putting differences in institution-specific branches or something.
+
+Dustin: The issue can be viewed through the lens of which code belongs in primary vs. interstitial. Ideally, all tuning-type stuff should be in interstitial code so that primary schemes can truly be host-agnostic.
+
+
 
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
