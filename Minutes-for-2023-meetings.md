@@ -1,11 +1,11 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 8 Nov 2023
-Attendees: Lisa, Mike K., Joe, Grant, Dustin, Pedro, Qingfu, Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
+Attendees: Lisa, Mike K., Joe, Grant, Dustin, Pedro, Qingfu, Kate, Laura, Jim D., Jimy, Ligia, Alex R., Peter, Qingfu, Soren| 
 
 Topic 1: Way forward with PUMAS. We heard that NCAR (CGD?) is making PUMAS CCPP-compliant and we'd like to see how to get more information about this effort so other groups can benefit from it.
 
-Peter: Plans for one of Jesse Nusbaumer, Cheryl Craig, Courtney Peverley to work on this within next 2 years. Plan for including aerosol/chemistry is longer than 2 years. Not a whole lot of details beyond this; this is one of the more complicated schemes to work with. Will prescribe aerosols (e.g. from climatology) for first "hacked" working version.
+Peter: Plans for one of Jesse Nusbaumer, Cheryl Craig, Courtney Peverley to work on this within next 2 years. Plan for including aerosol/chemistry is longer than 2 years. Not a whole lot of details beyond this; this is one of the more complicated schemes to work with. Will prescribe aerosols (e.g. from climatology) for first "hacked" working version. This is so this work doesn't have to wait on working aerosol/chemistry interaction with CCPP.
 
 Topic 2: We have seen some CCPP Physics PR descriptions say that the changes are for tuning the code to host/application X. This is concerning because it may negatively impact other hosts/apps. We'd like to discuss ho development can be made in a way that benefits the ecosystem.
 
