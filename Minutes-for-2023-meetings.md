@@ -19,6 +19,10 @@ Dustin: The issue can be viewed through the lens of which code belongs in primar
 
 Alex: Documentation is necessary, but not sufficient since changes are still made in code for tuning, which makes development/maintenance more difficult.
 
+Dustin: Branching in code has potential performance implications.
+
+Qingfu: Sensitivities of parameters are different for different applications/hosts, although developers probably have a decent idea about most sensitive parameters and parts of the algorithm.
+
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
 
