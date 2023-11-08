@@ -25,7 +25,7 @@ Dustin: Branching in code has potential performance implications.
 
 Qingfu: Sensitivities of parameters are different for different applications/hosts, although developers probably have a decent idea about most sensitive parameters and parts of the algorithm.
 
-Jim: Documentation RE: parameter changes, any tests that were done and their results for PRs would help others to follow as well.
+Jim: Documentation RE: parameter changes, any tests that were done (and their results) for PRs would help others to follow as well.
 
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
