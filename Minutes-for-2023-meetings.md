@@ -27,7 +27,7 @@ Qingfu: Sensitivities of parameters are different for different applications/hos
 
 Jim: Documentation RE: parameter changes, any tests that were done (and their results) for PRs would help others to follow as well.
 
-Laura: More concerned about "radical" changes in parameterization than parameter tuning.
+Laura: More concerned about "radical" changes in parameterization than parameter tuning. This leads to difficult decisions on the part of other folks using the scheme.
 
 **Chat:**
 
