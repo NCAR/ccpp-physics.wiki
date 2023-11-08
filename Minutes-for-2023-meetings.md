@@ -27,6 +27,41 @@ Qingfu: Sensitivities of parameters are different for different applications/hos
 
 Jim: Documentation RE: parameter changes, any tests that were done (and their results) for PRs would help others to follow as well.
 
+**Chat:**
+Jimy Dudhia4:07 PM
+fix number concentrations
+
+Dustin Swales - NOAA Federal4:19 PM
+"magic numbers" used for host specific  tuning could be added as nml parameters.
+
+Grant4:20 PM
+I agree about maybe relying on code branching controlled by namelist logicals where necessary.
+
+Michael Kavulich4:24 PM
+I agree, this discussion more than just this specific case. Nearly all schemes have some level of "magic number" tuning.
+
+Grant4:29 PM
+A lot of folks don't like seeing preprocessor directives in code for stylistic reasons.
+But tuning goes way beyond "parameters" -- usually changes in actual algorithms.
+
+Dustin Swales - NOAA Federal4:32 PM
+RRTMGP is host agnostic, developed to get around all these RRTMG flavors floating around
+
+Joseph Olson - NOAA Federal4:33 PM
+I have to go, but I'd be happy to discuss this with anyone offline.
+
+Lisa Bengtsson - NOAA Federal4:34 PM
+Same for me, let me know if there's any action needed from the developers
+
+Jimy Dudhia4:45 PM
+Namelist parameters would have to come in through the meta files, and likely each require whole new scheme-specific standard names.
+
+Michael Kavulich4:46 PM
+If the developer doesn't know what a number is/does, that's still important to document!
+
+Kate Zhang - NOAA Affiliate4:46 PM
+I have to leave now. Thanks.
+
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
 
