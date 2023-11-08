@@ -29,6 +29,8 @@ Jim: Documentation RE: parameter changes, any tests that were done (and their re
 
 Laura: More concerned about "radical" changes in parameterization than parameter tuning. This leads to difficult decisions on the part of other folks using the scheme.
 
+Peter: Perturbed Parameter Ensemble is good for more systematic analysis, but relevance is still dependent on horizontal- and time-scales of the testing. A more "loose" method of documenting parameter ranges would be nice (rather than publications, that might "nail" developers to a given range).
+
 **Chat:**
 
 Jimy Dudhia4:07 PM
