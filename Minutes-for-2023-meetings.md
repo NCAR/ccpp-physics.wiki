@@ -13,6 +13,8 @@ Lisa: It is challenging to move forward with PUMAS in UFS until it is available;
 
 Jim: Do host models using code tuned for other hosts pull in that code to stay up-to-date? Some skill may degrade due to updates in other hosts. Changes can range from bugfixes (which everyone should probably want), to new science changes, to host-specific tuning -- hard to differentiate as code progresses.
 
+Grant: Documentation of which parameters and sections of algorithms that are most sensitive and how they might change results would be ideal. Also, ranges of parameters that are realistic/physical would be helpful.
+
 Several: There could be a need to have namelist-controlled logicals to control in-code branching where possible. This is preferrable to putting differences in institution-specific branches or something.
 
 Dustin: The issue can be viewed through the lens of which code belongs in primary vs. interstitial. Ideally, all tuning-type stuff should be in interstitial code so that primary schemes can truly be host-agnostic.
