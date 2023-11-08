@@ -17,7 +17,7 @@ Several: There could be a need to have namelist-controlled logicals to control i
 
 Dustin: The issue can be viewed through the lens of which code belongs in primary vs. interstitial. Ideally, all tuning-type stuff should be in interstitial code so that primary schemes can truly be host-agnostic.
 
-
+Alex: Documentation is necessary, but not sufficient since changes are still made in code for tuning, which makes development/maintenance more difficult.
 
 ## Date: Wed 25 Oct 2023
 Attendees: Lulin, Lisa, Mike K., Joe, Grant, Dustin, Fanglin, Pedro, Qingfu, Mike K., Kate, Laura, Andrew H., Jim D., Ligia, Mike E., Peter, Qingfu, Soren| 
