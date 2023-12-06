@@ -4,6 +4,7 @@
 Attendees:
 
 **Topic 1**: Mike Kavulich will summarize the recommendations to physics developers and code managers so that we can increase the SCIENTIFIC interoperability of the parameterizations/suites among hosts and applications.
+ - [Recommendations document](https://docs.google.com/document/d/1uYnxbw_KsuzBGhnvhSW-hhk3c6PbpTCPTNOdV6Z8TVc/edit)
 
 **Topic 2**: Grant Firl will review feedback provided by NCEP Central Operations to improve the CCPP code for use in operational implementations (not about the science but about the code). Grant will also present the ongoing follow up actions.
 
