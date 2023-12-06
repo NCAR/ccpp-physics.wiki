@@ -3,9 +3,9 @@
 ## Date: Wed 6 Dec 2023
 Attendees:
 
-**Topic 1: Mike Kavulich will summarize the recommendations to physics developers and code managers so that we can increase the SCIENTIFIC interoperability of the parameterizations/suites among hosts and applications.
+**Topic 1: Mike Kavulich will summarize the recommendations to physics developers and code managers so that we can increase the SCIENTIFIC interoperability of the parameterizations/suites among hosts and applications.**
 
-**Topic 2: Grant Firl will review feedback provided by NCEP Central Operations to improve the CCPP code for use in operational implementations (not about the science but about the code). Grant will also present the ongoing follow up actions.
+**Topic 2: Grant Firl will review feedback provided by NCEP Central Operations to improve the CCPP code for use in operational implementations (not about the science but about the code). Grant will also present the ongoing follow up actions.**
 
 [Slides for topic 2](https://docs.google.com/presentation/d/1h2f7-zJZ3b3LlPZJUk1bHAMaoKeqrzx63F8dRMVCsQE)
 
