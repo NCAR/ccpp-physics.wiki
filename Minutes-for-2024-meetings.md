@@ -27,6 +27,8 @@ Fanglin: Question to Jim about NRL's plan of moving forward using the scheme for
 
 Both Fanglin and Jim found biases in the tropic induced by the scheme. 
 
+Jesse: CGD is CCPPizing a certain version of the scheme from MMM. Is it the same in the PR or a different version? 
+
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
 
