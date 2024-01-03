@@ -19,7 +19,7 @@ Fanglin:
 
 Ligia: Question to Laura about keeping different code bases. 
 
-Laura: Since differences exists among different groups using the scheme, it is difficult to have just one unified code base. 
+Laura: Since differences exist among different groups using the scheme, it is difficult to have just one unified code base. 
 
 
 
