@@ -37,9 +37,15 @@ Laura: How to tag and version different codes is an important aspect.
 
 Ligia: Move forward with Matus' PR soon. 
 
-Dustin: Question to Laura: How was MMM shared physics brought into the CCPP? Weiwei confirmed that it is done through the sub-module. This can be a way moving forward integrating MMM physics with the CCPP.
+Dustin: Question to Laura: How was MMM shared physics brought into the CCPP? Weiwei confirmed that it is done through the submodule. This can be a way moving forward integrating MMM physics with the CCPP.
 
 Ligia: Need community buy-in to have a centralized repo with community contributions and development to the physics schemes. 
+
+Laura: PRs are mainly allowed from developers. 
+
+Fanglin: Second Dustin's point about not having many forks and submodules. 
+
+Jim: Updates from the repo are not very transparent for different hosts. Can relevant parties be involved in the review process? Ligia: should be able to. Lisa: Challenges associated with modes of using the physics. 
 
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
@@ -101,3 +107,13 @@ I agree with @Lisa regarding making sure we acknowledge ECMWF and Peter Bechtold
 Fanglin Yang - NOAA Federal2:47 PM
 
 @jim@Lisa I second
+
+Ligia Bernardet - NOAA Federal2:53 PM
+
+@Lisa, where do you think acknowledgements need to be made? Within the code? Or when we make presentations? Or...?
+
+Jesse Nusbaumer2:54 PM
+
+Does this raise the issue about how parameters should be managed in general?  For example should most (all) parameters be namelist variables that the host model is responsible for?  Not sure that's an ideal solution, just a strawman
+
+
