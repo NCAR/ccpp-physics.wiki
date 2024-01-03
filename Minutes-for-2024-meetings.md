@@ -15,5 +15,21 @@ Laura: The MPAS version is somewhat CCPP compliant but not fully ready CCPPized.
 
 Jim: Modifications are still needed to adapt the scheme for NEPTUNE. 
 
+Fanglin: 
+
+Ligia: Question to Laura about keeping different code bases. 
+
+Laura: Since differences exists among different groups using the scheme, it is difficult to have just one unified code base. 
+
+
 
 **Chat:**
+Fanglin Yang - NOAA Federal2:02 PM
+
+https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4LCid0IdE/edit
+
+Andrew Hazelton - NOAA Affiliate2:11 PM
+
+Once the latest (scale-aware) version of scheme is in CCPP, is it fairly straightforward to bring it into UFS applications (like HAFS) or is it still fairly complicated?
+
+
