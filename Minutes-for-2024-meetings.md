@@ -21,7 +21,7 @@ Ligia: Question to Laura about keeping different code bases.
 
 Laura: Since differences exist among different groups using the scheme, it is difficult to have just one unified code base. 
 
-
+Fanglin: Question to Qingfu about which version EMC is testing.
 
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
@@ -31,5 +31,13 @@ https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4LCid0IdE/
 Andrew Hazelton - NOAA Affiliate2:11 PM
 
 Once the latest (scale-aware) version of scheme is in CCPP, is it fairly straightforward to bring it into UFS applications (like HAFS) or is it still fairly complicated?
+
+Dustin Swales - NOAA Federal2:19 PM
+
+For a centralized repository to work, the code needs to be model agnsostic, which requires work.
+
+Fanglin Yang - NOAA Federal2:19 PM
+
+https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4LCid0IdE/edit   pasted one more time for those came late
 
 
