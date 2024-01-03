@@ -23,6 +23,12 @@ Laura: Since differences exist among different groups using the scheme, it is di
 
 Fanglin: Question to Qingfu about which version EMC is testing.
 
+Ligia Bernardet - NOAA Federal2:22 PM
+
+This is the PR from Matus: https://github.com/NCAR/ccpp-physics/pull/1025
+
+
+
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
 
