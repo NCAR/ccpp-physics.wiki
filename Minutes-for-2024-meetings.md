@@ -25,6 +25,8 @@ Fanglin: Question to Qingfu about which version EMC is testing. Qingfu responded
 
 Fanglin: Question to Jim about NRL's plan of moving forward using the scheme for operations. Jim: Will work with the CCPP code management. 
 
+Both Fanglin and Jim found biases in the tropic induced by the scheme. 
+
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
 
@@ -45,4 +47,8 @@ https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4LCid0IdE/
 Ligia Bernardet - NOAA Federal2:22 PM
 
 This is the PR from Matus: https://github.com/NCAR/ccpp-physics/pull/1025
+
+Qingfu Liu - NOAA Federal2:23 PM
+
+https://github.com/NCAR/ccpp-physics/pull/1025
 
