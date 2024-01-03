@@ -9,7 +9,7 @@ Fanglin: https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4
 
 In short, there is no concern using it for operations. The updated version of the convection scheme from ECMWF will be released open-source (apache-2) soon. 
 
-MPAS version with the scale-awareness is ready. We need to discuss how to unify in the CCPP version. 
+MPAS version with the scale-awareness is ready. We need to discuss how to unify in the CCPP version. Wei Wang will be back around mid January. We should discuss with Wei about this unification effort.
 
 
 **Chat:**
