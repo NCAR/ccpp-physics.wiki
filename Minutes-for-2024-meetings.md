@@ -21,11 +21,7 @@ Ligia: Question to Laura about keeping different code bases.
 
 Laura: Since differences exist among different groups using the scheme, it is difficult to have just one unified code base. 
 
-Fanglin: Question to Qingfu about which version EMC is testing.
-
-Ligia Bernardet - NOAA Federal2:22 PM
-
-This is the PR from Matus: https://github.com/NCAR/ccpp-physics/pull/1025
+Fanglin: Question to Qingfu about which version EMC is testing. Qingfu responded as the PR from Matus. 
 
 
 
@@ -46,4 +42,7 @@ Fanglin Yang - NOAA Federal2:19 PM
 
 https://docs.google.com/document/d/13i2knlHCxWNYU1DT9eaNZw_o7HMTTaixei4LCid0IdE/edit   pasted one more time for those came late
 
+Ligia Bernardet - NOAA Federal2:22 PM
+
+This is the PR from Matus: https://github.com/NCAR/ccpp-physics/pull/1025
 
