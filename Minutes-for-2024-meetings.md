@@ -23,7 +23,7 @@ Laura: Since differences exist among different groups using the scheme, it is di
 
 Fanglin: Question to Qingfu about which version EMC is testing. Qingfu responded as the PR from Matus. 
 
-
+Fanglin: Question to Jim about NRL's plan of moving forward using the scheme for operations. Jim: Will work with the CCPP code management. 
 
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
