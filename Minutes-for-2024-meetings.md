@@ -27,9 +27,19 @@ Fanglin: Question to Jim about NRL's plan of moving forward using the scheme for
 
 Both Fanglin and Jim found biases in the tropic induced by the scheme. 
 
-Jesse: CGD is CCPPizing a certain version of the scheme from MMM. Is it the same in the PR or a different version? Laura: Some developments from MMM were made to the code since it was handed to CGD. 
+Jesse: CGD is CCPPizing a certain version of the scheme from MMM. Is it the same in the PR or a different version? Laura: Some developments from MMM were made to the code since it was handed to CGD. The core of the scheme should be model agnostic. 
 
+Dustin: The goal is to make the physics schemes host agnostic, which needs efforts and resources.
 
+Jesse: Will help to move towards to goal.
+
+Laura: How to tag and version different codes is an important aspect. 
+
+Ligia: Move forward with Matus' PR soon. 
+
+Dustin: Question to Laura: How was MMM shared physics brought into the CCPP? Weiwei confirmed that it is done through the sub-module. This can be a way moving forward integrating MMM physics with the CCPP.
+
+Ligia: Need community buy-in to have a centralized repo with community contributions and development to the physics schemes. 
 
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
@@ -64,3 +74,30 @@ Fanglin Yang - NOAA Federal2:32 PM
 
 @Lisa, are you referring to the CCPP version or the PMAS/WRF version ?
 
+Adam Herrington2:32 PM
+
+when we say "noaa repo" -- we're talking about github.com/NCAR/ccpp-physics?
+
+Dustin Swales - NOAA Federal2:33 PM
+
+This one https://github.com/ufs-community/ccpp-physics
+
+Lisa Bengtsson - NOAA Federal2:33 PM
+
+This version: https://github.com/ufs-community/ccpp-physics/blob/31a99de05048187b61a2ea8381417b8dbd8db7e0/physics/cu_ntiedtke.F90
+
+Dustin Swales - NOAA Federal2:35 PM
+
+The physics repo was recently modified to distinguish interstitial and scheme code, https://github.com/ufs-community/ccpp-physics/tree/ufs/dev/physics.
+
+Weiwei Li2:43 PM
+
+Yes @Dustin
+
+James Doyle2:45 PM
+
+I agree with @Lisa regarding making sure we acknowledge ECMWF and Peter Bechtold (and developers).
+
+Fanglin Yang - NOAA Federal2:47 PM
+
+@jim@Lisa I second
