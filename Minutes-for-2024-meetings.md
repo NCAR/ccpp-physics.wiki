@@ -27,7 +27,7 @@ Fanglin: Question to Jim about NRL's plan of moving forward using the scheme for
 
 Both Fanglin and Jim found biases in the tropic induced by the scheme. 
 
-Jesse: CGD is CCPPizing a certain version of the scheme from MMM. Is it the same in the PR or a different version? 
+Jesse: CGD is CCPPizing a certain version of the scheme from MMM. Is it the same in the PR or a different version? Laura: Some developments from MMM were made to the code since it was handed to CGD. 
 
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
@@ -53,4 +53,8 @@ This is the PR from Matus: https://github.com/NCAR/ccpp-physics/pull/1025
 Qingfu Liu - NOAA Federal2:23 PM
 
 https://github.com/NCAR/ccpp-physics/pull/1025
+
+Lisa Bengtsson - NOAA Federal2:31 PM
+
+It has many similarities to ECMWFs operational version, it even references the latest cycles from IFS r36, copied straight from operational code (or open IFS) using the exact code formulation for updraft entr/detr revisions that hasn't been published. I think we need to acknowledge the developers at ECMWF!
 
