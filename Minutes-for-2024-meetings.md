@@ -47,6 +47,8 @@ Fanglin: Second Dustin's point about not having many forks and submodules.
 
 Jim: Updates from the repo are not very transparent for different hosts. Can relevant parties be involved in the review process? Ligia: should be able to. Lisa: Challenges associated with modes of using the physics. 
 
+Dustin: Poor coding habits led to many problems we are seeing now!
+
 **Chat:**
 Fanglin Yang - NOAA Federal2:02 PM
 
@@ -116,4 +118,23 @@ Jesse Nusbaumer2:54 PM
 
 Does this raise the issue about how parameters should be managed in general?  For example should most (all) parameters be namelist variables that the host model is responsible for?  Not sure that's an ideal solution, just a strawman
 
+Ligia Bernardet - NOAA Federal2:55 PM
 
+Jesse and all: see recommendations at https://docs.google.com/document/d/1uYnxbw_KsuzBGhnvhSW-hhk3c6PbpTCPTNOdV6Z8TVc/edit
+These recommendations were discussed in the last 1-2 CCPP Physics meetings
+
+Jesse Nusbaumer2:56 PM
+
+Thanks Ligia!
+
+Ligia Bernardet - NOAA Federal2:59 PM
+
+We'll need to wrap up in a min
+
+Adam Herrington2:59 PM
+
+magic number =. a hard coded number and not a parameter?
+
+Dustin Swales - NOAA Federal3:00 PM
+
+exactly
