@@ -1,12 +1,15 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 17 Jan 2024
-Attendees: 
+Attendees:
+ 
 ![image](https://github.com/NCAR/ccpp-physics/assets/29078464/29fc7bb6-9ce9-434d-b5d9-fca7a2ec365c)
 ![image](https://github.com/NCAR/ccpp-physics/assets/29078464/2d314d0d-89bd-459a-98ac-898b0749f891)
 
 
 **Topic**: Submodule discussion: https://docs.google.com/presentation/d/1vCpLNng3qg_VAH2BqpkLY-TwQKg5xUaKbIuLRbhkofw/edit#slide=id.p1
+
+Dustin went through the slides.
 
 Questions from Lisa: 
 How do we develop the scheme as part of a suite in a ccpp enabled host?
@@ -17,10 +20,35 @@ Who will be responsible for merging updates from the stand alone repository into
 
 How does Regression Testing (RT) work if someone updates the scheme outside of the UFS, without requirement of RT testing on their end? 
 
+George: C3 and GF schemes have developers from different countries, which made it difficult to update the scheme. 
+
+Lisa: Not concern about the technical part of the scenario but the scientific implications of the development. How do we insure the development of the physics is coordinated? 
+
+George: Don't have to take care of all other hosts. 
+
+Lisa: Need to evaluate all developments towards the scheme, which needs a lot of efforts. Priority is to improve UFS performance.
+
 
 
 **Chats**:
 
+You 2:01 PM
+
+https://docs.google.com/presentation/d/1vCpLNng3qg_VAH2BqpkLY-TwQKg5xUaKbIuLRbhkofw/edit#slide=id.p1
+
+Fanglin Yang - NOAA Federal 2:21 PM
+
+Suggestion:  1) create a CCPP community under, for instance, https://github.com/ufs-community/CCPP,  to host all "scheme module" repositories, 2) assign CCPP code managers as the owner of individual scheme module instead of "developers"
+Fanglin Yang - NOAA Federal2:23 PM
+or under https://github.com/NCAR/CCPP
+
+Ligia Bernardet - NOAA Federal 2:23 PM
+
+@Fanglin, Noah-MP and RRTMGP will not be in this location. I am not sure we can fully control where the schemes are.
+
+Fanglin Yang - NOAA Federal 2:26 PM
+
+@Ligia,  in particular for RRTMGP we should discuss with the developer and see if we can move it within ufs-community or NCAR
 
 
 ## Date: Wed 3 Jan 2024
