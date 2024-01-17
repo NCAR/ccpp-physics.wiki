@@ -1,7 +1,10 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 17 Jan 2024
-Attendees: Jordan, Andrew, Soren, Lisa, Laura, Fanglin, Dustin, Jesse, Michael K., Qingfu, Adam, Jim, Weiwei, Joe, Ligia, and Lulin
+Attendees: 
+![image](https://github.com/NCAR/ccpp-physics/assets/29078464/29fc7bb6-9ce9-434d-b5d9-fca7a2ec365c)
+![image](https://github.com/NCAR/ccpp-physics/assets/29078464/2d314d0d-89bd-459a-98ac-898b0749f891)
+
 
 **Topic**: Submodule discussion: https://docs.google.com/presentation/d/1vCpLNng3qg_VAH2BqpkLY-TwQKg5xUaKbIuLRbhkofw/edit#slide=id.p1
 
