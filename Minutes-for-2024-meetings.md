@@ -28,7 +28,19 @@ George: Don't have to take care of all other hosts.
 
 Lisa: Need to evaluate all developments towards the scheme, which needs a lot of efforts. Priority is to improve UFS performance.
 
+Ligia: A lot of concerns came up. But many of them are hypothetical. UFS community still has control of most of the physics development after the submodule approach is adopted. The main point is to figure out if using submodule provide benefit to the development and management processes. 
 
+Laura: Haven't thought about the problems Lisa raised. MMM always has this situation with updating new developments. Testing and evaluations are needed from MMM. Want to try SAS but feel too much work is needed for MMM models. Submodule is helpful for applications in other hosts.
+
+Jim: Like the concept of using submodule for code management and development. 
+
+Adam: CGD uses a lot of externals and submodules in their models (PUMAS and CLUBB). Having these capabilities is beneficial for the general code management. Communicating with developers is critical.
+
+Lisa: Different groups tuned the physics or suites differently. Need to make sure all new developments do not change UFS's goal. Need to establish who is responsible for scientific evaluations. 
+
+George: It is not a big issue. Things are going this way already. 
+
+Mike K.: More benefits from using the submodule approach such as the versioning. 
 
 **Chats**:
 
@@ -49,6 +61,47 @@ Ligia Bernardet - NOAA Federal 2:23 PM
 Fanglin Yang - NOAA Federal 2:26 PM
 
 @Ligia,  in particular for RRTMGP we should discuss with the developer and see if we can move it within ufs-community or NCAR
+
+Dustin Swales - NOAA Federal2:38 PM
+
+@fanglin I agree. We should do for GP whatever we decide to do for the other schemes under consideration.
+
+Grant Firl - NOAA Affiliate2:40 PM
+
+RE: the question of where we want submodules to be stores -- if we can't convince folks to use a single CCPP repository for sharing physics, why would we have any better success asking folks to put their scheme submodules under one organization?
+
+*stored
+
+Dustin Swales - NOAA Federal2:41 PM
+
+Excellent point!
+
+Grant Firl - NOAA Affiliate2:45 PM
+
+Speaking to Jim's points, I think that submodules allows for easier versioning/tagging of individual schemes and different hosts can pull in specific versions as they see fit. This is fundamentally different than having one top-level repo with versioning/tagging on the entire physics repository level. I see this as helping hosts to keep up as they can and reducing the load -- they don't have to do all scheme updates at once. This is also beneficial for scientific testing, of course, testing one thing at a time
+
+Ligia Bernardet - NOAA Federal2:47 PM
+
+@Lisa, I think your concerns are not about submodules but about joint development for multiple hosts. It has been the premise of the CCPP that interoperability can take us all further than separate development for each host.
+
+James Doyle2:47 PM
+
+Thanks @Grant.  I agree with you and my impression is that this is a really nice way to go forward.
+
+Dustin Swales - NOAA Federal2:48 PM
+
+one fire at a time Georg
+
+James Doyle2:49 PM
+
+Agree with @Ligia (and @Lisa) that joint development for multiple host models is a challenge.  Perhaps a follow-on topic for another meeting.
+
+Fanglin Yang - NOAA Federal2:49 PM
+
+We may have to use the NCAP/ccpp to facilitate the submodule development path, and use ufs_community/ccpp_physics for UFS specific tuning, testing and evaluaiton.
+
+NCAP/ccpp and ufs_community/ccpp will be synced less frequently (if it is all possible)
+
 
 
 ## Date: Wed 3 Jan 2024
