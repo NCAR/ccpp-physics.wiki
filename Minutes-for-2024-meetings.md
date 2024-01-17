@@ -1,5 +1,25 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 17 Jan 2024
+Attendees: Jordan, Andrew, Soren, Lisa, Laura, Fanglin, Dustin, Jesse, Michael K., Qingfu, Adam, Jim, Weiwei, Joe, Ligia, and Lulin
+
+**Topic**: Submodule discussion: https://docs.google.com/presentation/d/1vCpLNng3qg_VAH2BqpkLY-TwQKg5xUaKbIuLRbhkofw/edit#slide=id.p1
+
+Questions from Lisa: 
+How do we develop the scheme as part of a suite in a ccpp enabled host?
+
+What if a host introduces a change not wanted by another host?
+
+Who will be responsible for merging updates from the stand alone repository into their respective hosts? And vice versa…
+
+How does Regression Testing (RT) work if someone updates the scheme outside of the UFS, without requirement of RT testing on their end? 
+
+
+
+**Chats**:
+
+
+
 ## Date: Wed 3 Jan 2024
 Attendees: Jordan, Andrew, Soren, Lisa, Laura, Fanglin, Dustin, Jesse, Michael K., Qingfu, Adam, Jim, Weiwei, Joe, Ligia, and Lulin
 
