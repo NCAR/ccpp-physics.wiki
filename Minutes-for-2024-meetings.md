@@ -42,6 +42,10 @@ George: It is not a big issue. Things are going this way already.
 
 Mike K.: More benefits from using the submodule approach such as the versioning. 
 
+Anders: Codes developed to be used in different hosts. We also want to write the code the way that consistent core part stays stable with out-facing codes being adjustable. Having the physics work in different hosts is beneficial to the overall health of physics development. 
+
+Fanglin: The concept of CCPP is to improve interoperability of physics. 
+
 **Chats**:
 
 You 2:01 PM
@@ -101,6 +105,14 @@ Fanglin Yang - NOAA Federal2:49 PM
 We may have to use the NCAP/ccpp to facilitate the submodule development path, and use ufs_community/ccpp_physics for UFS specific tuning, testing and evaluaiton.
 
 NCAP/ccpp and ufs_community/ccpp will be synced less frequently (if it is all possible)
+
+Lisa Bengtsson - NOAA Federal2:54 PM
+
+An opposite approach is the Integrated Forecast System, IFS, where physics, dynamics and data assimilation is developed in an integrated way. They have been quite successful in doing it this way.
+
+Georg Grell - NOAA Federal2:55 PM
+
+But there are still some physics routines used in other places too
 
 
 
