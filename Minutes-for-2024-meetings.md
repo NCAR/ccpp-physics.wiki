@@ -52,6 +52,9 @@ Dustin Swales - NOAA Federal3:01 PM
 
 There is no difference if development gathers in a personal fork or a submodule branch. When it's time to come into the ccpp, it's tested
 
+Joseph Olson - NOAA Federal3:03 PM
+
+gotta go, sorry
 
 **Chats**:
 
