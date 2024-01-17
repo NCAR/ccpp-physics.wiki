@@ -44,7 +44,14 @@ Mike K.: More benefits from using the submodule approach such as the versioning.
 
 Anders: Codes developed to be used in different hosts. We also want to write the code the way that consistent core part stays stable with out-facing codes being adjustable. Having the physics work in different hosts is beneficial to the overall health of physics development. 
 
-Fanglin: The concept of CCPP is to improve interoperability of physics. 
+Fanglin: The concept of CCPP is to improve interoperability of physics. Submodules should be in a centralized location (CCPP repo).
+
+Joe: Valid concerns from the group. But 
+
+Dustin Swales - NOAA Federal3:01 PM
+
+There is no difference if development gathers in a personal fork or a submodule branch. When it's time to come into the ccpp, it's tested
+
 
 **Chats**:
 
