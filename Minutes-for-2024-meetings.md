@@ -1,18 +1,67 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Wed 14 Feb 2024
-Attendees:
+Attendees: Soren and
 
 ![image](https://github.com/NCAR/ccpp-physics/assets/29078464/f56aa967-c2ec-491b-9362-7dac337d2e4a)
 
 
 **Topic**:
+New member intro: Larissa Reames from NSSL
+
 Schemes/suites/capabilities for SCM+CCPP v7 release
 
+https://docs.google.com/presentation/d/1BC7xnbCR9LNypPFN-t74gJ6Ya5aQ2Cg3YpilRy-ms5g/edit#slide=id.p1
+
+DTC will support a past release for a limited time
+DTC offers tags corresponding to major UFS events, such as prototypes
+
+This release will be paired only with SCM not with UFS
+
+SCM updates: Additional cases, Spack-stack, replay mode, single precision for certain suites, GPU (TBD)
+
+Naming of Suites: 
 
 **Discussions**:
+Andrew: will the release impact codes currently used by other operational systems?
+Ligia: No.
+
+Fanglin: suite name is often confusing.
+
+The schemes in different suites for discussion: https://docs.google.com/spreadsheets/d/1Ak4K2P-8Ml9MqewG1D7iQGUcGk58DKn0mBHqX0mim24/edit#gid=0
+
+Joe: To keep the supported number of suites minimum. The test of the top of the trunk is important for development and engagement. 
 
 **Chats**:
+
+Ligia Bernardet - NOAA Federal 2:04 PM
+
+https://docs.google.com/presentation/d/1BC7xnbCR9LNypPFN-t74gJ6Ya5aQ2Cg3YpilRy-ms5g/edit#slide=id.p1
+
+Lisa Bengtsson - NOAA Federal 2:21 PM
+
+Are there no non UFS hosts supported?
+
+Dustin Swales - NOAA Federal 2:21 PM
+
+No
+
+Jimy Dudhia 2:21 PM
+
+link to spreadsheet https://docs.google.com/spreadsheets/d/1Ak4K2P-8Ml9MqewG1D7iQGUcGk58DKn0mBHqX0mim24/edit#gid=0
+
+Dustin Swales - NOAA Federal 2:24 PM
+
+Begin shameless plug:
+Why not include RRTMGP in a SDF?
+It was tested with P8 and works, but its slow in 3D apps, not the SCM.
+End plug:
+
+Lisa Bengtsson - NOAA Federal 2:30 PM
+
+Top or the trunk, or a tested host model tags are more relevant I think.
+
+
 
 ## Date: Wed 17 Jan 2024
 Attendees:
