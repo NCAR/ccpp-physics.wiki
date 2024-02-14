@@ -112,6 +112,10 @@ Dustin Swales - NOAA Federal 2:53 PM
 
 NCAR makes the most sense
 
+Jimy Dudhia 2:54 PM
+
+Is there a problem with mixing github accounts for hosts?
+
 ## Date: Wed 17 Jan 2024
 Attendees:
  
