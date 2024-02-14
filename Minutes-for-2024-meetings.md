@@ -46,6 +46,9 @@ Fanglin: Ideally, we should move to the newer version of the drag schemes.
 
 Joe: Can we add something in the release codes that stop the code and encourage users to use newer released code.
 
+Fanglin Yang - NOAA Federal 2:52 PM
+
+I'd vote for NCAR
 
 
 **Chats**:
