@@ -115,6 +115,11 @@ Jimy Dudhia 2:54 PM
 
 Is there a problem with mixing github accounts for hosts?
 
+Fanglin Yang - NOAA Federal 2:55 PM
+
+using an umbrella repo structure is also a viable option
+
+
 ## Date: Wed 17 Jan 2024
 Attendees:
  
