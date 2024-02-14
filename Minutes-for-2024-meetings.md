@@ -2,8 +2,12 @@
 ----------------
 ## Date: Wed 14 Feb 2024
 Attendees:
+![image](https://github.com/NCAR/ccpp-physics/assets/29078464/f56aa967-c2ec-491b-9362-7dac337d2e4a)
+
 
 **Topic**:
+Schemes/suites/capabilities for SCM+CCPP v7 release
+
 
 **Discussions**:
 
