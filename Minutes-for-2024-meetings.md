@@ -22,6 +22,8 @@ SCM updates: Additional cases, Spack-stack, replay mode, single precision for ce
 
 Naming of Suites: 
 
+Submodules: Single source for use in CCPP and non-CCPP models. DTC will be CODEOWNERS of the repos to watch. Place to host these submodules: NOAA, NOAAgov, ufs-community, NCAR, ESCOMP...
+
 **Discussions**:
 Andrew: will the release impact codes currently used by other operational systems?
 Ligia: No.
@@ -86,6 +88,23 @@ Let users (outside of the UFS community) to define their own SDF with different 
 Jimy Dudhia 2:40 PM
 
 GFSv17-pre
+
+Jimy Dudhia 2:47 PM
+
+More of an internal question for DTC is which suites get tested to cover the ccpp_physics and also which dycores.
+
+Dustin Swales - NOAA Federal 2:49 PM
+
+The SCM regression tests use the supported suites. Currently the ccppv6 SDFs
+
+Lisa Bengtsson - NOAA Federal 2:50 PM
+
+haha who owns NOAA?
+
+Dustin Swales - NOAA Federal 2:50 PM
+
+I could not find the owner!
+
 
 ## Date: Wed 17 Jan 2024
 Attendees:
