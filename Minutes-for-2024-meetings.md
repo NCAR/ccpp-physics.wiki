@@ -119,6 +119,10 @@ Fanglin Yang - NOAA Federal 2:55 PM
 
 using an umbrella repo structure is also a viable option
 
+Lisa Bengtsson - NOAA Federal 2:56 PM
+
+Isn't the idea that MPAS will be moved into UFS, which is using CCPP?
+
 
 ## Date: Wed 17 Jan 2024
 Attendees:
