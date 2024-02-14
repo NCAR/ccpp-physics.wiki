@@ -32,6 +32,14 @@ The schemes in different suites for discussion: https://docs.google.com/spreadsh
 
 Joe: To keep the supported number of suites minimum. The test of the top of the trunk is important for development and engagement. 
 
+Fanglin: Should provide tutorial for users to create their own suites.
+
+Lisa: The suites are associated with hosts. The supported ones are called out in the release. Other suites are still there for users to work with. Do we have data to support how the released CCPP codes are used? 
+
+Fanglin Yang - NOAA Federal 2:39 PM
+
+Let users (outside of the UFS community) to define their own SDF with different parameterization options allow the wider community to explore new ideas and experiment with new parameterizations we rarely test.
+
 **Chats**:
 
 Ligia Bernardet - NOAA Federal 2:04 PM
@@ -61,7 +69,13 @@ Lisa Bengtsson - NOAA Federal 2:30 PM
 
 Top or the trunk, or a tested host model tags are more relevant I think.
 
+Jimy Dudhia 2:34 PM
 
+Supported could apply to regularly compiled/tested suites or all of them could be regularly tested
+
+Jimy Dudhia 2:40 PM
+
+GFSv17-pre
 
 ## Date: Wed 17 Jan 2024
 Attendees:
