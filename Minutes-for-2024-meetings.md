@@ -46,11 +46,6 @@ Fanglin: Ideally, we should move to the newer version of the drag schemes.
 
 Joe: Can we add something in the release codes that stop the code and encourage users to use newer released code.
 
-Fanglin Yang - NOAA Federal 2:52 PM
-
-I'd vote for NCAR
-
-
 **Chats**:
 
 Ligia Bernardet - NOAA Federal 2:04 PM
@@ -107,6 +102,10 @@ haha who owns NOAA?
 Dustin Swales - NOAA Federal 2:50 PM
 
 I could not find the owner!
+
+Fanglin Yang - NOAA Federal 2:52 PM
+
+I'd vote for NCAR
 
 Dustin Swales - NOAA Federal 2:53 PM
 
