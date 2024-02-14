@@ -36,6 +36,14 @@ Fanglin: Should provide tutorial for users to create their own suites.
 
 Lisa: The suites are associated with hosts. The supported ones are called out in the release. Other suites are still there for users to work with. Do we have data to support how the released CCPP codes are used? 
 
+Larissa: NSSL embraces MPAS and physics for CA forecasts. 
+
+Ligia: gravity drag coverage
+
+Fanglin: Ideally, we should move to the newer version of the drag schemes.
+
+Joe: Can we add something in the release codes that stop the code and encourage users to use newer released code.
+
 
 
 **Chats**:
