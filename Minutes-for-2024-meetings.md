@@ -135,6 +135,16 @@ Lisa Bengtsson - NOAA Federal 2:57 PM
 
 and they are not interested in CCPP? (standalone)?
 
+Dustin Swales - NOAA Federal 2:58 PM
+
+MPAS dycore is going into the UFS, which couples to the CCPP.
+
+CCPP is not going into MPAS
+
+Lisa Bengtsson - NOAA Federal 2:59 PM
+
+But Laura is here to couple MPAS to CCPP?
+
 
 ## Date: Wed 17 Jan 2024
 Attendees:
