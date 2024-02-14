@@ -123,6 +123,18 @@ Lisa Bengtsson - NOAA Federal 2:56 PM
 
 Isn't the idea that MPAS will be moved into UFS, which is using CCPP?
 
+Ligia Bernardet - NOAA Federal 2:56 PM
+
+MPAS dycore will be connected to UFS. MPAS standloane will live on outside of UFS
+
+Jimy Dudhia 2:57 PM
+
+@Lisa yes. Maybe its physics development would occur elsewhere
+
+Lisa Bengtsson - NOAA Federal 2:57 PM
+
+and they are not interested in CCPP? (standalone)?
+
 
 ## Date: Wed 17 Jan 2024
 Attendees:
