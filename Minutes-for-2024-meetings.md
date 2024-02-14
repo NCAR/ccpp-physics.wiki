@@ -36,9 +36,7 @@ Fanglin: Should provide tutorial for users to create their own suites.
 
 Lisa: The suites are associated with hosts. The supported ones are called out in the release. Other suites are still there for users to work with. Do we have data to support how the released CCPP codes are used? 
 
-Fanglin Yang - NOAA Federal 2:39 PM
 
-Let users (outside of the UFS community) to define their own SDF with different parameterization options allow the wider community to explore new ideas and experiment with new parameterizations we rarely test.
 
 **Chats**:
 
@@ -72,6 +70,10 @@ Top or the trunk, or a tested host model tags are more relevant I think.
 Jimy Dudhia 2:34 PM
 
 Supported could apply to regularly compiled/tested suites or all of them could be regularly tested
+
+Fanglin Yang - NOAA Federal 2:39 PM
+
+Let users (outside of the UFS community) to define their own SDF with different parameterization options allow the wider community to explore new ideas and experiment with new parameterizations we rarely test.
 
 Jimy Dudhia 2:40 PM
 
