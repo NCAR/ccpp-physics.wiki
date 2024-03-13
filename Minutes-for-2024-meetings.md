@@ -1,5 +1,12 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Wed 13 Mar 2024
+
+**Topic**:
+Scientific Documentation
+
+Slides: https://docs.google.com/presentation/d/1xgPltCz6DeYHA8GFQmRzwnBmx82L6MPP/
+
 ## Date: Wed 14 Feb 2024
 Attendees: Soren and
 
