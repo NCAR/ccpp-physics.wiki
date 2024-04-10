@@ -1,5 +1,18 @@
 # CCPP physics code management meeting notes
 ----------------
+
+## Date: Apri 10 2024
+
+**Topic**:
+Evolution of the Internal Physics State
+
+Slides: https://drive.google.com/file/d/1ZY5eZj8_zhpoe16vhV3p8AtnffF-OljA/view?usp=drive_link
+
+* Note that physics ordering in MPAS standalone differs from ordering in CAM/MPAS
+* Note that I/O sometimes happen after a certain physics (not generally after all parameterizations are called)
+
+
+
 ## Date: Wed 13 Mar 2024
 
 **Topic**:
