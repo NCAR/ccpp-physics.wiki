@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 
-## Date: Apri 10 2024
+## Date: April 10 2024
 
 **Topic**:
 Evolution of the Internal Physics State
@@ -10,6 +10,14 @@ Slides: https://drive.google.com/file/d/1ZY5eZj8_zhpoe16vhV3p8AtnffF-OljA/view?u
 
 * Note that physics ordering in MPAS standalone differs from ordering in CAM/MPAS
 * Note that I/O sometimes happen after a certain physics (not generally after all parameterizations are called)
+* Fanglin thinks is it is a reasonable request to developers to return tendencies. This will help reordering flexibility.
+* Grant sees this as an interoperability issue. Schemes that modify the state do not support interoperability. All schemes should return tendencies. Then state updates can be done by interstitials or the Framework. We should not lose sight of performance hits - schemes that today update state, would output tendencies and then we'd update the state. So, more calculations. Recommends that schemes return tendencies.
+* Joseph: Agree to output tendencies, not a big ask of physics developers. Ordering of updates have more impact for climate models that have longer timesteps. Dustin: Yes, that is why CGD needs to have this flexibility. This helps with the interoperability.
+* Dom Heinzeller: Agree with requirement of returning tendencies. It is an overhead that provides clarity. UFS will want to support FV3 and MPAS dycores ways of updating state, so we need the parameterizations to output tendencies. 
+* Lisa Bengtsson: Today in UFS we compute a tendency for diagnostics for schemes that update state. This is an opportunity for cleanup. For SFS C96 (100 km) long timesteps, investigating these topics can be interesting research
+* Dustin: If the Framework is doing the state updates, it can handle a lot of the diagnostics.
+* Grant: In the UFS, there are mismatches in that not all aspects of the state are in the same timestep. E.g., geopotential is not updated after the state is updated. Is this a significant error? Joe: Errors in physics may be larger than this type of error.
+
 
 
 
