@@ -16,7 +16,9 @@ Slides: https://drive.google.com/file/d/1ZY5eZj8_zhpoe16vhV3p8AtnffF-OljA/view?u
 * Dom Heinzeller: Agree with requirement of returning tendencies. It is an overhead that provides clarity. UFS will want to support FV3 and MPAS dycores ways of updating state, so we need the parameterizations to output tendencies. 
 * Lisa Bengtsson: Today in UFS we compute a tendency for diagnostics for schemes that update state. This is an opportunity for cleanup. For SFS C96 (100 km) long timesteps, investigating these topics can be interesting research
 * Dustin: If the Framework is doing the state updates, it can handle a lot of the diagnostics.
-* Grant: In the UFS, there are mismatches in that not all aspects of the state are in the same timestep. E.g., geopotential is not updated after the state is updated. Is this a significant error? Joe: Errors in physics may be larger than this type of error.
+* Grant: In the UFS, there are mismatches in that not all aspects of the state are in the same timestep. E.g., geopotential is not updated after the state is updated, so next physics parameterization uses updated state but old geopotential. Is this a significant error? Joe: It is worth to do this right to help reduce model errors. We are in an era of diminishing returns and we need to pursue little gains.
+Ligia: Next steps? Ask developers to return tendencies. For UFS, just physics and convection. 
+Fanglin: Good opportunity to retire some of teh convection schemes that are not being maintained.
 
 
 
