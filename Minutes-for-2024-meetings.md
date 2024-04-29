@@ -1,5 +1,170 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: April 24 2024
+
+**Topic**:
+Naming of CCPP suites
+
+Slides: https://docs.google.com/presentation/d/1KJ4-dShCtjhUl-gpTz3IonnUYcn2iZ-h/edit#slide=id.p1
+
+Notes from Mike K.
+
+Joe Olson: can we get rid of suites all together??
+
+Fanglin Yang - NOAA Federal
+2:32 PM
+R1L2C2M1
+
+Idea is that you just have a letter followed by option number for each parameterization
+
+How to deal with grouping?
+
+How to deal with subcycling
+
+
+
+Kate Zhang: Can we start with a base file and specify modifications
+Would be really nice to have tool to easily manipulate suite files, but too much complexity?
+
+Jim Doyle: Some comments
+Dates not good
+What about when parameterizations are removed? No renumber
+What about double digits
+
+Lulin:
+we maybe have too much information in names with Fanglin’s proposal
+Maybe a tool that gives a hash based on your sdf, namelist, model hash, and that can then be decoded to give full information about how it was generated 
+
+Multiple comments about “dates bad”
+
+Comments:
+
+Lisa Bengtsson - NOAA Federal
+2:05 PM
+
+In the UFS, the CCPP suite used in prototype HR3 is called: FV3_GFS_v17_coupled_p8_ugwpv1
+
+Dustin Swales - NOAA Federal
+2:08 PM
+
+@Lisa. In the SCM, just recently the "HR3" suffix was adopted by the SDF name, instead of. "_coupled_p8_ugwpv1".
+See[ https://github.com/NCAR/ccpp-scm/pull/459](https://github.com/NCAR/ccpp-scm/pull/459)
+
+Lisa Bengtsson - NOAA Federal
+2:09 PM
+
+ok... maybe that should be consistent with what we use in the UFS?
+To avoid confusion
+
+Dustin Swales - NOAA Federal
+2:09 PM
+
+Fair point.
+
+Lisa Bengtsson - NOAA Federal
+2:16 PM
+
+I agree with the challenges you present. In the UFS we use TAGS to avoid the problem on differences in source code. It seems that since the CCPP release v7 only pertains to the SCM, there's increasing divergence from the UFS. I think that is unfortunate if you rename things in the SCM, but not in the UFS. Also, better to tag model versions that go with the suites, instead of releasing a once a year snapshot of the code?
+
+Ligia Bernardet - NOAA Federal
+2:20 PM
+
+@Lisa, I can address some of your questions/concerns during the discussion
+
+Lisa Bengtsson - NOAA Federal
+2:24 PM
+
+Use the GFSv16 model TAG!!
+
+Dustin Swales - NOAA Federal
+2:25 PM
+
+And correct namelist and SDF.
+
+Lisa Bengtsson - NOAA Federal
+2:32 PM
+
+I unfortunately have to go early, I don't know who the users of a release are, but would like to learn. I think this divergence from the UFS is unfortunate, in the UFS we have workflow tags and model tags so you know what you run. Sorry I can't stick around to follow up, but hope to have a chance to provide input before you make this change.
+
+Jimy Dudhia
+2:32 PM
+
+If the suites go with versions the date could be replaced with v7 etc.
+
+Fanglin Yang - NOAA Federal
+2:32 PM
+
+R1L2C2M1
+
+Fanglin Yang - NOAA Federal
+2:39 PM
+
+less automation is preferred
+
+Joseph Olson - NOAA Federal
+2:39 PM
+
+Fanglin's idea isn't bad in my opinion, if we can't delete them altogether.
+
+Ligia Bernardet - NOAA Federal
+2:40 PM
+
+Are there any suites in CAM/CESM? If so, what are they called?
+
+Jimy Dudhia
+2:41 PM
+
+Maybe just need to be able to append a chem SDF to a physics SDF
+
+Fanglin Yang - NOAA Federal
+2:42 PM
+
+some of the features Kate mentioned can be controlled by namelist options
+
+Jimy Dudhia
+2:44 PM
+
++PBL, shallow, surface-layer = 7
+
+Joseph Olson - NOAA Federal
+2:44 PM
+
++ocean=8
+
+Dustin Swales - NOAA Federal
+2:45 PM
+
+The SDF has the "buildtime" physics configuration (groups, ordering, subcycling)
+The NML has runtime configuration. 
+The could be many NML combinations for a given SDF.
+
+Jimy Dudhia
+2:45 PM
+
++strat ?
+
+Ligia Bernardet - NOAA Federal
+2:46 PM
+
+strat? do you mean ozone and H2O photolysis?
+ice?
+
+Jimy Dudhia
+2:49 PM
+
+yes, strat physics options
+Supporting operational suites would need tagging separate from versions of CCPP
+
+Jimy Dudhia
+3:00 PM
+
+The description in the xml could be formalized to name all the options
+
+Fanglin Yang - NOAA Federal
+3:01 PM
+
+I agree with Dustin.  SDF saves a lot of pain for layman developer
+
 
 ## Date: April 10 2024
 
