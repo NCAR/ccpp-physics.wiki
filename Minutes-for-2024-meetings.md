@@ -76,6 +76,40 @@ Dustin Swales - NOAA Federal
 
 https://github.com/ufs-community/ccpp-physics/pull/207
 
+Michael Kavulich
+2:30 PM
+
+I feel like this is dangerous if we are dead-set on meeting a June release deadline
+
+Michael Kavulich
+2:31 PM
+
+Also is there a chance there are more changes before the prototype is implemented? Or is that already frozen?
+
+Grant Firl - NOAA Affiliate
+2:32 PM
+
+I feel like the moving parts are more on the SCM side. It's not too difficult to update the physics. We should re-run tests, etc., but if we want the release to be maximally useful, we should try to get it in.
+
+Lisa Bengtsson - NOAA Federal
+2:33 PM
+
+Thanks Grant.
+
+Grant Firl - NOAA Affiliate
+2:36 PM
+
+There doesn't have to be a lag. It's up to us. If we prioritize it, it will happen quickly.
+
+Adam Herrington
+2:37 PM
+
+There are over 4000 official mineral names (feldspar, olivine, ...)
+
+Dustin Swales - NOAA Federal
+2:38 PM
+
+We could add colors? Say Red Robin, yuuum
 
 
 ## Date: April 24 2024
