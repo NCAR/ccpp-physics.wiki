@@ -7,14 +7,74 @@ CCPP release updates and naming of CCPP suites implementation plan
 
 Slides: https://docs.google.com/presentation/d/18izaV3SL1BuFa4Ux--kMnv9uCcgmHNyNUa5oFt2KUx8/edit#slide=id.g2691f6d3bb7_0_33
 
+Ligia provided an update of the CCPP V7 release status. Mike K. led the discussion of the naming of suites plan. 
+
 Discussions:
 
 
 Chats:
-Lisa Bengtsson - NOAA Federal 2:10 PM
+
+Lisa Bengtsson - NOAA Federal 
+2:10 PM
 
 I know Amy Solomon has worked on a MOSAiC SCM case, is that different from what you're adding here? Which organization is adding MOSAiC?
 
+Dustin Swales - NOAA Federal
+2:14 PM
+
+@Lisa I believe that it is from Amy, brought in via Tracy at the DTC.
+Lisa Bengtsson - NOAA Federal
+2:14 PM
+
+One other question, there is a PR to the ufs weather model currently for HR4, with an updated gravity wave drag scheme because of the performance of ugwpv1_gsldrag significantly degrades the ACC score and biases in HR3 compared to HR2. Could this updated gravity wave drag scheme be part of the release instead as it will be the scheme used in GFSv17?
+@Dustin, OK I will check with Amy why she's not adding it herself, thanks.
+
+Grant Firl - NOAA Affiliate
+2:17 PM
+
+Can bird names be more scientific? E.g. there are over 120 types of warblers. As a bird person, this is offensive! :)
+
+Ligia Bernardet - NOAA Federal
+2:19 PM
+
+@Lisa, possibly we can do HR4, but we need to keep to a timeline, so we need to check on that. I know there is already a HR4 (draft?) PR
+@Lisa, My understanding is that MOSAIC is from Amy via Tracy (DTC)
+
+Jimy Dudhia
+2:22 PM
+
+Looks like the suites will have version numbers?
+
+Lisa Bengtsson - NOAA Federal
+2:24 PM
+
+@Ligia,  the main physics update is the PR you see committed (from Jongil). The major update from HR3 to HR4 is going to be coupled DA which is outside of this discussion.
+
+Grant Firl - NOAA Affiliate
+2:25 PM
+
+@Jimy I think that the version number listed in the SDFs corresponds to the version of the SDF XML scheme file.
+It doesn't correspond to public releases. This is perhaps misleading.
+
+Michael Kavulich
+2:26 PM
+
+Yes Grant; this actually doesn't have any functionality right now with CCPP prebuild, but capgen does verify the xml format against the suite.xsd schema file, so in the future this version tag may be useful
+
+Michael Kavulich
+2:27 PM
+
+We *do* hope to address versioning of suites and schemes in the not-too-distant future, that will hopefully be the next project after the suite names are settled!
+
+Jimy Dudhia
+2:28 PM
+
+This brings up the point of how to add or update suites between v7 and v8
+
+Dustin Swales - NOAA Federal
+2:29 PM
+
+https://github.com/ufs-community/ccpp-physics/pull/207
 
 
 
