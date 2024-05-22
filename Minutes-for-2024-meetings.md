@@ -1,5 +1,23 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: May 22 2024
+
+**Topic**:
+CCPP release updates and naming of CCPP suites implementation plan
+
+Slides: https://docs.google.com/presentation/d/18izaV3SL1BuFa4Ux--kMnv9uCcgmHNyNUa5oFt2KUx8/edit#slide=id.g2691f6d3bb7_0_33
+
+Discussions:
+
+
+Chats:
+Lisa Bengtsson - NOAA Federal 2:10 PM
+
+I know Amy Solomon has worked on a MOSAiC SCM case, is that different from what you're adding here? Which organization is adding MOSAiC?
+
+
+
+
 ## Date: April 24 2024
 
 **Topic**:
