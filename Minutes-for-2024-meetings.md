@@ -11,6 +11,9 @@ Ligia provided an update of the CCPP V7 release status. Mike K. led the discussi
 
 Discussions:
 
+Reorganization of the directory structure is in place, which needs to be included in the release information.
+
+Grant suggests that anyone who are interested in dynamics-physics coupling can reach out to Grant, Dustin and Soren. They will attend the workshop on this topic in Exeter UK next month. 
 
 Chats:
 
@@ -110,6 +113,16 @@ Dustin Swales - NOAA Federal
 2:38 PM
 
 We could add colors? Say Red Robin, yuuum
+
+Jimy Dudhia
+2:40 PM
+
+I see it in main
+
+Dustin Swales - NOAA Federal
+2:42 PM
+
+Optional arguments are now allowed in the CCPP again. Which could be included as part of this release.
 
 
 ## Date: April 24 2024
