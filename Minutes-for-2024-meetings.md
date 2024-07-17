@@ -1,5 +1,70 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: July 17 2024
+* EMC introduce RhaeSung Kim, new co-code manager for the UFS fork of CCPP.
+* NRL transition to FNMOC is in early 2025. Can change code until approx Oct 2024. May use CCPP v6, or CCPP v7, or later code.
+* Dustin Swales (DTC) gave * an update on the status of the upcoming CCPP v7 release.
+
+Welcome RhaeSung!
+Lisa Bengtsson - NOAA Federal
+2:04 PM
+Welcome RhaeSung!
+Michael Kavulich
+2:04 PM
+Yes, I will add you to the Framework meetings! We meet on Thursday mornings.
+Grant Firl - NOAA Affiliate
+2:05 PM
+I just added RhaeSung to the UFS/NCAR fork meeting on Wed. afternoons.
+Dustin Swales - NOAA Federal
+2:06 PM
+We will need to add him as Admin to the repositories
+RhaeSung Kim - NOAA Affiliate
+2:07 PM
+Thanks all for the warm welcome!
+Grant Firl - NOAA Affiliate
+2:21 PM
+Note that the "native" forcing will not be bit-for-bit between SCM and UFS because UFS output isn't for every timestep and the SCM vertical coordinate is Eulerian vs UFS's (FV3) semi-lagrangian vertical coordinate.
+Grant Firl - NOAA Affiliate
+2:23 PM
+If UFS history files and ICs were on the same grid, we'd have a better chance at bit-for-bit.
+Fanglin Yang - NOAA Federal
+2:24 PM
+There is also the debate of Cp vs Cv issue
+Grant Firl - NOAA Affiliate
+2:25 PM
+The "native" forcing for short cases should be pretty darn close to being able to reproduce most things.
+Fanglin Yang - NOAA Federal
+2:27 PM
+For FV3, from physics to dynamics heating tendencies are scaled by Cp/Cv.  Should the dynamics tendency be scaled by Cv/Cp in SCM ?  This might worth testing
+Grant Firl - NOAA Affiliate
+2:29 PM
+@Fanglin. This is definitely worth looking at. I guess it depends when the scaling is done in relation to when the non-physics state tendencies are calculated.
+Fanglin Yang - NOAA Federal
+2:30 PM
+I need to jump to a different meeting.  Thank you all for welcome RhaeSung to the team.   Any help you can offer for RhaeSung to spin up is appreciated
+Jesse Nusbaumer
+2:30 PM
+ls
+Dustin Swales - NOAA Federal
+2:31 PM
+https://docs.google.com/presentation/d/1zAbNLNdMNi3DuJsn_K7Mxs1eoA6pDqXyThLBZ3Zrkts/edit?usp=drivesdk
+Grant Firl - NOAA Affiliate
+2:34 PM
+But, after the release, anything special in the release branch should go to "develop"
+Jimy Dudhia
+2:35 PM
+If you want to back later and figure out what you checked out it might be tricky
+Jimy Dudhia
+2:36 PM
+More related to repeatability
+Grant Firl - NOAA Affiliate
+2:38 PM
+Another release-like snapshot should be an upcoming "HR4" tag...
+Lisa Bengtsson - NOAA Federal
+2:39 PM
+yes, the tags are good.
+
+----------------
 ## Date: May 22 2024
 
 **Topic**:
