@@ -3,7 +3,7 @@
 ## Date: July 17 2024
 * EMC introduce RhaeSung Kim, new co-code manager for the UFS fork of CCPP.
 * NRL transition to FNMOC is in early 2025. Can change code until approx Oct 2024. May use CCPP v6, or CCPP v7, or later code.
-* Dustin Swales (DTC) gave * an update on the status of the upcoming CCPP v7 release.
+* Dustin Swales (DTC) gave an update on the status of the upcoming CCPP v7 release ([slides](https://drive.google.com/file/d/1XvKKJz3rblPtgPNJCuEXY0Mg0RdfwuFH/view?usp=drive_link)).
 
 Welcome RhaeSung!
 Lisa Bengtsson - NOAA Federal
