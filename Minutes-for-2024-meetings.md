@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: August 14 2024
-* Mike Barlage lead the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP".
+* Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP".
 
 Chats:
 
