@@ -1,5 +1,11 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: August 14 2024
+* Mike Barlage lead the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP".
+
+Chats:
+
+
 ## Date: July 17 2024
 * EMC introduce RhaeSung Kim, new co-code manager for the UFS fork of CCPP.
 * NRL transition to FNMOC is in early 2025. Can change code until approx Oct 2024. May use CCPP v6, or CCPP v7, or later code.
