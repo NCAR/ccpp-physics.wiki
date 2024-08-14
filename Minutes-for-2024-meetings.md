@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: August 14 2024
-* Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP".
+* Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
 
 History and roadmap of Noah MP: 
 
@@ -17,9 +17,23 @@ Land-only Driver: UFS land driver that plugs directly into CCPP Physics repo. Ne
 
 Non-exhaustive others: WRF NCARnr, MPAS NCARr (non-submodule), NASA-LIS, and others
 
-Path forward to unification: short-term UFS/CCPP submodule EMS in ccpp-physics and component model; move NoahMP code from upper levels of ccpp-physics
+Path forward to unification: Short-term (~ 1 mon) UFS/CCPP submodule EMS in ccpp-physics and component model; move NoahMP code from upper levels of ccpp-physics; remove redundancy; no answer changes. Mid-term may move to NCARr repo that needs new interfaces for new data structures; transfer to ccpp-physics/develop have to wait for GFS17. 
 
-Discussion: Lisa has a question about the ccpp-physics submodule in land-only driver repo. Two copies of the same CCPP physics code in the atmosphere component and EMC component land model physics. 
+Final thoughts: should have created the NCARnr submodule in 2020, but there were reasons why we didn't. Ultimately, we want all parent models to use a submodule of NCARr or a fork of it since that is where all new development happens.
+
+Laura: In MPAS V8.2.1, downloaded NCARr and populated into physics directory. Decided not to use the submodule approach. Reasons: source code is hardwired to high-res model, figured out the mods need for flexibility usage in MPAS. Makefile, no need for DA, no need for groundwater, etc. Configure I/O for reduced dimensions. Implementation is not complicated. Compiler limitation of GNU. Specific to GNU complier or not is not clear yet. After making the NoahMP compliant to MPAS, test runs have been done. Future: relax most hardwired components. 
+
+Discussion: 
+
+Lisa has a question about the ccpp-physics submodule in land-only driver repo. Two copies of the same CCPP physics code in the atmosphere component and EMC component land model physics. 
+
+Lisa asked why NoahMP works as a component model. 
+
+Lisa asked about GFDL land model as a component. 
+
+Helin asked if the development at EMC can go into NCARr easily. 
+
+Adam asked where the heat fluxes are calculated (LSM or PBL)? Mike B. responded that fluxes are calculated in LSM. Dive deep into the call order of physics for different setup of NoahMP. From the CESM perspective, the order matter when these terms are calculated. 
 
 Chats:
 
@@ -39,6 +53,68 @@ Dustin Swales - NOAA Federal
 2:18 PM
 Yeah what a birds nest!
 
+Dustin Swales - NOAA Federal
+2:31 PM
+Could you put the non-refactored code in the submodule as a branch?
+
+Grant Firl - NOAA Affiliate
+2:31 PM
+@Dustin  ... and make the branch read-only?
+
+Dustin Swales - NOAA Federal
+2:32 PM
+Exactly
+
+Adam Herrington
+2:36 PM
+Yes SCAM runs the entire CESM model.
+
+Dustin Swales - NOAA Federal
+2:40 PM
+Is it fair to say that SCAM is a configuration of CESM?
+
+Dustin Swales - NOAA Federal
+2:41 PM
+^@Adam
+
+Adam Herrington
+2:41 PM
+Sure, SCAM is a "compset" or selection of CESM components (ATM+LND/DOCN). (I guess CICE too if the p0int is over sea-ice)
+
+Dustin Swales - NOAA Federal
+2:42 PM
+Great thanks!
+DOCN? Data(?) Ocean
+
+Adam Herrington
+2:42 PM
+yes
+
+Michael Barlage - NOAA Federal
+2:47 PM
+https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk
+My slides if you want to take a look
+
+Adam Herrington
+2:49 PM
+Unrelated question. How long has MOM been a component of UFS?
+
+Lisa Bengtsson - NOAA Federal
+2:52 PM
+Since 2020, MOM6 has always been the ocean model in the UFS
+global applications
+
+Lisa Bengtsson - NOAA Federal
+2:53 PM
+It was added as a component from the beginning, same as CICE6, WW3 etc
+Adam Herrington
+
+2:54 PM
+Thanks, Lisa! We've been "tuning up" MOM6 for CESM3 for at least a year now. It's been ... tricky.
+Lisa Bengtsson - NOAA Federal
+
+2:54 PM
+I can imagine!
 
 
 ## Date: July 17 2024
