@@ -3,7 +3,42 @@
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP".
 
+History and roadmap of Noah MP: 
+
+1. NCAR/NoahMP (NCAR refactored NCARr and non-refactored NCARnr versions). Future development goes in NCARr
+2. CCPP version shared history a long, long time ago (pre-dates github repo); CFS project
+3. NOAA-EMC/NoahMP (EMC). Essentially a copy of CCPP used in UFS noahmp land component, contains NUOPC interfaces, technically a fork of NCAR/noahmp but actually not.
+
+UFS land infrastructure
+
+UFS Component Model - NoahMP
+
+Land-only Driver: UFS land driver that plugs directly into CCPP Physics repo. Needs two dependencies: Fortran compiler and NetCDF library. Being used by DA systems.
+
+Non-exhaustive others: WRF NCARnr, MPAS NCARr (non-submodule), NASA-LIS, and others
+
+Path forward to unification: short-term UFS/CCPP submodule EMS in ccpp-physics and component model; move NoahMP code from upper levels of ccpp-physics
+
+Discussion: Lisa has a question about the ccpp-physics submodule in land-only driver repo. Two copies of the same CCPP physics code in the atmosphere component and EMC component land model physics. 
+
 Chats:
+
+You
+2:04 PM
+Welcome to the meeting, Helin!
+
+Grant Firl - NOAA Affiliate
+2:17 PM
+There is a python script to copy over the CCPP code
+
+Lisa Bengtsson - NOAA Federal
+2:18 PM
+ok, it is clear now, thanks
+
+Dustin Swales - NOAA Federal
+2:18 PM
+Yeah what a birds nest!
+
 
 
 ## Date: July 17 2024
