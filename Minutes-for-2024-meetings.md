@@ -147,6 +147,21 @@ Dustin Swales - NOAA Federal
 
 Correct, which is not a physics problem.
 
+Grant Firl - NOAA Affiliate
+2:47 PM
+
+In order for multiple dycores and applications to effectively share the physics, CCPP schemes need to do a better job of documenting and compartmentalizing parts of the code that need to change between dycores/applications so that host-controlled namelists can do the work for us.
+
+Alex Reinecke
+2:47 PM
+
+Not necessarily me.
+
+Michael Kavulich
+2:48 PM
+
+I want this slack bot! 😆
+
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
 
