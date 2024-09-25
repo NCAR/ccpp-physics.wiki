@@ -13,9 +13,13 @@ Fanglin: Where are RTs being done? Too many RTs now.
 
 Dustin: Parameters changes or tunings in a scheme can be managed more easily than algorithmic changes. 
 
-Mike K: Namelist options for parameter changes can impact runtime efficiency.
+Mike K.: Namelist options for parameter changes can impact runtime efficiency.
 
-Grant 
+Grant: It seems that the way we manage the code and repos is not appropriate for such a situation.
+
+Alex: A easier way to know the changes helps.
+
+Fanglin: Does NRL want to be the code managers or watchers 
 
 Chats:
 Dustin Swales - NOAA Federal
@@ -27,6 +31,21 @@ Jimy Dudhia
 2:13 PM
 
 Seems you just need to inform interested groups for a particular scheme when a PR is being proposed, so they can test it themselves.
+
+Dustin Swales - NOAA Federal
+2:18 PM
+
+@mike True. With configurability and generalization often there is a cost. So we need to be careful.
+
+Jimy Dudhia
+2:23 PM
+
+PR's should be separated by developer and not combined.
+
+Michael Kavulich
+2:24 PM
+
+I think "Codeowner" is different from "Code manager"
 
 
 ## Date: August 14 2024
