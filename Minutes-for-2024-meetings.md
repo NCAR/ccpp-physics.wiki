@@ -5,6 +5,8 @@
 2. UFS: how to handle physics development in pre-operational implementation periods. More specifically, what level of review is warranted in pre-operational implementation branches and how developers/codeowners should be involved.
 
 Discussion:
+NRL would like to know code changes before PRs to the CCPP root repo. Being a codeowner of the UFS dev fork can identify code changes applied to the broad community.
+ 
 
 Chats:
 
