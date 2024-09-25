@@ -1,5 +1,14 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: September 25 2024
+1. NRL colleagues request for watching the UFS fork of CCPP.
+2. UFS: how to handle physics development in pre-operational implementation periods. More specifically, what level of review is warranted in pre-operational implementation branches and how developers/codeowners should be involved.
+
+Discussion:
+
+Chats:
+
+
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
 
