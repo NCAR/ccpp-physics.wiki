@@ -38,7 +38,6 @@ Mike K.: The code owner does not imply any privileges. Don't agree with Joe in t
 Alex: Propose to add 2 codeowners to the UFS dev fork. 
 
 
-
 Chats:
 Dustin Swales - NOAA Federal
 2:11 PM
@@ -161,6 +160,38 @@ Michael Kavulich
 2:48 PM
 
 I want this slack bot! 😆
+
+Grant Firl - NOAA Affiliate
+2:49 PM
+
+Another option is to start PRs in the root repo as soon as they're started in the fork repos.
+
+Lisa Bengtsson - NOAA Federal
+2:49 PM
+
+The scientific testing is done much before the PR is created, so maybe such a notification is also too late?
+
+Dustin Swales - NOAA Federal
+2:50 PM
+
+We have schemes in the CCPP that are shared across UFS applications, and some that are shared across hosts.
+So this is not an unsolvable problem, nor is it unique.
+
+Jimy Dudhia
+2:50 PM
+
+@Lisa yes time needs to be allowed for other organizations to test PRs
+
+Dustin Swales - NOAA Federal
+2:51 PM
+
+I second that Lisa!
+The onus is on NRL to participate in the development process from the nebulous, just like any UFS application
+
+Alex Reinecke
+2:51 PM
+
+let me log on/off
 
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
