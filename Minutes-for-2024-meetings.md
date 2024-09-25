@@ -37,6 +37,8 @@ Mike K.: The code owner does not imply any privileges. Don't agree with Joe in t
 
 Alex: Propose to add 2 codeowners to the UFS dev fork. 
 
+
+
 Chats:
 Dustin Swales - NOAA Federal
 2:11 PM
@@ -124,6 +126,26 @@ Soren Rasmussen
 We could add a Github Action rule to message @Dom'sGithubUsername or email his directly everytime a PR is created:
 
 https://github.com/marketplace/actions/send-email
+
+Soren Rasmussen
+2:43 PM
+
+(might be a different github action than that one)
+
+Michael Kavulich
+2:44 PM
+
+This is a good point Lisa, I was only speaking to technical aspects of the CODEWOWNERS file.
+
+Joseph Olson - NOAA Federal
+2:45 PM
+
+@dustin, the physics won't get more complicated with additional dycores, just multi-dycore tuning gets more complicated.
+
+Dustin Swales - NOAA Federal
+2:46 PM
+
+Correct, which is not a physics problem.
 
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
