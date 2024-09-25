@@ -19,7 +19,7 @@ Grant: It seems that the way we manage the code and repos is not appropriate for
 
 Alex: A easier way to know the changes helps.
 
-Fanglin: Does NRL want to be the code managers or watchers 
+Fanglin: Does NRL want to be the code managers or watchers? 
 
 Chats:
 Dustin Swales - NOAA Federal
