@@ -35,8 +35,7 @@ Fanglin: Physics will never work in a P&P fashion.
 
 Mike K.: The code owner does not imply any privileges. Don't agree with Joe in terms of CCPP's goals. 
 
-Alex: Propose to add 2 codeowners to the UFS dev fork. 
-
+Alex: Propose to add 2 codeowners to the UFS dev fork. Any other proposal 
 
 Chats:
 Dustin Swales - NOAA Federal
@@ -192,6 +191,12 @@ Alex Reinecke
 2:51 PM
 
 let me log on/off
+
+Fanglin Yang - NOAA Federal
+2:53 PM
+
+Jim Doyle has already been invited to a few of our physics working groups, including GWD, microphysics, and some convection discussions
+We can add more from NRL
 
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
