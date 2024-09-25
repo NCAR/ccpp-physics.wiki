@@ -6,9 +6,27 @@
 
 Discussion:
 NRL would like to know code changes before PRs to the CCPP root repo. Being a codeowner of the UFS dev fork can identify code changes applied to the broad community.
- 
+
+Joe: No knowledge about the impacts of physics code changes in different dycores. A testing framework is needed to test the impacts. 
+
+Fanglin: Where are RTs being done? Too many RTs now. 
+
+Dustin: Parameters changes or tunings in a scheme can be managed more easily than algorithmic changes. 
+
+Mike K: Namelist options for parameter changes can impact runtime efficiency.
+
+Grant 
 
 Chats:
+Dustin Swales - NOAA Federal
+2:11 PM
+
+Host/application specific physics modifications could be either algorithmic or parametric. Parametric changes are easy to mitigate during the PR process, algorithmic changes are tougher.
+
+Jimy Dudhia
+2:13 PM
+
+Seems you just need to inform interested groups for a particular scheme when a PR is being proposed, so they can test it themselves.
 
 
 ## Date: August 14 2024
