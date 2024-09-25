@@ -21,6 +21,8 @@ Alex: A easier way to know the changes helps.
 
 Fanglin: Does NRL want to be the code managers or watchers? 
 
+Lisa: Adding non-developer as code owners is a bit stretching.
+
 Chats:
 Dustin Swales - NOAA Federal
 2:11 PM
@@ -46,6 +48,27 @@ Michael Kavulich
 2:24 PM
 
 I think "Codeowner" is different from "Code manager"
+
+Fanglin Yang - NOAA Federal
+2:25 PM
+
+yes, Mike
+
+Jimy Dudhia
+2:25 PM
+
+Reviewer is another mechanism
+
+Dustin Swales - NOAA Federal
+2:28 PM
+
+IMO, the whole root and fork setup might be a bit ambitious, or ahead of where we are with CCPP as a community. This was built on the idea that all CCPP enabled hosts would use the root and contribute back. At the moment we have three CCPP hosts, UFS/NEPTUNE use the same physics, CAM-SIMA has their own physics repo. MMM also has their own "CCPP compliant" physics repo.
+
+Michael Kavulich
+2:28 PM
+
+Codeowner is much more granular
+
 
 
 ## Date: August 14 2024
