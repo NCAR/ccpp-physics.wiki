@@ -23,6 +23,20 @@ Fanglin: Does NRL want to be the code managers or watchers?
 
 Lisa: Adding non-developer as code owners is a bit stretching.
 
+Fanglin and Lisa: Code changes happen after thorough testing.
+
+Ligia: Propose to let Dom watch the UFS dev and provide comments. 
+
+Joe: Reconsider CCPP's goals and scopes.
+
+Lisa: Not only diff dycores but also diff apps are challenging. 
+
+Fanglin: Physics will never work in a P&P fashion.
+
+Mike K.: The code owner does not imply any privileges. Don't agree with Joe in terms of CCPP's goals. 
+
+Alex: Propose to add 2 codeowners to the UFS dev fork. 
+
 Chats:
 Dustin Swales - NOAA Federal
 2:11 PM
@@ -69,7 +83,47 @@ Michael Kavulich
 
 Codeowner is much more granular
 
+Dustin Swales - NOAA Federal
+2:30 PM
 
+Collaborators has write access to the repo, no more notifications
+
+Soren Rasmussen
+2:30 PM
+
+We could make a pull request template to tag a user everytime a PR is created
+
+Grant Firl - NOAA Affiliate
+2:30 PM
+
+Don't codeowners need to have write privileges too? In general, I don't know if that will work for all forks. Dom is a special case where folks are probably OK with it, but it requires a lot of trust to add write access / CODEOWNER.
+
+Dustin Swales - NOAA Federal
+2:31 PM
+
+@grant That's right. All CODEOWNERS are collaborators with repo write access
+
+Jimy Dudhia
+2:34 PM
+
+Yes, testing is separate from reviewing.
+
+Dustin Swales - NOAA Federal
+2:38 PM
+
+I don't see how introducing a new dycore will make the physics more complicated?
+
+Grant Firl - NOAA Affiliate
+2:41 PM
+
+@Mike In order for the CODEOWNERS to get automatic review requests, I think that the GitHub users need to have write access.
+
+Soren Rasmussen
+2:42 PM
+
+We could add a Github Action rule to message @Dom'sGithubUsername or email his directly everytime a PR is created:
+
+https://github.com/marketplace/actions/send-email
 
 ## Date: August 14 2024
 * Mike Barlage leads the discussion "Status and Plans for NoahMP Code Unification in UFS, MPAS and CCPP" (https://docs.google.com/presentation/d/1knqGBYcKer6lLfL2-VEZ_8acds5IkhPqVY2FRo8gYx0/edit?usp=drivesdk).
