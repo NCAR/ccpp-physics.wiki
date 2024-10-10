@@ -19,4 +19,4 @@ There is an ongoing effort to formalize and document the code management practic
 * [Supporting-CCPP-for-various-host-models](https://github.com/NCAR/ccpp-physics/wiki/Supporting-CCPP-for-various-host-models)
 * [Primary Schemes Points of Contact (PoCs)](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Physics-Points-of-Contact)
 * [CCPP Requirements and Technical Specifications](https://github.com/NCAR/ccpp-physics/wiki/CCPP-Requirements-and-Technical-Specifications)
-* [DRAFT: Naming Convention for CCPP Suites](https://github.com/NCAR/ccpp-physics/wiki/Draft:-Naming-convention-for-CCPP-suites)
+* [DRAFT: Naming Convention for CCPP Suites](https://github.com/ufs-community/ufs-weather-model/pull/2317)
