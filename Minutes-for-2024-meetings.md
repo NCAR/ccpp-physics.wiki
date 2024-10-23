@@ -94,6 +94,21 @@ Looks nice!
 Dustin Swales - NOAA Federal
 2:50 PM
 Consider it stolen!
+Jesse Nusbaumer
+2:50 PM
+Thanks All!  Credit should go to Courtney Peverley and Michael Waxmonsky on my team
+Dustin Swales - NOAA Federal
+2:52 PM
+In theory RRTMGP could be used on Mars. Someone should build a suite
+Michael Kavulich
+2:52 PM
+My masters thesis was on the martian atmosphere, I care!
+Grant Firl - NOAA Affiliate
+2:54 PM
+I've seen some interesting atmospheric modeling on Titan too.
+Michael Kavulich
+2:56 PM
+And coal-powered! D:
 
 
 ## Date: September 25 2024
