@@ -1,6 +1,6 @@
 # CCPP physics code management meeting notes
 ----------------
-## Date: September 25 2024
+## Date: October 23 2024
 CCPP-related activities at NCAR CGD by Peter Lauritzen
 
 
