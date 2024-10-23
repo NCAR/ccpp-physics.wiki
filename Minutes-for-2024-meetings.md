@@ -3,9 +3,10 @@
 ## Date: October 23 2024
 CCPP-related activities at NCAR CGD by Peter Lauritzen
 
-
+New rep from GSL: Mike Toy. New rep from NSSL Ted Mansell.
 
 Discussion:
+
 
 Chats:
 
