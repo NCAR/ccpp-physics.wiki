@@ -1,7 +1,7 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: October 23 2024
-CCPP-related activities at NSF NCAR CGD by Peter Lauritzen: Physics schemes in CESM/CAM are hard to work with due to the complicated code structure. Two CAM repos: ESCOMP CAM and ESCOMP CAM-SIMA. Moving forward, CAM-SIMA will be the only one. CAM-SIMA infrastructure: constituents object and dycore port. Testing/validation: snapshots of state before and after physics from cam_development and CAM-SIMA. Idealized tests. Time sinks and lessons learned: CCPP standard naming, debugging constituents, restructure code for CCPP'ization...
+[CCPP-related activities at NSF NCAR CGD](https://docs.google.com/presentation/d/1lcqqcGPBlIzaU7z8EdDuYU95d1iMkJX0kzIXWo6DloE/edit?usp=sharing) by Peter Lauritzen: Physics schemes in CESM/CAM are hard to work with due to the complicated code structure. Two CAM repos: ESCOMP CAM and ESCOMP CAM-SIMA. Moving forward, CAM-SIMA will be the only one. CAM-SIMA infrastructure: constituents object and dycore port. Testing/validation: snapshots of state before and after physics from cam_development and CAM-SIMA. Idealized tests. Time sinks and lessons learned: CCPP standard naming, debugging constituents, restructure code for CCPP'ization...
 
 Generalized thermodynamic infrastructure moving forward: 
 WGNE questionnaire on energy budget in ESM: 
