@@ -1,6 +1,16 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: September 25 2024
+CCPP-related activities at NCAR CGD by Peter Lauritzen
+
+
+
+Discussion:
+
+Chats:
+
+
+## Date: September 25 2024
 1. NRL colleagues request for watching the UFS fork of CCPP.
 2. UFS: how to handle physics development in pre-operational implementation periods. More specifically, what level of review is warranted in pre-operational implementation branches and how developers/codeowners should be involved.
 
