@@ -9,9 +9,91 @@ WGNE questionnaire on energy budget in ESM:
 New rep from GSL: Mike Toy. New rep from NSSL Ted Mansell.
 
 Discussion:
+Lisa: How do the CAM-CCPP repos connect with the NCAR root CCPP repo? Is it a long-term goal to sync with root repo?
+Ligia: Currently no connection. Jesse: Yes, ultimately it is the goal. 
+Dustin: Constituent object as part of the capgen mainly developed by CGD. Runtime flexibility to deal with tracers. 
 
+Questions on PUMAS: Both NOAA and NCAR may work on this together. 
+Peter: How does NOAA organize the PUMAS code? Lisa: Will be the same official PUMAS and pull it as sub-module. 
+Dustin: 
+
+Peter: How the root repo coordinate with all kinds of physics development and management?
+Ligia: 
+
+Jesse: Frequent checkout instead of the entire repo. Separate tuning from main physics updates.
+Dustin: 
+
+Ligia: DTC will learn from the CAM-SIMA document page. 
 
 Chats:
+Jimy Dudhia
+2:01 PM
+depends what type of mushrooms
+Grant Firl - NOAA Affiliate
+2:04 PM
+also a CSU alum!
+Adam Herrington
+2:16 PM
+Here's a blurb I put together yesterday on simple physics in cam-sima: https://sima.ucar.edu/what-we-do/technical-developments
+Lisa Bengtsson - NOAA Federal
+2:31 PM
+Is there an English version of that?
+:-)
+Adam Herrington
+2:31 PM
+I have a flow chart showing how these repos connect (it currently assumes ufs is using capegen tho!). Same link above, just scroll to the bottom. Feel free to email me questions.
+Lisa Bengtsson - NOAA Federal
+2:31 PM
+Thanks!
+Fanglin Yang - NOAA Federal
+2:37 PM
+To answer the question why there is a separate CCPP ufs_dev repo:  one of the reasons is to have a relatively stable version before and during NCEP's major model upgrade.
+Michael Kavulich
+2:39 PM
+This does assume a relatively stable CCPP framework which I think is at least a few years away
+Lisa Bengtsson - NOAA Federal
+2:39 PM
+I will have to sign off, but will follow up with some of you in our next meeting.
+Grant Firl - NOAA Affiliate
+2:40 PM
+Some other reasons for separate forks are "streamlined"/faster PRs within institutions and separation of testing responsibilities.
+Dustin Swales - NOAA Federal
+2:42 PM
+@mike I think we are close on a unified framework.
+Michael Kavulich
+2:43 PM
+Unified yes, but we are also making changes fairly rapidly, which affects the ability to "desync" physics and framework
+Sorry, I didn't mean to imply capgen was years away :D
+Grant Firl - NOAA Affiliate
+2:44 PM
+and NEPTUNE, right?
+Jimy Dudhia
+2:44 PM
+RRTMGP and NoahMP are also separate
+Dustin Swales - NOAA Federal
+2:45 PM
+We need to have a meeting on tuning!
+Grant Firl - NOAA Affiliate
+2:46 PM
+We (DTC folks) should add some stuff in CCPP documentation regarding best practices for "walling off" tuning stuff within schemes so that different hosts can control them OUTSIDE of the physics code.
+Peter Hjort Lauritzen
+2:48 PM
+https://escomp.github.io/CAM-SIMA-docs/
+Adam Herrington
+2:48 PM
+tik tok
+Jesse Nusbaumer
+2:48 PM
+we need a special dance for that
+Fanglin Yang - NOAA Federal
+2:49 PM
+Grant was a star in those u-tube videos
+Grant Firl - NOAA Affiliate
+2:50 PM
+Looks nice!
+Dustin Swales - NOAA Federal
+2:50 PM
+Consider it stolen!
 
 
 ## Date: September 25 2024
