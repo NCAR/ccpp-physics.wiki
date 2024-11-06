@@ -1,5 +1,33 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: November 6 2024
+Welcoming Ted Mansell to the group!
+
+Dustin Swales Discussed Instrument Simulators
+ - CFMIP Observational Simulator Package (COSP) 11/06/2024
+ - Instrument simulators are diagnostic tools that map the model state into synthetic observations
+ - Simulators
+   - International Satellite Cloud Climatology Project (ISCPP)
+   - Multi-angle Imaging SpectroRadiometer (MISR)
+   - Moderate Resolution Imaging Spectroradiometer (MODIS)
+   - Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observation (CALIPSO) 
+   - Cloudsat 
+
+Frequency of Meeting brought up, should it change?
+ - Meeting has been going for four years, meetings every other week
+ - Discussed changing to once a month 
+
+Chats:
+Grant Firl - NOAA Affiliate
+Agree with Lisa. I'd rather see coupling with microphysics generalized. It's not impossible to replace " if (microphysics_scheme_X)" with "if (single_moment), if (microphysics_condition 2), ..." The same comment applies to radiation/cloud interaction.
+
+Grant Firl - NOAA Affiliate
+Can you share these slides (and put a link to them on the meeting notes) please?
+
+Dustin Swales - NOAA Federal
+https://docs.google.com/presentation/d/19p6nErkRQhSLDBrA1LGZta_eaXBAQ_TRIEc4dUKBJew/edit?usp=drivesdk
+
+
 ## Date: October 23 2024
 [CCPP-related activities at NSF NCAR CGD](https://docs.google.com/presentation/d/1lcqqcGPBlIzaU7z8EdDuYU95d1iMkJX0kzIXWo6DloE/edit?usp=sharing) by Peter Lauritzen: Physics schemes in CESM/CAM are hard to work with due to the complicated code structure. Two CAM repos: ESCOMP CAM and ESCOMP CAM-SIMA. Moving forward, CAM-SIMA will be the only one. CAM-SIMA infrastructure: constituents object and dycore port. Testing/validation: snapshots of state before and after physics from cam_development and CAM-SIMA. Idealized tests. Time sinks and lessons learned: CCPP standard naming, debugging constituents, restructure code for CCPP'ization...
 
