@@ -17,7 +17,9 @@ Frequency of Meeting brought up, should it change?
  - Meeting has been going for four years, meetings every other week
  - Discussed changing to once a month 
 
+
 Chats:
+
 Grant Firl - NOAA Affiliate
 Agree with Lisa. I'd rather see coupling with microphysics generalized. It's not impossible to replace " if (microphysics_scheme_X)" with "if (single_moment), if (microphysics_condition 2), ..." The same comment applies to radiation/cloud interaction.
 
