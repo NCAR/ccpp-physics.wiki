@@ -8,7 +8,10 @@ Attendees:
 
 (2) It seems that most (if not all) of the MMM mesoscale and conv. permit. suites are CCPP'ized and in the NOAA repo: https://github.com/NCAR/ccpp-physics/tree/main/physics/. We would like to understand the status of this work and to scope out the work required to run these schemes in CAM-SIMA.
 
-Adam: CCPP'izing vertical_diffusion.F90 in CAM-SIMA: main function for PBL and above PBL mixing of scalars.
+Adam: CCPP'izing vertical_diffusion.F90 in CAM-SIMA: main function for PBL and above PBL mixing of scalars. 
+Grant: Similar situation is found in current CCPP physics. It is OK as long as the common module is in the CCPP physics repo.
+
+Adam:
 
 Chats:
 
