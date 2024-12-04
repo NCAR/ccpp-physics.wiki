@@ -16,7 +16,7 @@ Grant and Dustin:
 
 Adam: ESMF library needed by the physics. 
 
-Adam: MMM physics needed.
+Adam: MMM physics needed. Convection-permitting suite specifically. Need more info from MMM about the status of CCPP'izing.
 
 Chats:
 
@@ -46,6 +46,12 @@ Jimy Dudhia
 2:29 PM
 
 @Grant OK
+
+Dustin Swales - NOAA Federal
+2:36 PM
+
+https://github.com/ldfowler58/SCM-physics
+^This is what Laura gave us back in the day. And we updated the meta
 
 ## Date: November 6 2024
 Welcoming Ted Mansell to the group!
