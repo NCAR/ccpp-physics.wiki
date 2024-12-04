@@ -11,9 +11,24 @@ Attendees:
 Adam: CCPP'izing vertical_diffusion.F90 in CAM-SIMA: main function for PBL and above PBL mixing of scalars. 
 Grant: Similar situation is found in current CCPP physics. It is OK as long as the common module is in the CCPP physics repo.
 
-Adam:
+Adam: PIO library / "shr modules" issue. 
+Grant and Dustin: 
+
+Adam: ESMF library needed by the physics. 
 
 Chats:
+
+Dustin Swales - NOAA Federal
+2:25 PM
+
+@adam Here is our ozone photochemistry scheme, https://github.com/ufs-community/ccpp-physics/blob/ufs/dev/physics/photochem/module_ozphys.F90#L17.
+It is broken down into load(), setup(), update() and run() pieces.
+There's some notes in that scheme about how these piueces are called from Interstitial schemes.
+
+Grant Firl - NOAA Affiliate
+2:25 PM
+
+Ya, SCM doesn't use ESMF
 
 
 ## Date: November 6 2024
