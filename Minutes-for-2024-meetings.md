@@ -1,5 +1,13 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: December 4 2024
+(1) CAM physics has several utilities that rely on libraries PIO (which is CESM specific) and ESMF (more widely used) for reading bc's and time-varying forcing files (e.g., constituent emissions) and interpolation to the model grid, which are used in several different schemes. We are currently discussing plans to bring this functionality into CAM-SIMA, and are wondering if NOAA has some experience they could bring to the table on how to do this while still honoring the modular spirit of CCPP.
+
+(2) It seems that most (if not all) of the MMM mesoscale and conv. permit. suites are CCPP'ized and in the NOAA repo: https://github.com/NCAR/ccpp-physics/tree/main/physics/. We would like to understand the status of this work and to scope out the work required to run these schemes in CAM-SIMA.
+
+Chats:
+
+
 ## Date: November 6 2024
 Welcoming Ted Mansell to the group!
 
