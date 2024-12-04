@@ -16,6 +16,8 @@ Grant and Dustin:
 
 Adam: ESMF library needed by the physics. 
 
+Adam: MMM physics needed.
+
 Chats:
 
 Dustin Swales - NOAA Federal
@@ -30,6 +32,20 @@ Grant Firl - NOAA Affiliate
 
 Ya, SCM doesn't use ESMF
 
+Dustin Swales - NOAA Federal
+2:27 PM
+
+RRTMGP uses netcdf
+
+Grant Firl - NOAA Affiliate
+2:29 PM
+
+@Jimy aerosol and CCN data ingestion is also done via netcdf in physics
+
+Jimy Dudhia
+2:29 PM
+
+@Grant OK
 
 ## Date: November 6 2024
 Welcoming Ted Mansell to the group!
