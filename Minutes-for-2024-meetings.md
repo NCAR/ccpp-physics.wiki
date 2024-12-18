@@ -3,6 +3,10 @@
 ## Date: December 18 2024
 The Return of Tendencies [slides](https://docs.google.com/presentation/d/1hr5If7jXCCKXJvWJv4BBJjh2cqhIK-KoDjFtWn80RLU)
 
+Grant: Physics returning tendencies are most interoperable. MPAS in UFS project needs this capability. Implementation plan includes changes to primary schemes, interstitial schemes, and host side. Primary schemes is given the current state as intent(in) only; every scheme outputs tendencies as intent(out) variables; this should be done for every primary scheme to avoid need for additional logic.
+
+Chats:
+
 ## Date: December 4 2024
 Attendees: 
 <img width="336" alt="Screenshot 2024-12-04 at 2 06 55 PM" src="https://github.com/user-attachments/assets/e316c8f1-d4bc-4a53-89ac-adb1c980debb">
