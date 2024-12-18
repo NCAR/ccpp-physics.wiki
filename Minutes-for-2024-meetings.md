@@ -1,5 +1,8 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: December 18 2024
+The Return of Tendencies [slides](https://docs.google.com/presentation/d/1hr5If7jXCCKXJvWJv4BBJjh2cqhIK-KoDjFtWn80RLU)
+
 ## Date: December 4 2024
 Attendees: 
 <img width="336" alt="Screenshot 2024-12-04 at 2 06 55 PM" src="https://github.com/user-attachments/assets/e316c8f1-d4bc-4a53-89ac-adb1c980debb">
