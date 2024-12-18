@@ -1,6 +1,9 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: December 18 2024
+Attendees:
+![image](https://github.com/user-attachments/assets/17c3f542-5857-46ac-a74c-89ffdb233513)
+
 The Return of Tendencies [slides](https://docs.google.com/presentation/d/1hr5If7jXCCKXJvWJv4BBJjh2cqhIK-KoDjFtWn80RLU)
 
 Grant: Physics returning tendencies are most interoperable. MPAS in UFS project needs this capability. Implementation plan includes changes to primary schemes, interstitial schemes, and host side. Primary schemes is given the current state as intent(in) only; every scheme outputs tendencies as intent(out) variables; this should be done for every primary scheme to avoid need for additional logic.
