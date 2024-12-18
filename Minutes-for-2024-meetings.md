@@ -16,6 +16,8 @@ Interstitial schemes handle tendencies with 4 options: 1. immediately apply tend
 
 Host side changes include memory management. 
 
+Land surface model is slightly different. 
+
 Future extensions: 
 
 Chats:
@@ -51,6 +53,18 @@ I would add that having a separate microphysics tendency diagnostic is useful
 Lisa Bengtsson - NOAA Federal
 2:32 PM
 thanks Lulin
+
+Ted Mansell - NOAA Federal
+2:32 PM
+One MP guy here 😀
+
+Lisa Bengtsson - NOAA Federal
+2:32 PM
+:-)
+
+Dustin Swales - NOAA Federal
+2:33 PM
+Sorry Ted
 
 
 ## Date: December 4 2024
