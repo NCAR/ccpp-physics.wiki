@@ -6,9 +6,52 @@ Attendees:
 
 The Return of Tendencies [slides](https://docs.google.com/presentation/d/1hr5If7jXCCKXJvWJv4BBJjh2cqhIK-KoDjFtWn80RLU)
 
-Grant: Physics returning tendencies are most interoperable. MPAS in UFS project needs this capability. Implementation plan includes changes to primary schemes, interstitial schemes, and host side. Primary schemes is given the current state as intent(in) only; every scheme outputs tendencies as intent(out) variables; this should be done for every primary scheme to avoid need for additional logic.
+Grant: Physics returning tendencies are most interoperable. MPAS in UFS project needs this capability. 
+
+Implementation plan includes changes to primary schemes, interstitial schemes, and host side. 
+
+Primary scheme is given the current state as intent(in) only; every scheme outputs tendencies as intent(out) variables; this should be done for every primary scheme to avoid need for additional logic.
+
+Interstitial schemes handle tendencies with 4 options: 1. immediately apply tendencies, 2. add them to the sum, 3. add them to the sum then apply, 4. do nothing (sub timestep scenario). These make the scheme work for all physics. 
+
+Host side changes include memory management. 
+
+Future extensions: 
 
 Chats:
+You
+2:07 PM
+It is a DTC project. But it is mostly within GSL node.
+
+Dustin Swales - NOAA Federal
+2:20 PM
+dcyc2t3 is a terrible name!
+
+Lisa Bengtsson - NOAA Federal
+2:29 PM
+I think this is a fantastic idea.
+Sorry my microphone is not working.
+
+Michael Toy - NOAA Affiliate
+2:29 PM
+Looks good to me
+
+Lisa Bengtsson - NOAA Federal
+2:29 PM
+One question I have is about the time-line (roughly) to introducing these changes?
+
+Jesse Nusbaumer
+2:29 PM
+This basically matches how we were designing our physics schemes and interstitials in SIMA, so this looks great from our end!
+
+Jimy Dudhia
+2:31 PM
+I would add that having a separate microphysics tendency diagnostic is useful
+
+Lisa Bengtsson - NOAA Federal
+2:32 PM
+thanks Lulin
+
 
 ## Date: December 4 2024
 Attendees: 
