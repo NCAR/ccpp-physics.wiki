@@ -1,5 +1,10 @@
 # CCPP physics code management meeting notes
 ----------------
+## Date: Feb. 12 2025
+Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, 
+
+
+
 ## Date: December 18 2024
 Attendees:
 ![image](https://github.com/user-attachments/assets/17c3f542-5857-46ac-a74c-89ffdb233513)
