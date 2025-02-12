@@ -1,11 +1,65 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Feb. 12 2025
-Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, Alex, Qingfu
+Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, Alex, Qingfu, Kate, 
 
-Topic 1. NRL CCPP NEPTUNE updates (Alex): Efficient model. 9km version with CCPPV6+ physics. NRL suite 7 physics (Tiedtke deep and shallow convection). NEPTUNE v1.5 released. Framework: Funding to integrate capgen this FY and FY26. Physics: plan to sync up with CCPP V7. 
+Topic 1. NRL CCPP NEPTUNE updates (Alex): Efficient model. 9km version with CCPPV6+ physics. NRL suite 7 physics (Tiedtke deep and shallow convection). NEPTUNE v1.5 released. Framework: Funding to integrate capgen this FY and FY26. Physics: plan to sync up with CCPP V7. Important to work with the CCPP community and contribute to it too. NEPTUNE out performs NAVGEM in terms of precipitation based on testing results. 
 
-Topic 2. PUMAS CCPP: 
+The spirit of sharing physics broadly works well in this case! 
+
+Grant, Adam, Ligia, Lulin, and Kate asked a couple of questions.
+
+Topic 2. PUMAS in CCPP SCM (Dustin): CCPP team proposed to implement PUMAS into the CCPP at the CESM hackathon. CGD and NOAA worked together to get the same physics into different CCPP enabled hosts. More coupling needed to get it complete. PUMAS is a more host-agnostic scheme. 
+
+Topic 3. UFS idealized simulation capability (Ted): UFS-FV3 idealized environment capability. A 3D version of SCM. 
+Lisa: Any workflow available to use it?
+
+Chats:
+Ligia Bernardet - NOAA Federal
+2:34 PM
+Alex, can you pls make the slides available to us?
+Adam Herrington
+2:34 PM
+Doesn't Tiedke have a mid-level convection component as well? Or am I thinking about a different version of Tiedke.
+Jim Doyle
+2:35 PM
+Yes, it does have mid-level convection and we used it unmodified
+Jimy Dudhia
+2:39 PM
+The ntiedtke scheme has some land-dependent sections already
+You
+2:44 PM
+Thank you Jimy
+Lisa Bengtsson - NOAA Federal
+2:45 PM
+Alex, in light of what you said about tuning for specific suites, how did you manage to include the tuning in Tiedke to be general, so it doesn't degrade the model if it is combined with another PBL scheme that is more active? Was it changed directly in the scheme, or do you have a way of doing it on the host level that we can also consider in UFS? Thanks.
+Jimy Dudhia
+2:47 PM
+@Lisa I am looking in the ccpp_physics and it was directly changing two numbers
+Lisa Bengtsson - NOAA Federal
+2:48 PM
+Thanks Jimy.
+Jimy Dudhia
+2:51 PM
+As a side note on making these physics variables namelist parameters, operational centers would have these numbers as a secret sauce which is not ideal for shared knowledge.
+Dom Heinzeller
+2:51 PM
+Yeah, in the absence of a generic solution for setting/changing these parameters, we followed what's been done until now. And the reason it [Tiedtke] was acceptable for the authoritative repo was that "the UFS isn't using it". Of course, that's not a viable long-term solution.
+Lisa Bengtsson - NOAA Federal
+2:54 PM
+Yeah, it's something to ponder for sure. A lot of secret sauce. It's especially complicated because different tuning is needed depending on how the suite is put together because processes responsible for mixing tend to compete.
+Ligia Bernardet - NOAA Federal
+2:56 PM
+Ted, is there documentation for users?
+Grant Firl - NOAA Affiliate
+2:57 PM
+https://github.com/ufs-community/ufs-weather-model/pull/2559
+Alex Reinecke
+2:57 PM
+Hi Jimmy...that would be the case if the parameters are not under version control.  However, if the configuration is under version control, they would be just as visible having them hard coded.
+Jimy Dudhia
+2:58 PM
+Comments could be added in code for suggested values
 
 
 ## Date: December 18 2024
