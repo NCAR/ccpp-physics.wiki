@@ -1,8 +1,11 @@
 # CCPP physics code management meeting notes
 ----------------
 ## Date: Feb. 12 2025
-Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, 
+Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, Alex, Qingfu
 
+Topic 1. NRL CCPP NEPTUNE updates (Alex): Efficient model. 9km version with CCPPV6+ physics. NRL suite 7 physics (Tiedtke deep and shallow convection). NEPTUNE v1.5 released. Framework: Funding to integrate capgen this FY and FY26. Physics: plan to sync up with CCPP V7. 
+
+Topic 2. PUMAS CCPP: 
 
 
 ## Date: December 18 2024
