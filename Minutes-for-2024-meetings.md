@@ -6,7 +6,10 @@ Attendees:
 
 Topic: ESM Standard Names repo discussion: https://docs.google.com/presentation/d/1m2p9L8OCschnCL5EbBNjhEd2YdNL2qJ_/edit?slide=id.p1#slide=id.p1
 
-Mike K. introduced the topic.
+Mike K. introduced the topic. No mission statement yet. 
+
+Fanglin: Consistency with WMO rules?
+
 
 
 ## Date: Feb. 12 2025
