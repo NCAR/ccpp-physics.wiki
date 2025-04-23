@@ -2,6 +2,15 @@
 ----------------
 ## Date: Mar. 26 2025
 Attendees: 
+![image](https://github.com/user-attachments/assets/bd72cab0-196a-485e-bce8-36a7286a5fb1)
+
+
+Topic: The return of tendencies II 
+
+
+
+## Date: Mar. 26 2025
+Attendees: 
 <img width="328" alt="Screenshot 2025-03-26 at 2 06 36 PM" src="https://github.com/user-attachments/assets/8c3856d7-6265-41a6-ba11-80ff5be66afb" />
 
 Topic: ESM Standard Names repo discussion: https://docs.google.com/presentation/d/1m2p9L8OCschnCL5EbBNjhEd2YdNL2qJ_/edit?slide=id.p1#slide=id.p1
