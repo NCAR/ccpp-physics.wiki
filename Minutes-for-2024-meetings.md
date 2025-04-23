@@ -5,7 +5,7 @@ Attendees:
 ![image](https://github.com/user-attachments/assets/bd72cab0-196a-485e-bce8-36a7286a5fb1)
 
 
-Topic: The return of tendencies II 
+Topic 1: The return of tendencies II 
 MPAS requires physics to just return tendencies.
 Changes to host: New interstitial, ephemeral variables for the output state
 Process split and time split examples: PBL and microphysics 
@@ -34,8 +34,16 @@ Fanglin: comments to acceptance requirement based on previous experience transit
 
 Plan to be made between the groups on testing.
 
+Topic 2: Physical constants consistency cleanup
+Will the results be the same using the debug mode? 
 
+Topic 3: CCPP physics PR template
+Better clarity and more information for code managers. 
 
+Fanglin: questions on time split and process split for future applications? 
+Peter: currently process split, but probably will include time split in the future
+Dustin:
+Peter MPAS has some dycore-level microphysics 
 
 ## Date: Feb. 12 2025
 Attendees: Jim Doyle, Dom Heinzeller, Dustin, Grant, Jimy, Jordan, Ligia, Lisa, Mike K., Mike Toy, Jesse, RhaeSung, Soren, Ted, Alex, Qingfu, Kate, 
