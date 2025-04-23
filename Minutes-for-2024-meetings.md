@@ -14,7 +14,9 @@ Changes to host: add control to how tendencies are applied
 
 Results before and after changes are not bit4bit but the same scientifically.
 
+Acceptance testing: one test was done in UFS! 
 
+Fanglin: more confident than before. EMC will perform tests. Grant and Fanglin will talk soon. 
 
 ## Date: Mar. 26 2025
 Attendees: 
@@ -25,6 +27,13 @@ Topic: ESM Standard Names repo discussion: https://docs.google.com/presentation/
 Mike K. introduced the topic. No mission statement yet. 
 
 Fanglin: Consistency with WMO rules?
+
+NRL acceptance criteria (Dom): usually not b4b. But there is no chance to test it this time since physics are still very different. More developments are needed from NRL side before testing happens. 
+
+Fanglin: comments to acceptance requirement based on previous experience transitioning from IPD to CCPP.
+
+Plan to be made between the groups on testing.
+
 
 
 
