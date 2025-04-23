@@ -6,6 +6,13 @@ Attendees:
 
 
 Topic: The return of tendencies II 
+MPAS requires physics to just return tendencies.
+Changes to host: New interstitial, ephemeral variables for the output state
+Process split and time split examples: PBL and microphysics 
+Changes to interstitial schemes: 4 modes of handling tendencies from physics
+Changes to host: add control to how tendencies are applied
+
+Results before and after changes are not bit4bit but the same scientifically.
 
 
 
