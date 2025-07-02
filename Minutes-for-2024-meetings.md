@@ -5,6 +5,7 @@ Attendees:
 
 Topics:
 1) SCM v7.0.1 release
+
 SCM minor release includes SCM-specific enhancements and bug fixes (30 June 20205).
 1.1 Enhanced UFS case generation tools
 1.2 Use of standardized missing values
