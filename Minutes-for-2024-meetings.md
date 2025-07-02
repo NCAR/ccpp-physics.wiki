@@ -7,7 +7,12 @@ Topics:
 1) SCM v7.0.1 release
 2) Update on submodularization of schemes for enhanced collaboration in multiple hosts (CCPP-based and not)
 
-
+1) SCM minor release includes SCM-specific enhancements and bug fixes (30 June 20205).
+1.1 Enhanced UFS case generation tools
+1.2 Use of standardized missing values
+1.3 Fix area logic in SCM
+1.4 NOAA support: added support for NOAA's Ursa platform using spack-stack v1.9.1
+1.5 Enhanced documentation
 
 
 ## Date: May. 7 2025
