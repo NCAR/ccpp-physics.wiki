@@ -3,7 +3,8 @@
 ## Date: Jul. 2 2025
 Attendees: 
 
-Topics:
+Topics: https://docs.google.com/presentation/d/1lEE6ZmNDTS4Ssa7F6xSzIBHtmsxoct9VnCgt709Cj7U/edit?slide=id.p1#slide=id.p1
+
 1) SCM v7.0.1 release
 
 SCM minor release includes SCM-specific enhancements and bug fixes (30 June 20205).
@@ -13,8 +14,19 @@ SCM minor release includes SCM-specific enhancements and bug fixes (30 June 2020
 1.4 NOAA support: added support for NOAA's Ursa platform using spack-stack v1.9.1
 1.5 Enhanced documentation
 
+Question from Lisa: ATOMIC case will be part of the future major release. It is available from the dev branch now.
+
 2) Update on submodularization of schemes for enhanced collaboration in multiple hosts (CCPP-based and not)
 
+Reasons for submodules: 1) modularity supports hierarchy, 2) agility of development, 3) interoperability with non-CCPP hosts
+
+rte-rrtmgp as one submodule and TEMPO to be the next one as part of the CCPP root repo.
+
+CAM-SIMA uses capgen and ncar_ccpp and pull submodules.
+
+MPAS-A uses manage externals to bring in submodules. 
+
+Resources for submodule setup: template, how to create an offline driver, how to setup CI/CD.
 
 
 ## Date: May. 7 2025
