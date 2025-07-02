@@ -3,6 +3,10 @@
 ## Date: Jul. 2 2025
 Attendees: 
 
+Topics:
+1) SCM v7.0.1 release
+2) Update on submodularization of schemes for enhanced collaboration in multiple hosts (CCPP-based and not)
+
 
 ## Date: May. 7 2025
 Attendees: 
